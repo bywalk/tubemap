@@ -573,7 +573,17 @@ def analyze_video_location(title, description, creator_name):
         r'실시간\s*라이브',
         r'라이브\s*풀영상',
         r'특수부대|707여군|HID|UDU|강철부대',
-        r'살상기술|총기\s*사격'
+        r'살상기술|총기\s*사격',
+        # 뷰티/패션/쇼핑/일상/의료/정치 비여행 필터
+        r'올영세일|올영깡|올영추천|올영템',
+        r'파우치\s*공개|파데프리|블러셔|눈썹탈색',
+        r'패션하울|하객룩|데이트룩|데일리룩|룩북',
+        r'웰니스\s*(?:루틴|데이|라이프)',
+        r'다이어트\s*(?:월말결산|브이로그)|다낭성난소증후군',
+        r'웨딩\s*촬영|결혼\s*준비\s*Q&A|면접\s*(?:잘보는|필승법)',
+        r'집순이\s*브이로그|집콕\s*일상',
+        r'주물냄비|쿡웨어|살림안목|리빙\s*페스타',
+        r'좌파\s*패배|내전\s*일촉즉발|트럼프의\s*압박'
     ]
     for pat in non_travel_patterns:
         if re.search(pat, title, re.IGNORECASE):
@@ -581,6 +591,9 @@ def analyze_video_location(title, description, creator_name):
 
     def sanitize_location_text(text):
         cleaned = text or ""
+        # 크리에이터 이름 자체가 지명(예: 최종시안/이시안 -> 시안)으로 오매칭되는 것 방지
+        if creator_name and len(creator_name.strip()) >= 2:
+            cleaned = cleaned.replace(creator_name.strip(), ' ')
         # 마카오 호텔명(파리지앵, 런더너 등) 오매칭 방지
         cleaned = re.sub(r'파리지앵|런더너(?:호텔)?', '호텔', cleaned)
         # 항공 노선 출발지(인천/김포/김해 등) 및 공항 키워드가 도착지 대신 오매칭되는 것 방지
@@ -588,8 +601,19 @@ def analyze_video_location(title, description, creator_name):
         cleaned = re.sub(r'(?:인천|김포|김해|제주|대구|청주)\s*공항', '공항', cleaned)
         # 오매칭 유발 부분 문자열 및 비유/부정 표현 제거
         cleaned = re.sub(r'부산\s*촌뜨기|서울\s*촌놈|시골\s*쥐', ' ', cleaned)
-        cleaned = re.sub(r'고대\s*로마|로마\s*(?:신화|제국|교황)', ' ', cleaned)
-        cleaned = re.sub(r'(?:비즈|피트|테|기)니스', ' ', cleaned)
+        cleaned = re.sub(r'고대\s*로마|로마\s*(?:신화|제국|교황)|로만바스|아로마|브로마이드', ' ', cleaned)
+        cleaned = re.sub(r'(?:비즈|피트|테|기|웰|이)니스(?:프리)?', ' ', cleaned)
+        cleaned = re.sub(r'[가-힣]+시안|시안성|디자인\s*시안|최종\s*시안|시안\s*(?:확정|작업)', ' ', cleaned)
+        cleaned = re.sub(r'(?:플|민트|빈티지)?리마켓|춘리마라|리마인드|리마스터|프리마', ' ', cleaned)
+        cleaned = re.sub(r'라페루즈', ' ', cleaned)
+        cleaned = re.sub(r'페스티벌|페스타|페스트|페스츄리', ' ', cleaned)
+        cleaned = re.sub(r'다낭성난소증후군|다낭성|대만족', ' ', cleaned)
+        cleaned = re.sub(r'사파리|이파리|파리바게뜨|파리채', ' ', cleaned)
+        cleaned = re.sub(r'베이델리|델리만쥬|델리카', ' ', cleaned)
+        cleaned = re.sub(r'영등포\s*타임스퀘어', ' ', cleaned)
+        cleaned = re.sub(r'(?:태국|베트남|중국|일본)\s*음식점', ' ', cleaned)
+        cleaned = re.sub(r'사천\s*(?:요리|짜장|짬뽕|탕수육|마라)', ' ', cleaned)
+        cleaned = re.sub(r'페이우|사고치|박달고치|용인외고', ' ', cleaned)
         cleaned = re.sub(r'[가-힣A-Za-z]+\s*(?:아님|아닌|말고|다음으로|못지않은)', ' ', cleaned)
         cleaned = re.sub(r'(?:남아공|체코|일본|중국|브라질|멕시코)전', ' ', cleaned)
         cleaned = re.sub(r'(?:일본|브라질|러시아|미국|한국|대만)\s*(?:여사친|남사친|여자|남자|친구|관광객)', ' ', cleaned)
@@ -630,12 +654,86 @@ def analyze_video_location(title, description, creator_name):
         # 일본 '나라'가 일반 명사 '나라'에 잘못 매칭되는 것 방지
         if kw == "나라":
             return bool(re.search(r'일본\s*나라|나라\s*사슴|나라현|나라\s*공원', target_text))
+        # 중국 '시안'이 인명(이시안, 최종시안), 브랜드(프레시안), 지명(마시안해변), 일반명사(디자인 시안)에 오매칭되는 것 방지
+        if kw == "시안":
+            return bool(re.search(r'중국\s*시안|서안|병마용|회족거리|대안탑|(?<![가-힣])시안\s*(?:여행|맛집|투어|브이로그|야시장|성벽|공항|자유여행)', target_text))
+        # 페루 '리마'가 '플리마켓', '리마인드', '춘리마라' 등에 오매칭되는 것 방지
+        if kw == "리마":
+            return bool(re.search(r'페루\s*리마|(?<![가-힣])리마(?:\s*(?:여행|맛집|투어|공항|브이로그|미라플로레스|구시가지)|(?![가-힣]))', target_text))
+        # 모로코 '페스'가 '페스티벌', '페스타', '페스트' 등에 오매칭되는 것 방지
+        if kw == "페스":
+            return bool(re.search(r'모로코\s*페스|(?<![가-힣])페스\s*(?:여행|메디나|가죽|염색|투어|브이로그)', target_text))
+        # 일본 '고치'가 '사고치는', '박달고치', 동사 '고치다' 등에 오매칭되는 것 방지
+        if kw == "고치":
+            return bool(re.search(r'일본\s*고치|고치현|(?<![가-힣])고치\s*(?:여행|맛집|투어|브이로그|소도시|성)', target_text))
+        # 중국 '이우'가 브랜드(페이우)나 인명에 오매칭되는 것 방지
+        if kw == "이우":
+            return bool(re.search(r'중국\s*이우|(?<![가-힣])이우\s*(?:시장|여행|출장|도매|투어|브이로그)', target_text))
+        # 일본 '아소'가 일반 단어에 오매칭되는 것 방지
+        if kw == "아소":
+            return bool(re.search(r'아소산|구마모토.*아소|일본\s*아소|(?<![가-힣])아소\s*(?:여행|온천|투어|브이로그|목장)', target_text))
+        # 인도 '델리'가 '베이델리', '델리만쥬' 등에 오매칭되는 것 방지
+        if kw == "델리":
+            return bool(re.search(r'뉴델리|인도\s*델리|(?<![가-힣])델리\s*(?:입국|공항|여행|맛집|투어|브이로그)', target_text))
+        # 프랑스 '니스'가 '웰니스', '이니스프리', '비즈니스' 등에 오매칭되는 것 방지
+        if kw == "니스":
+            return bool(re.search(r'(?:(?<![가-힣])|프랑스\s*)니스(?:[\s·,/|)\]}]|여행|해변|바다|맛집|투어|브이로그|공항|에서|로|의|$)', target_text))
+        # 베트남 '사파'가 '사파리'에 오매칭되는 것 방지
+        if kw == "사파":
+            return bool(re.search(r'(?:(?<![가-힣])|베트남\s*)사파(?!리)', target_text))
+        # 프랑스 '파리'가 '사파리', '이파리', '파리바게뜨' 등에 오매칭되는 것 방지
+        if kw == "파리":
+            return bool(re.search(r'(?:(?<![가-힣])|프랑스\s*)파리(?!바게|채)', target_text))
+        # 페루가 '라페루즈'에 오매칭되는 것 방지
+        if kw == "페루":
+            return bool(re.search(r'(?<![가-힣])페루(?!즈)', target_text))
+        # 이탈리아 '피사'가 '피사체'에 오매칭되는 것 방지
+        if kw == "피사":
+            return bool(re.search(r'(?:(?<![가-힣])|이탈리아\s*)피사(?!체)', target_text))
+        # 이탈리아 '로마'가 '아로마', '브로마이드', '로만바스' 등에 오매칭되는 것 방지
+        if kw == "로마":
+            return bool(re.search(r'(?:(?<![가-힣])|이탈리아\s*)로마(?!인드|ㄴ)', target_text))
+        # 교토 '기온', 방콕 '통로', 런던 '소호', 중국 '선전', 이집트 '시와', 태국 '차암', 일본 '사가' 문맥 검증
+        if kw == "기온":
+            return bool(re.search(r'교토.*기온|기온\s*(?:거리|신바시|맛집|호텔|료칸|호스텔|투어|여행)', target_text))
+        if kw == "통로":
+            return bool(re.search(r'(?:방콕|태국).*통로|통로\s*(?:맛집|카페|탐방|투어|거리|핫플|브런치)', target_text))
+        if kw == "소호":
+            return bool(re.search(r'(?:런던|영국).*소호', target_text))
+        if kw == "선전":
+            return bool(re.search(r'(?:중국|심천|화창베이).*선전|(?<![가-힣])선전\s*(?:여행|투어|브이로그|맛집|드론)', target_text))
+        if kw == "시와":
+            return bool(re.search(r'(?:이집트|사하라|소금호수).*시와|(?<![가-힣])시와\s*(?:여행|오아시스|투어|브이로그)', target_text))
+        if kw == "차암":
+            return bool(re.search(r'(?:태국|후아힌).*차암|(?<![가-힣])차암\s*(?:해변|여행|비치|리조트)', target_text))
+        if kw == "사가":
+            return bool(re.search(r'(?:일본|사가현|우레시노|다케오).*사가|(?<![가-힣])사가\s*(?:여행|소도시|맛집|온천|투어|브이로그|성터|현)', target_text))
+        # 일반 명사/질병/단어와 겹치는 2글자 지명 오매칭 방지
+        if kw == "세부":
+            return bool(re.search(r'(?<![가-힣])세부(?!사항|정보|적|계획|일정|내역|내용|항목)', target_text))
+        if kw == "인도":
+            return bool(re.search(r'(?<![가-힣])인도(?!네시아|어|하|교|양)', target_text))
+        if kw == "대만":
+            return bool(re.search(r'(?<![가-힣])대만(?!족)', target_text))
+        if kw == "다낭":
+            return bool(re.search(r'(?<![가-힣])다낭(?!성)', target_text))
+        if kw == "영주":
+            return bool(re.search(r'(?<![가-힣])영주(?!권)', target_text))
+        if kw == "무안":
+            return bool(re.search(r'(?<![가-힣])무안(?!하|해|했|한)', target_text))
+        if kw == "용인":
+            return bool(re.search(r'(?<![가-힣])용인(?!하|할|했|외고)', target_text))
         return kw in target_text
 
     def build_result(kw, spot_data):
         country = spot_data["country"]
         city = spot_data["city"]
-        location_name = f"{city} {kw}" if kw != city and kw != country else f"{city} 주요 명소"
+        if kw == city or kw == country or kw == f"{country} {city}":
+            location_name = f"{city} 주요 명소"
+        elif city in kw:
+            location_name = kw
+        else:
+            location_name = f"{city} {kw}"
         tip_fn = tip_templates.get(creator_name)
         tip = tip_fn(city) if tip_fn else f"{creator_name}의 {city} 여행 영상 추천 스팟입니다."
         tags = [city, country, "유튜브추천", "여행"]

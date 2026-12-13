@@ -1191,20 +1191,20 @@ const RECENT_VIDEOS = [
     description: "나혼자 치앙마이🙋‍♀️치앙마이 숙소 물가, 감성비 쳌",
     highlights: []
   },
-  // [현주zip] 헝가리 부다페스트 - 부다페스트 중앙시장 (2025-12-07)
+  // [현주zip] 대한민국 강릉 - 강릉 주요 명소 (2025-12-07)
   {
     id: "auto-V6BPyOj6Cuc",
     creator: "현주zip",
     youtubeId: "V6BPyOj6Cuc",
     title: "VLOG 나 혼자 강릉여행•2박3일 꽉꽉채운 맛집.zip🥄(ft.중앙시장,초당순두부,고성생선찜,감자옹심이..)•1인숙소,카페,소품샵 추천",
     channel: "현주zip",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "현주zip의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "현주zip의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "VLOG 나 혼자 강릉여행•2박3일 꽉꽉채운 맛집.zip🥄(ft.중앙시장,초당순두부,고성생선찜,감자옹심이..)•1인숙소,카페,소품샵 추천",
     highlights: []
@@ -2287,24 +2287,6 @@ const RECENT_VIDEOS = [
     tip: "타이거투어 - 나만 알기 아까운 여행정보의 하노이 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "베트남 여행 가면 절대 하지 말아야 할 주의사항 13가지,  이것만 보면 준비 끝! (나트랑, 다낭, 푸꾸옥, 하노이, 호치민 공통)",
-    highlights: []
-  },
-  // [우나 woo na] 페루 리마 - 리마 주요 명소 (2025-12-07)
-  {
-    id: "auto-8HKLFoqtOY4",
-    creator: "우나 woo na",
-    youtubeId: "8HKLFoqtOY4",
-    title: "vlog | 일상 | 발레 수업 | 양재동 | 레페리 플리마켓 소식 🎪 | 눈썹탈색 | 집밥",
-    channel: "우나 woo na",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "우나 woo na의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "vlog | 일상 | 발레 수업 | 양재동 | 레페리 플리마켓 소식 🎪 | 눈썹탈색 | 집밥",
     highlights: []
   },
   // [꼴로레colore] 일본 후쿠오카 - 후쿠오카 주요 명소 (2025-12-07)
@@ -4143,24 +4125,6 @@ const RECENT_VIDEOS = [
     description: "부산 여름 끝자락 브이로그",
     highlights: []
   },
-  // [전지영] 대만 이란 - 이란 주요 명소 (2025-12-07)
-  {
-    id: "auto-xrZLHMTdVMk",
-    creator: "전지영",
-    youtubeId: "xrZLHMTdVMk",
-    title: "개백수에게 번아웃이란..ㅎ",
-    channel: "전지영",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "전지영의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "개백수에게 번아웃이란..ㅎ",
-    highlights: []
-  },
   // [전지영] 대한민국 부산 - 부산 주요 명소 (2025-12-07)
   {
     id: "auto-9dfpUJeqijE",
@@ -4485,24 +4449,6 @@ const RECENT_VIDEOS = [
     description: "눈 내리는 휘슬러에서 보내는 겨울 🇨🇦 페어몬트 샤토 호텔, 근사했던 맛집들, 곤돌라, 밴쿠버 한식과 미슐랭 AnnaLena, 캐나다 여행, Whistler Trip Diaries",
     highlights: []
   },
-  // [프리따 PRETTA] 프랑스 니스 - 니스 주요 명소 (2025-12-07)
-  {
-    id: "auto-yDtcl0n8NMk",
-    creator: "프리따 PRETTA",
-    youtubeId: "yDtcl0n8NMk",
-    title: "(안보면 손해) 셀기꾼의 사진 잘 나오는 꿀팁.zip💥📸 feat. 이니스프리 비타민C 세럼 마켓✨",
-    channel: "프리따 PRETTA",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행"],
-    tip: "프리따 PRETTA의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "(안보면 손해) 셀기꾼의 사진 잘 나오는 꿀팁.zip💥📸 feat. 이니스프리 비타민C 세럼 마켓✨",
-    highlights: []
-  },
   // [이손 eson] 일본 삿포로 - 삿포로 주요 명소 (2026-12-05)
   {
     id: "auto-qyXUpt01_F0",
@@ -4755,24 +4701,6 @@ const RECENT_VIDEOS = [
     description: "친동생이랑 부산Vlog = 카드 뺏기고 끌려다니기🥵 ",
     highlights: []
   },
-  // [areumsongee아름송이] 페루 리마 - 리마 주요 명소 (2025-12-07)
-  {
-    id: "auto--H8cuw9L4oU",
-    creator: "areumsongee아름송이",
-    youtubeId: "-H8cuw9L4oU",
-    title: "20분만에 완판(?) 해버린 플리마켓 브이로그~🛍️준비부터 마무리까지! (ENG)",
-    channel: "areumsongee아름송이",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "areumsongee아름송이의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "20분만에 완판(?) 해버린 플리마켓 브이로그~🛍️준비부터 마무리까지! (ENG)",
-    highlights: []
-  },
   // [areumsongee아름송이] 일본 후쿠오카 - 후쿠오카 주요 명소 (2025-12-07)
   {
     id: "auto-gU3nt7X0GAg",
@@ -4868,7 +4796,7 @@ const RECENT_VIDEOS = [
     id: "auto-9iM9aqHv7cI",
     creator: "소윤키친 | Soyun",
     youtubeId: "9iM9aqHv7cI",
-    title: "\\",
+    title: "\\\\",
     channel: "소윤키친 | Soyun",
     country: "미국",
     city: "로스앤젤레스",
@@ -4878,7 +4806,7 @@ const RECENT_VIDEOS = [
     tags: ["로스앤젤레스", "미국", "유튜브추천", "여행"],
     tip: "소윤키친 | Soyun의 로스앤젤레스 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
-    description: "\\",
+    description: "\\\\",
     highlights: []
   },
   // [여행윤Tripyun] 대한민국 용인 - 용인 주요 명소 (2026-12-04)
@@ -6159,20 +6087,20 @@ const RECENT_VIDEOS = [
     description: "꾸왁 담은 부산 1박2일 브이로그  ",
     highlights: []
   },
-  // [율모조모] 헝가리 부다페스트 - 부다페스트 중앙시장 (2025-12-07)
+  // [율모조모] 대한민국 강릉 - 강릉 주요 명소 (2025-12-07)
   {
     id: "auto-eDvEg0Vfw8M",
     creator: "율모조모",
     youtubeId: "eDvEg0Vfw8M",
     title: "️2박 3일 강릉여행 완벽코스🪼현지인 맛집•인생숙소추천•카페 또간집•중앙시장•강릉 바다 추천•강릉 여행 브이로그",
     channel: "율모조모",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "율모조모의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "율모조모의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "️2박 3일 강릉여행 완벽코스🪼현지인 맛집•인생숙소추천•카페 또간집•중앙시장•강릉 바다 추천•강릉 여행 브이로그",
     highlights: []
@@ -6193,24 +6121,6 @@ const RECENT_VIDEOS = [
     tip: "율모조모의 삿포로 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "여름 홋카이도 여행 브이로그🪻 3박 4일 삿포로•오타루•비에이 후라노 투어까지 완벽일정🫡 미식 도시 사랑할게..!",
-    highlights: []
-  },
-  // [율모조모] 일본 아소 - 아소 주요 명소 (2025-12-07)
-  {
-    id: "auto-JmnfEnDgHxw",
-    creator: "율모조모",
-    youtubeId: "JmnfEnDgHxw",
-    title: "을지로 브이로그☆ミ 세운상가에서 빈티지 디카 사고 을지로 카페•소품샵 투어 (종로디지탈,빠우,꽃밭,우츄진라멘,아트쉬프트,도탑다,커피사,아소토베이커리,마인띵스)",
-    channel: "율모조모",
-    country: "일본",
-    city: "아소",
-    locationName: "아소 주요 명소",
-    lat: 32.8842,
-    lng: 131.0827,
-    tags: ["아소", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "율모조모의 아소 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "을지로 브이로그☆ミ 세운상가에서 빈티지 디카 사고 을지로 카페•소품샵 투어 (종로디지탈,빠우,꽃밭,우츄진라멘,아트쉬프트,도탑다,커피사,아소토베이커리,마인띵스)",
     highlights: []
   },
   // [율모조모] 대한민국 서울 - 서울 주요 명소 (2025-12-07)
@@ -6861,20 +6771,20 @@ const RECENT_VIDEOS = [
     description: "당일치기 당진 여행🍀 이국적인 풍경의 신리성지 • 쑥 콩국수 맛집 • 100년된 우체국 카페 • 왜목마을 해수욕장 • 합덕성당 • 당진 맛집 • 서울 근교 당일치기 여행 추천💘",
     highlights: []
   },
-  // [요디 Yody] 미국 뉴욕 - 뉴욕 타임스퀘어 (2025-12-07)
+  // [요디 Yody] 대한민국 서울 - 서울 주요 명소 (2025-12-07)
   {
     id: "auto-BE0z3MZbyw0",
     creator: "요디 Yody",
     youtubeId: "BE0z3MZbyw0",
     title: "영등포 브이로그🍒 영등포역 노포 맛집 • 명란소금빵 • 영등포 타임스퀘어 쇼핑 • MUJI 카페 • 서울 3대 냉면 • 키스오브라이프 직캠 • 당산 빵집 • 호우양꼬치 본점 등✨",
     channel: "요디 Yody",
-    country: "미국",
-    city: "뉴욕",
-    locationName: "뉴욕 타임스퀘어",
-    lat: 40.758,
-    lng: -73.9855,
-    tags: ["뉴욕", "미국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "요디 Yody의 뉴욕 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "서울",
+    locationName: "서울 주요 명소",
+    lat: 37.5665,
+    lng: 126.978,
+    tags: ["서울", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "요디 Yody의 서울 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "영등포 브이로그🍒 영등포역 노포 맛집 • 명란소금빵 • 영등포 타임스퀘어 쇼핑 • MUJI 카페 • 서울 3대 냉면 • 키스오브라이프 직캠 • 당산 빵집 • 호우양꼬치 본점 등✨",
     highlights: []
@@ -6913,42 +6823,6 @@ const RECENT_VIDEOS = [
     tip: "김옥두 OkDo의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "Ok Do👌🏻먹방브이로그ㅣ크로스핏의 단점. 입맛이 싹 돌아버려(투떰즈업/칼국수&보쌈/베통영접✨/강릉빵다방/베이커리무이/연남&홍대맛집 추천)",
-    highlights: []
-  },
-  // [김옥두 OkDo] 베트남 다낭 - 다낭 주요 명소 (2025-12-07)
-  {
-    id: "auto-jk1wGmjmPNw",
-    creator: "김옥두 OkDo",
-    youtubeId: "jk1wGmjmPNw",
-    title: "Ok Do👌🏻#다이어트브이로그⎮살 빼는 게 힘든 이유 (운동/식단/입터짐/다낭성난소증후군)",
-    channel: "김옥두 OkDo",
-    country: "베트남",
-    city: "다낭",
-    locationName: "다낭 주요 명소",
-    lat: 16.0544,
-    lng: 108.2022,
-    tags: ["다낭", "베트남", "유튜브추천", "여행"],
-    tip: "김옥두 OkDo의 다낭 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "Ok Do👌🏻#다이어트브이로그⎮살 빼는 게 힘든 이유 (운동/식단/입터짐/다낭성난소증후군)",
-    highlights: []
-  },
-  // [김옥두 OkDo] 대만 이란 - 이란 주요 명소 (2025-12-07)
-  {
-    id: "auto-O_7DgrTTxPo",
-    creator: "김옥두 OkDo",
-    youtubeId: "O_7DgrTTxPo",
-    title: "Ok Do👌🏻#다이어트 월말결산⎮-10kg 10번 이상 해본 사람의 감량이란....(식단/살 빠지는 마음가짐/몸무게/꿀팁/추천템)",
-    channel: "김옥두 OkDo",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "김옥두 OkDo의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "Ok Do👌🏻#다이어트 월말결산⎮-10kg 10번 이상 해본 사람의 감량이란....(식단/살 빠지는 마음가짐/몸무게/꿀팁/추천템)",
     highlights: []
   },
   // [희탱씨 heetang2] 일본 고베 - 고베 주요 명소 (2026-12-04)
@@ -7455,20 +7329,20 @@ const RECENT_VIDEOS = [
     description: "VLOG 대만여행 브이로그 몰아보기 TAIPEI 코스 이대로만 하세요💥 3월, 7월, 12월 모음zip.. (대만날씨 | 대만여행 옷차림)",
     highlights: []
   },
-  // [잇오용쓰itoyongs] 헝가리 부다페스트 - 부다페스트 중앙시장 (2025-12-07)
+  // [잇오용쓰itoyongs] 대한민국 속초 - 속초 주요 명소 (2025-12-07)
   {
     id: "auto-REh9fW1QQjI",
     creator: "잇오용쓰itoyongs",
     youtubeId: "REh9fW1QQjI",
     title: "1박2일 속초여행 브이로그🌀끝내주는 맛집들과 느좋 카페 | 속초아이파크스위트호텔 | 속초중앙시장 | 상도문 돌담마을 📸",
     channel: "잇오용쓰itoyongs",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "잇오용쓰itoyongs의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "잇오용쓰itoyongs의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "1박2일 속초여행 브이로그🌀끝내주는 맛집들과 느좋 카페 | 속초아이파크스위트호텔 | 속초중앙시장 | 상도문 돌담마을 📸",
     highlights: []
@@ -7743,20 +7617,20 @@ const RECENT_VIDEOS = [
     description: "치앙마이 혼자 2주살기 시작🇹🇭 올드타운 맛집, 카페, 마사지 추천 여기가 지상낙원..⋆✶ 〖치앙마이 2주살기 #1〗 ",
     highlights: []
   },
-  // [걍감자] 대만 타이베이 - 타이베이 주요 명소 (2025-12-07)
+  // [걍감자] 일본 후쿠오카 - 후쿠오카 주요 명소 (2025-12-07)
   {
     id: "auto-4ph-aheVtW8",
     creator: "걍감자",
     youtubeId: "4ph-aheVtW8",
     title: "후쿠오카 여행 Vlog | 부모님도 나도 대만족👍 영상 하나로 끝내는 후쿠오카+유후인 4박 5일 효도여행 | 맛집+호텔+료칸+버스투어+쇼핑 다 떠먹여드림",
     channel: "걍감자",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "걍감자의 타이베이 여행 영상 추천 스팟입니다.",
+    country: "일본",
+    city: "후쿠오카",
+    locationName: "후쿠오카 주요 명소",
+    lat: 33.5904,
+    lng: 130.4017,
+    tags: ["후쿠오카", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "걍감자의 후쿠오카 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "후쿠오카 여행 Vlog | 부모님도 나도 대만족👍 영상 하나로 끝내는 후쿠오카+유후인 4박 5일 효도여행 | 맛집+호텔+료칸+버스투어+쇼핑 다 떠먹여드림",
     highlights: []
@@ -8049,20 +7923,20 @@ const RECENT_VIDEOS = [
     description: "몰디브 신혼여행 브이로그🐠 여기가 천국도,,?🌊 몰디브 리조트🏝 몰디브 상상과 현실ㅣMaldives Vlog #1",
     highlights: []
   },
-  // [뱅이 Bang2tube] 헝가리 부다페스트 - 부다페스트 중앙시장 (2025-12-07)
+  // [뱅이 Bang2tube] 대한민국 속초 - 속초 주요 명소 (2025-12-07)
   {
     id: "auto-gDRgvtCsdBU",
     creator: "뱅이 Bang2tube",
     youtubeId: "gDRgvtCsdBU",
     title: "속초여행 vlog🌊이대로만 가면 돼🦀 대게 킹크랩 속초맛집🐟 속초중앙시장 찐맛집🐚",
     channel: "뱅이 Bang2tube",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "뱅이 Bang2tube의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "뱅이 Bang2tube의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "속초여행 vlog🌊이대로만 가면 돼🦀 대게 킹크랩 속초맛집🐟 속초중앙시장 찐맛집🐚",
     highlights: []
@@ -9507,24 +9381,6 @@ const RECENT_VIDEOS = [
     description: "뿌엥유진 실존..일본여행 가서 프로포즈 했더니..",
     highlights: []
   },
-  // [윪니] 인도 뉴델리 - 뉴델리 델리 (2025-12-07)
-  {
-    id: "auto-ozglMvkWnTw",
-    creator: "윪니",
-    youtubeId: "ozglMvkWnTw",
-    title: "겨울 준비 같이하자구~ ❄️ 외출준비•룩북•베이델리•겨쿨블러셔 (w. 에이블리)",
-    channel: "윪니",
-    country: "인도",
-    city: "뉴델리",
-    locationName: "뉴델리 델리",
-    lat: 28.6139,
-    lng: 77.209,
-    tags: ["뉴델리", "인도", "유튜브추천", "여행"],
-    tip: "윪니의 뉴델리 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "겨울 준비 같이하자구~ ❄️ 외출준비•룩북•베이델리•겨쿨블러셔 (w. 에이블리)",
-    highlights: []
-  },
   // [윪니] 일본 도쿄 - 도쿄 주요 명소 (2025-12-07)
   {
     id: "auto-E9fQ0zh78bc",
@@ -9541,24 +9397,6 @@ const RECENT_VIDEOS = [
     tip: "윪니의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "내 추구미는 모래사장 위에서 해맑게 뛰어다니는 일본st 소녀 ",
-    highlights: []
-  },
-  // [윪니] 페루 리마 - 리마 주요 명소 (2025-12-07)
-  {
-    id: "auto-9KwKztr_u0Q",
-    creator: "윪니",
-    youtubeId: "9KwKztr_u0Q",
-    title: "윪니의 첫 플리마켓 비하인듀 ..(🌸🥹)",
-    channel: "윪니",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "윪니의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-07",
-    description: "윪니의 첫 플리마켓 비하인듀 ..(🌸🥹)",
     highlights: []
   },
   // [지예 JIYE] 대한민국 제주 - 제주 주요 명소 (2026-12-06)
@@ -11649,24 +11487,6 @@ const RECENT_VIDEOS = [
     description: "비엔나 570년 역사를 가진 레스토랑에서 식사를 해봤습니디. ㅣ체코-오스트리아-헝가리 [겨울 동유럽 4화] [4K]",
     highlights: []
   },
-  // [김선우 SUN WOO] 페루 리마 - 리마 주요 명소 (2026-12-07)
-  {
-    id: "auto-MOw_9r0mCYE",
-    creator: "김선우 SUN WOO",
-    youtubeId: "MOw_9r0mCYE",
-    title: "VLOG. 옷장 탈탈 털어서 플리마켓 열기 ..♡ 그리고 상주 여행",
-    channel: "김선우 SUN WOO",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "김선우 SUN WOO의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-12-07",
-    description: "VLOG. 옷장 탈탈 털어서 플리마켓 열기 ..♡ 그리고 상주 여행",
-    highlights: []
-  },
   // [들숨날숨신숨] 대한민국 강릉 - 강릉 주요 명소 (2026-12-06)
   {
     id: "auto-FF0pYJhAoCg",
@@ -12945,20 +12765,20 @@ const RECENT_VIDEOS = [
     description: "🇯🇵 후쿠오카 3박4일 브이로그 | 목표① 맛있는 거 많이 먹기 🍜 ② 몬치치 입양하기 🧸 (둘 다 성공✨ 소소한 몬치치 댓글이벤트🍪)",
     highlights: []
   },
-  // [스몰해피띵즈] 페루 리마 - 리마 주요 명소 (2025-12-07)
+  // [스몰해피띵즈] 호주 시드니 - 시드니 주요 명소 (2025-12-07)
   {
     id: "auto-PhlbjzDRtSg",
     creator: "스몰해피띵즈",
     youtubeId: "PhlbjzDRtSg",
     title: "Sydney EP.3｜엄마랑 찾아낸 보물 같은 로컬 시드니 탐방! 💛 (캐리지웍스마켓·뉴타운·라페루즈)",
     channel: "스몰해피띵즈",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "스몰해피띵즈의 리마 여행 영상 추천 스팟입니다.",
+    country: "호주",
+    city: "시드니",
+    locationName: "시드니 주요 명소",
+    lat: -33.8688,
+    lng: 151.2093,
+    tags: ["시드니", "호주", "유튜브추천", "여행"],
+    tip: "스몰해피띵즈의 시드니 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "Sydney EP.3｜엄마랑 찾아낸 보물 같은 로컬 시드니 탐방! 💛 (캐리지웍스마켓·뉴타운·라페루즈)",
     highlights: []
@@ -13701,42 +13521,6 @@ const RECENT_VIDEOS = [
     description: "우유니 사막 단체투어 후기(일본 투어)",
     highlights: []
   },
-  // [Alpago شناسي 지식램프] 스페인 바르셀로나 - 바르셀로나 주요 명소 (2026-12-06)
-  {
-    id: "auto-HhFoLSRZQYU",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "HhFoLSRZQYU",
-    title: "스페인에서 좌파 패배의 진짜 원인! 앞으로 어떻게 될 것인가?",
-    channel: "Alpago شناسي 지식램프",
-    country: "스페인",
-    city: "바르셀로나",
-    locationName: "바르셀로나 주요 명소",
-    lat: 41.3851,
-    lng: 2.1734,
-    tags: ["바르셀로나", "스페인", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 바르셀로나 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-12-06",
-    description: "스페인에서 좌파 패배의 진짜 원인! 앞으로 어떻게 될 것인가?",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 미국 워싱턴 D.C. - 워싱턴 D.C. 워싱턴 (2026-12-04)
-  {
-    id: "auto-E9tOt1Ep6Mk",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "E9tOt1Ep6Mk",
-    title: "한국인이 잘 모르는 미국 역사의 디테일 🇺🇸 워싱턴 D.C. 근황",
-    channel: "Alpago شناسي 지식램프",
-    country: "미국",
-    city: "워싱턴 D.C.",
-    locationName: "워싱턴 D.C. 워싱턴",
-    lat: 38.9072,
-    lng: -77.0369,
-    tags: ["워싱턴 D.C.", "미국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 워싱턴 D.C. 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-12-04",
-    description: "한국인이 잘 모르는 미국 역사의 디테일 🇺🇸 워싱턴 D.C. 근황",
-    highlights: []
-  },
   // [도링고 doringo] 스위스 인터라켄 - 인터라켄 주요 명소 (2025-12-07)
   {
     id: "auto-pEji4oF7nyw",
@@ -13753,24 +13537,6 @@ const RECENT_VIDEOS = [
     tip: "도링고 doringo의 인터라켄 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
     description: "중미의 스위스라고 불리는 코스타리카 입성기 - 세계여행(74)",
-    highlights: []
-  },
-  // [오지 여행] 대만 이란 - 이란 주요 명소 (2026-12-06)
-  {
-    id: "auto-nWBUmsGvSAc",
-    creator: "오지 여행",
-    youtubeId: "nWBUmsGvSAc",
-    title: "이란의 삶｜병원 앞 벽에 붙은 ",
-    channel: "오지 여행",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "오지 여행의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-12-06",
-    description: "이란의 삶｜병원 앞 벽에 붙은 ",
     highlights: []
   },
   // [오지 여행] 중국 상하이 - 상하이 주요 명소 (2026-12-01)
@@ -14210,7 +13976,7 @@ const RECENT_VIDEOS = [
     id: "auto-NuS4U0Xe8tk",
     creator: "잠티 JamTi",
     youtubeId: "NuS4U0Xe8tk",
-    title: "[사파여행]🇻🇳 \\",
+    title: "[사파여행]🇻🇳 \\\\",
     channel: "잠티 JamTi",
     country: "베트남",
     city: "사파",
@@ -14220,7 +13986,7 @@ const RECENT_VIDEOS = [
     tags: ["사파", "베트남", "유튜브추천", "여행"],
     tip: "잠티 JamTi의 사파 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
-    description: "[사파여행]🇻🇳 \\",
+    description: "[사파여행]🇻🇳 \\\\",
     highlights: []
   },
   // [잠티 JamTi] 베트남 사파 - 사파 주요 명소 (2025-12-07)
@@ -14228,7 +13994,7 @@ const RECENT_VIDEOS = [
     id: "auto-oAs00oTgSTA",
     creator: "잠티 JamTi",
     youtubeId: "oAs00oTgSTA",
-    title: "[사파여행]🇻🇳 \\",
+    title: "[사파여행]🇻🇳 \\\\",
     channel: "잠티 JamTi",
     country: "베트남",
     city: "사파",
@@ -14238,7 +14004,7 @@ const RECENT_VIDEOS = [
     tags: ["사파", "베트남", "유튜브추천", "여행"],
     tip: "잠티 JamTi의 사파 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
-    description: "[사파여행]🇻🇳 \\",
+    description: "[사파여행]🇻🇳 \\\\",
     highlights: []
   },
   // [잠티 JamTi] 베트남 하노이 - 하노이 주요 명소 (2025-12-07)
@@ -14300,7 +14066,7 @@ const RECENT_VIDEOS = [
     id: "auto-mfNH-vXkjug",
     creator: "잠티 JamTi",
     youtubeId: "mfNH-vXkjug",
-    title: "[대만여행]🇹🇼 \\",
+    title: "[대만여행]🇹🇼 \\\\",
     channel: "잠티 JamTi",
     country: "대만",
     city: "타이베이",
@@ -14310,7 +14076,7 @@ const RECENT_VIDEOS = [
     tags: ["타이베이", "대만", "유튜브추천", "여행"],
     tip: "잠티 JamTi의 타이베이 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-07",
-    description: "[대만여행]🇹🇼 \\",
+    description: "[대만여행]🇹🇼 \\\\",
     highlights: []
   },
   // [잠티 JamTi] 대만 타이베이 - 타이베이 주요 명소 (2025-12-07)
@@ -18062,7 +17828,7 @@ const RECENT_VIDEOS = [
     id: "auto-dbdOzT1H8Kk",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "dbdOzT1H8Kk",
-    title: "한국과 일본을 동시에 감동시킨 \\\\",
+    title: "한국과 일본을 동시에 감동시킨 \\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "일본",
     city: "도쿄",
@@ -18072,7 +17838,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "잡식맨 JOBXICMAN의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-28",
-    description: "한국과 일본을 동시에 감동시킨 \\\\",
+    description: "한국과 일본을 동시에 감동시킨 \\\\\\\\",
     highlights: []
   },
   // [황세유기] 베트남 다낭 - 다낭 주요 명소 (2026-11-29)
@@ -18506,24 +18272,6 @@ const RECENT_VIDEOS = [
     tip: "가오니의 메뉴판GAONI의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-01",
     description: "먹방브이로그) 먹킷리스트 뿌수는 계절 가을! 닭강정 먹으러 속초로!!!!!",
-    highlights: []
-  },
-  // [가오니의 메뉴판GAONI] 페루 리마 - 리마 주요 명소 (2026-10-01)
-  {
-    id: "auto-lNOaBRVRA9k",
-    creator: "가오니의 메뉴판GAONI",
-    youtubeId: "lNOaBRVRA9k",
-    title: "먹방브이로그) 소식가 가족들사이에서 혼자 돌연변이가된..ㅋ🥹 (춘리마라 마라샹궈+ 크림새우+항정살/불닭+뿌링칠리스/디저트먹방/하트티라미수/티라미수 먹방/소금빵생새우/가래떡떡볶이",
-    channel: "가오니의 메뉴판GAONI",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "가오니의 메뉴판GAONI의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-01",
-    description: "먹방브이로그) 소식가 가족들사이에서 혼자 돌연변이가된..ㅋ🥹 (춘리마라 마라샹궈+ 크림새우+항정살/불닭+뿌링칠리스/디저트먹방/하트티라미수/티라미수 먹방/소금빵생새우/가래떡떡볶이",
     highlights: []
   },
   // [가오니의 메뉴판GAONI] 일본 도쿄 - 도쿄 주요 명소 (2026-09-01)
@@ -19156,24 +18904,6 @@ const RECENT_VIDEOS = [
     description: "입맛 도는 계절..🍜 외식비만 NN만원 쓴 한달간의 일본 먹방 모음.zip 🇯🇵🍣(feat. 탄수화물 중독 한일커플)",
     highlights: []
   },
-  // [여행프로 만프로] 베트남 사파 - 사파 주요 명소 (2026-11-28)
-  {
-    id: "auto-_i37rOE-798",
-    creator: "여행프로 만프로",
-    youtubeId: "_i37rOE-798",
-    title: "아프리카 8일, 이렇게까지 다 보여준다고? 폭포·사파리·희망봉 (NO쇼핑)",
-    channel: "여행프로 만프로",
-    country: "베트남",
-    city: "사파",
-    locationName: "사파 주요 명소",
-    lat: 22.3364,
-    lng: 103.8438,
-    tags: ["사파", "베트남", "유튜브추천", "여행"],
-    tip: "여행프로 만프로의 사파 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-28",
-    description: "아프리카 8일, 이렇게까지 다 보여준다고? 폭포·사파리·희망봉 (NO쇼핑)",
-    highlights: []
-  },
   // [여행프로 만프로] 헝가리 부다페스트 - 부다페스트 주요 명소 (2026-11-24)
   {
     id: "auto-ok_Kr2vGXQg",
@@ -19442,24 +19172,6 @@ const RECENT_VIDEOS = [
     tip: "횬잇의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-24",
     description: "도쿄여행 3편🗼츠지한보다 맛있는 카이센동 찾음! 사케 무제한 스시 오마카세, 롯폰기 일루미네이션 오픈날까지",
-    highlights: []
-  },
-  // [윤요기 YUNYOGI] 대만 타이베이 - 타이베이 주요 명소 (2026-11-25)
-  {
-    id: "auto-6gBnzMxf-9E",
-    creator: "윤요기 YUNYOGI",
-    youtubeId: "6gBnzMxf-9E",
-    title: "✨️잘 사고 잘 쓰고 있는 대만족템✨️ 3초 마스크팩, 혈당차, 생강차, 말랑핏 인생플랫슈즈, 밍크퍼가방 | 애정템",
-    channel: "윤요기 YUNYOGI",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행"],
-    tip: "윤요기 YUNYOGI의 타이베이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-25",
-    description: "✨️잘 사고 잘 쓰고 있는 대만족템✨️ 3초 마스크팩, 혈당차, 생강차, 말랑핏 인생플랫슈즈, 밍크퍼가방 | 애정템",
     highlights: []
   },
   // [수앤류] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-11-28)
@@ -19732,24 +19444,6 @@ const RECENT_VIDEOS = [
     description: "관광객은 모르는 베트남의 숨겨진 마을",
     highlights: []
   },
-  // [INBORA인보라] 중국 시안 - 시안 주요 명소 (2026-11-30)
-  {
-    id: "auto-vy7g6O3lMds",
-    creator: "INBORA인보라",
-    youtubeId: "vy7g6O3lMds",
-    title: "❨광고❌❩ ✷12월 올영세일✷ 구매전에 안보면 100%후회함🔥 핫한 신상 살지 말지 딱 정해줄게‼️ㅣ투슬래시포 한정판,네이밍 신상립, 프레시안 모브, 얼터&홀리카 섀도우 등",
-    channel: "INBORA인보라",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행"],
-    tip: "INBORA인보라의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-30",
-    description: "❨광고❌❩ ✷12월 올영세일✷ 구매전에 안보면 100%후회함🔥 핫한 신상 살지 말지 딱 정해줄게‼️ㅣ투슬래시포 한정판,네이밍 신상립, 프레시안 모브, 얼터&홀리카 섀도우 등",
-    highlights: []
-  },
   // [아일랜드 트래블러] 일본 도쿄 - 도쿄 주요 명소 (2026-11-29)
   {
     id: "auto-h6j2pios3RA",
@@ -19791,7 +19485,7 @@ const RECENT_VIDEOS = [
     id: "auto-TvRsmE4B8zI",
     creator: "CKOONY",
     youtubeId: "TvRsmE4B8zI",
-    title: "\\\\",
+    title: "\\\\\\\\",
     channel: "CKOONY",
     country: "이탈리아",
     city: "로마",
@@ -19801,7 +19495,7 @@ const RECENT_VIDEOS = [
     tags: ["로마", "이탈리아", "유튜브추천", "여행"],
     tip: "CKOONY의 로마 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-29",
-    description: "\\\\",
+    description: "\\\\\\\\",
     highlights: []
   },
   // [난롱이] 포르투갈 포르투 - 포르투 주요 명소 (2026-11-26)
@@ -19948,24 +19642,6 @@ const RECENT_VIDEOS = [
     description: "[Hawaii]🇺🇸8박 10일 하와이 브이로그 | 스노쿨링 명소 샥스코브 | 쉐라톤 와이키키 | 돌고래 카할라 호텔 | 노스쇼어 | 할렐쿨라니 오키드 | 하와이 맛집 | 마구로스팟",
     highlights: []
   },
-  // [아침엔봄] 일본 고치 - 고치 주요 명소 (2026-11-29)
-  {
-    id: "auto-cthprx4Y7p0",
-    creator: "아침엔봄",
-    youtubeId: "cthprx4Y7p0",
-    title: "늦가을 집순이 브이로그🍎 주말집밥과 아침메뉴, 곰솥 가득 마녀수프 끓이고 결국 사고치는 일상",
-    channel: "아침엔봄",
-    country: "일본",
-    city: "고치",
-    locationName: "고치 주요 명소",
-    lat: 33.5588,
-    lng: 133.5312,
-    tags: ["고치", "일본", "유튜브추천", "여행"],
-    tip: "아침엔봄의 고치 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-29",
-    description: "늦가을 집순이 브이로그🍎 주말집밥과 아침메뉴, 곰솥 가득 마녀수프 끓이고 결국 사고치는 일상",
-    highlights: []
-  },
   // [햅삐찌링] 브라질 리우데자네이루 - 리우데자네이루 주요 명소 (2026-11-26)
   {
     id: "auto-SNok0hnLTyc",
@@ -20054,24 +19730,6 @@ const RECENT_VIDEOS = [
     tip: "인싸돌 [ Wandering Soo ]의 타슈켄트 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-27",
     description: "멜론 품종만 60가지 이상? 1년에 딱 3일 전부 공짜인 사막 축제 현장 - 우즈베키스탄🇺🇿[05]",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 미국 뉴욕 - 뉴욕 주요 명소 (2026-11-30)
-  {
-    id: "auto-7rVR6qNO3Ls",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "7rVR6qNO3Ls",
-    title: "호르무즈 해협의 긴박한 상황, 중동 전쟁 결국 유럽까지 번졌다! “미국 없이도 이란 친다” 모사드의 독주?",
-    channel: "Alpago شناسي 지식램프",
-    country: "미국",
-    city: "뉴욕",
-    locationName: "뉴욕 주요 명소",
-    lat: 40.7128,
-    lng: -74.006,
-    tags: ["뉴욕", "미국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 뉴욕 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-30",
-    description: "호르무즈 해협의 긴박한 상황, 중동 전쟁 결국 유럽까지 번졌다! “미국 없이도 이란 친다” 모사드의 독주?",
     highlights: []
   },
   // [한란 HANRAN] 콜롬비아 보고타 - 보고타 주요 명소 (2026-05-04)
@@ -20187,7 +19845,7 @@ const RECENT_VIDEOS = [
     id: "auto-_fYw2hO7i2Q",
     creator: "현빤세여 Hppan",
     youtubeId: "_fYw2hO7i2Q",
-    title: "\\\\",
+    title: "\\\\\\\\",
     channel: "현빤세여 Hppan",
     country: "우즈베키스탄",
     city: "타슈켄트",
@@ -20197,7 +19855,7 @@ const RECENT_VIDEOS = [
     tags: ["타슈켄트", "우즈베키스탄", "유튜브추천", "여행", "맛집", "푸드투어"],
     tip: "현빤세여 Hppan의 타슈켄트 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-27",
-    description: "\\\\",
+    description: "\\\\\\\\",
     highlights: []
   },
   // [현빤세여 Hppan] 조지아 트빌리시 - 트빌리시 주요 명소 (2026-11-20)
@@ -20691,7 +20349,7 @@ const RECENT_VIDEOS = [
     id: "auto-9Q4h-wW5DPM",
     creator: "웅진 고웨이 GO WAY",
     youtubeId: "9Q4h-wW5DPM",
-    title: "\\\\",
+    title: "\\\\\\\\",
     channel: "웅진 고웨이 GO WAY",
     country: "일본",
     city: "도쿄",
@@ -20701,7 +20359,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "웅진 고웨이 GO WAY의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-28",
-    description: "\\\\",
+    description: "\\\\\\\\",
     highlights: []
   },
   // [먹뷰리] 이탈리아 포지타노 - 포지타노 주요 명소 (2026-11-30)
@@ -20745,7 +20403,7 @@ const RECENT_VIDEOS = [
     id: "auto-VUwlMqGNvTw",
     creator: "여행가 제이",
     youtubeId: "VUwlMqGNvTw",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "여행가 제이",
     country: "일본",
     city: "도쿄",
@@ -20755,7 +20413,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "여행가 제이의 실전 노하우가 담긴 도쿄 여행지입니다.",
     publishedAt: "2026-11-23",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [또떠남] 중국 상하이 - 상하이 주요 명소 (2026-11-23)
@@ -20884,24 +20542,6 @@ const RECENT_VIDEOS = [
     description: "홍콩 한복판 최악의 슬럼가에서 혼자 24시간 지내보기",
     highlights: []
   },
-  // [세빈 SEBIN] 페루 리마 - 리마 주요 명소 (2026-11-23)
-  {
-    id: "auto-gttMbS2FJdg",
-    creator: "세빈 SEBIN",
-    youtubeId: "gttMbS2FJdg",
-    title: "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
-    channel: "세빈 SEBIN",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "세빈 SEBIN의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-23",
-    description: "이사, 플리마켓 그리고 1일 육아까지,,🍼 정신없었던 3일 브이로그",
-    highlights: []
-  },
   // [만빈] 몽골 울란바토르 - 울란바토르 주요 명소 (2026-11-23)
   {
     id: "auto-lgd3x9301NI",
@@ -21008,24 +20648,6 @@ const RECENT_VIDEOS = [
     tip: "여행윤Tripyun의 파리 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-23",
     description: "월간 독립기 11월호 𝙚𝙥.𝟭𝟭: 매년 노로바이러스 걸리면서도 굴에 미친 자의 프랑스식 굴찜 #퓨리콜",
-    highlights: []
-  },
-  // [지윤일기Jiyundiary] 대한민국 용인 - 용인 주요 명소 (2026-11-23)
-  {
-    id: "auto-8u1CQraocKI",
-    creator: "지윤일기Jiyundiary",
-    youtubeId: "8u1CQraocKI",
-    title: "이거 알면 무조건 합격! 면접 잘보는 필승법🔥 용인외고 • 연세대 • 아나운서까지 면접으로 뚫은 비결",
-    channel: "지윤일기Jiyundiary",
-    country: "대한민국",
-    city: "용인",
-    locationName: "용인 주요 명소",
-    lat: 37.2411,
-    lng: 127.1776,
-    tags: ["용인", "대한민국", "유튜브추천", "여행"],
-    tip: "지윤일기Jiyundiary의 용인 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-23",
-    description: "이거 알면 무조건 합격! 면접 잘보는 필승법🔥 용인외고 • 연세대 • 아나운서까지 면접으로 뚫은 비결",
     highlights: []
   },
   // [강쥐G] 중국 상하이 - 상하이 주요 명소 (2026-11-23)
@@ -21368,24 +20990,6 @@ const RECENT_VIDEOS = [
     tip: "slowoody 슬로우디의 서울 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-22",
     description: "새로운 계절의 결을 따라, 천천히 물들어가는 서울의 가을 | 삼청동 안국 용산 | Seoul Slowly Turning into Autumn",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 대만 이란 - 이란 주요 명소 (2026-11-22)
-  {
-    id: "auto--uMTQUzWmYY",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "-uMTQUzWmYY",
-    title: "내전 일촉즉발까지 갔던 이라크, 24시간 만에 극적 타결된 결정적 이유 | 트럼프의 압박과 이란의 개입",
-    channel: "Alpago شناسي 지식램프",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-22",
-    description: "내전 일촉즉발까지 갔던 이라크, 24시간 만에 극적 타결된 결정적 이유 | 트럼프의 압박과 이란의 개입",
     highlights: []
   },
   // [현빤세여 Hppan] 조지아 트빌리시 - 트빌리시 주요 명소 (2026-11-22)
@@ -23632,7 +23236,7 @@ const RECENT_VIDEOS = [
     id: "auto-zKVtwaUP0uY",
     creator: "LeoJ Makeup",
     youtubeId: "zKVtwaUP0uY",
-    title: "나라에서 집도 준다구요…??❗️유튜브 최초❗️ \\\\\\\\\\\\\\\\",
+    title: "나라에서 집도 준다구요…??❗️유튜브 최초❗️ \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "LeoJ Makeup",
     country: "아랍에미리트",
     city: "두바이",
@@ -23642,7 +23246,7 @@ const RECENT_VIDEOS = [
     tags: ["두바이", "아랍에미리트", "유튜브추천", "여행"],
     tip: "LeoJ Makeup의 두바이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-22",
-    description: "나라에서 집도 준다구요…??❗️유튜브 최초❗️ \\\\\\\\\\\\\\\\",
+    description: "나라에서 집도 준다구요…??❗️유튜브 최초❗️ \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Heejoo 희주] 아랍에미리트 두바이 - 두바이 주요 명소 (2026-11-22)
@@ -23661,24 +23265,6 @@ const RECENT_VIDEOS = [
     tip: "Heejoo 희주의 두바이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-22",
     description: "여기에서 살고 싶어요.. 그저 감탄만 나오는 두바이🏜️ feat. 효진,에바",
-    highlights: []
-  },
-  // [지윤일기Jiyundiary] 아랍에미리트 두바이 - 두바이 주요 명소 (2026-11-22)
-  {
-    id: "auto-oZM8sZOcQws",
-    creator: "지윤일기Jiyundiary",
-    youtubeId: "oZM8sZOcQws",
-    title: "vlog. 곧 결혼하는 커플의 두바이에서 생긴 일..🐪 | 4박6일 여행 브이로그 | 미슐랭 식당 추천, 가성비 호텔, 사막투어, 보트투어, 두바이몰 분수쇼",
-    channel: "지윤일기Jiyundiary",
-    country: "아랍에미리트",
-    city: "두바이",
-    locationName: "두바이 주요 명소",
-    lat: 25.2048,
-    lng: 55.2708,
-    tags: ["두바이", "아랍에미리트", "유튜브추천", "여행"],
-    tip: "지윤일기Jiyundiary의 두바이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-22",
-    description: "vlog. 곧 결혼하는 커플의 두바이에서 생긴 일..🐪 | 4박6일 여행 브이로그 | 미슐랭 식당 추천, 가성비 호텔, 사막투어, 보트투어, 두바이몰 분수쇼",
     highlights: []
   },
   // [강쥐G] 아랍에미리트 두바이 - 두바이 주요 명소 (2026-11-22)
@@ -29047,7 +28633,7 @@ const RECENT_VIDEOS = [
     id: "auto-W-6eU1ABQiQ",
     creator: "시도 sido",
     youtubeId: "W-6eU1ABQiQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "시도 sido",
     country: "대만",
     city: "타이베이",
@@ -29057,7 +28643,7 @@ const RECENT_VIDEOS = [
     tags: ["타이베이", "대만", "유튜브추천", "여행"],
     tip: "시도 sido의 대만 타이베이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-22",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [이자반] 대만 타이베이 - 타이베이 주요 명소 (2026-11-22)
@@ -30869,24 +30455,6 @@ const RECENT_VIDEOS = [
     description: "유튜브기름끼 빼고 진짜 힐링하러 간 30대 여자들의 제주여행🍊  【제주2】",
     highlights: []
   },
-  // [명예영국인 world] 대만 이란 - 이란 주요 명소 (2026-11-17)
-  {
-    id: "auto-kbAIWokfulk",
-    creator: "명예영국인 world",
-    youtubeId: "kbAIWokfulk",
-    title: "걱정이란 이름의 비난 ㅗ (가족 ver) ",
-    channel: "명예영국인 world",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "명예영국인 world의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-17",
-    description: "걱정이란 이름의 비난 ㅗ (가족 ver) ",
-    highlights: []
-  },
   // [햅삐찌링] 아르헨티나 부에노스아이레스 - 부에노스아이레스 주요 명소 (2026-11-17)
   {
     id: "auto-OmPg-n0qUhY",
@@ -31950,24 +31518,6 @@ const RECENT_VIDEOS = [
     description: "🇯🇵 교토 근교 소도시 여행 ep. 2 | 시간이 멈춘듯한 어촌 마을과 일본 3대 절경",
     highlights: []
   },
-  // [최종시안] 중국 시안 - 시안 주요 명소 (2026-11-14)
-  {
-    id: "auto-qZNw0cl19Dg",
-    creator: "최종시안",
-    youtubeId: "qZNw0cl19Dg",
-    title: "광고❌코덕 이시안이 탈탈 털어온 청담 키츠 샵 꿀팁💄핑크브라운 내추럴 메이크업 &가을 베이스•애교살 팁⎟은비쌤 추천템, 업스타일 공주헤어✨.mov",
-    channel: "최종시안",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행"],
-    tip: "최종시안의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-14",
-    description: "광고❌코덕 이시안이 탈탈 털어온 청담 키츠 샵 꿀팁💄핑크브라운 내추럴 메이크업 &가을 베이스•애교살 팁⎟은비쌤 추천템, 업스타일 공주헤어✨.mov",
-    highlights: []
-  },
   // [마마스 트래블 mama] 중국 상하이 - 상하이 주요 명소 (2026-11-14)
   {
     id: "auto-dMz3yauOH_k",
@@ -32400,24 +31950,6 @@ const RECENT_VIDEOS = [
     description: "다낭에서 조금만 벗어났는데 이런 풍경이?! 베트남 옛 수도 후에 여행",
     highlights: []
   },
-  // [틴즈 Tintz] 대만 이란 - 이란 주요 명소 (2026-11-13)
-  {
-    id: "auto-rR5Q0LNaDuc",
-    creator: "틴즈 Tintz",
-    youtubeId: "rR5Q0LNaDuc",
-    title: "08년생 여고생 겸 인플루엔자의 일주일이란 . . .",
-    channel: "틴즈 Tintz",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "틴즈 Tintz의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-13",
-    description: "08년생 여고생 겸 인플루엔자의 일주일이란 . . .",
-    highlights: []
-  },
   // [동찬베리 berry travel] 베트남 다낭 - 다낭 주요 명소 (2026-11-13)
   {
     id: "auto-81iRM9xcnJI",
@@ -32470,24 +32002,6 @@ const RECENT_VIDEOS = [
     tip: "고요비koyobi의 서울 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-13",
     description: "서울토박이의 혼자서울🌃남대문시장 말고 여기!가을 남산과 부암동 풀코스🍁☕️",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 미국 뉴욕 - 뉴욕 주요 명소 (2026-11-13)
-  {
-    id: "auto-mxDi0ijMaqY",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "mxDi0ijMaqY",
-    title: "트럼프, 네타냐후와 대판 싸웠다? 미국-이란 전쟁 전격 중단 신호!",
-    channel: "Alpago شناسي 지식램프",
-    country: "미국",
-    city: "뉴욕",
-    locationName: "뉴욕 주요 명소",
-    lat: 40.7128,
-    lng: -74.006,
-    tags: ["뉴욕", "미국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 뉴욕 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-13",
-    description: "트럼프, 네타냐후와 대판 싸웠다? 미국-이란 전쟁 전격 중단 신호!",
     highlights: []
   },
   // [스테이] 중국 상하이 - 상하이 주요 명소 (2026-11-13)
@@ -33228,24 +32742,6 @@ const RECENT_VIDEOS = [
     description: "🇬🇧 런던 여행 하루만에 사랑에 빠져버린 썰, 런던 브이로그",
     highlights: []
   },
-  // [해시킴] 대만 이란 - 이란 주요 명소 (2026-11-09)
-  {
-    id: "auto-hmJsQsvTv48",
-    creator: "해시킴",
-    youtubeId: "hmJsQsvTv48",
-    title: "나의 말 못할 고민 해결법이란..? 살 다 뺐는데 다시 입터지는 날들 흑..",
-    channel: "해시킴",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "해시킴의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-09",
-    description: "나의 말 못할 고민 해결법이란..? 살 다 뺐는데 다시 입터지는 날들 흑..",
-    highlights: []
-  },
   // [센님 Sennim] 일본 도쿄 - 도쿄 주요 명소 (2026-11-09)
   {
     id: "auto--lhluzIq_9Y",
@@ -33352,24 +32848,6 @@ const RECENT_VIDEOS = [
     tip: "sookoh 수코의 나고야 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-09",
     description: "나혼자 나고야 총합본🥢일본의 대전? 일단 빵은 맛있음",
-    highlights: []
-  },
-  // [현주zip] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-11-09)
-  {
-    id: "auto-vznYliWmNXs",
-    creator: "현주zip",
-    youtubeId: "vznYliWmNXs",
-    title: "나혼자 당일치기 진주여행🦭10점만점 완벽 뚜벅이코스(중앙시장 맛집,진주 카페투어,소금빵맛집 오픈런,피크닉스팟 추천)",
-    channel: "현주zip",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "현주zip의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-09",
-    description: "나혼자 당일치기 진주여행🦭10점만점 완벽 뚜벅이코스(중앙시장 맛집,진주 카페투어,소금빵맛집 오픈런,피크닉스팟 추천)",
     highlights: []
   },
   // [gogossi 고고씨] 일본 도쿄 - 도쿄 주요 명소 (2026-11-09)
@@ -34398,24 +33876,6 @@ const RECENT_VIDEOS = [
     description: "[ESP] 🇰🇷🇲🇽 Intenté escribir Calaveritas en español.. (Perdón por mi español😂) 💀🌼",
     highlights: []
   },
-  // [Alpago شناسي 지식램프] 미국 뉴욕 - 뉴욕 주요 명소 (2026-11-09)
-  {
-    id: "auto-p1-jEN9RA1g",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "p1-jEN9RA1g",
-    title: "한국 언론이 절대 말해주지 않는 미국 중간선거의 비하인드",
-    channel: "Alpago شناسي 지식램프",
-    country: "미국",
-    city: "뉴욕",
-    locationName: "뉴욕 주요 명소",
-    lat: 40.7128,
-    lng: -74.006,
-    tags: ["뉴욕", "미국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 뉴욕 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-09",
-    description: "한국 언론이 절대 말해주지 않는 미국 중간선거의 비하인드",
-    highlights: []
-  },
   // [현빤세여 Hppan] 튀르키예 이스탄불 - 이스탄불 주요 명소 (2026-11-09)
   {
     id: "auto-ktQp0VTHzyg",
@@ -34540,24 +34000,6 @@ const RECENT_VIDEOS = [
     tip: "라젤Razel의 바르셀로나 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-09",
     description: "⚽️ 스페인은 핑계고 .. 축구 보러 스페인 가는 사람의 유럽여행 짐싸기 🧳 Pack with me ! 축구 유니폼부터 코디, 편한 신발, 소매치기 방지템?까지 싹 다 보여드림 💦",
-    highlights: []
-  },
-  // [앵두 AENGDU] 페루 리마 - 리마 주요 명소 (2026-11-09)
-  {
-    id: "auto-Y18AmIfszUc",
-    creator: "앵두 AENGDU",
-    youtubeId: "Y18AmIfszUc",
-    title: "가을 붙잡기 브이로그.. 하객룩 모음zip • 연희동 나들이 • 플리마켓",
-    channel: "앵두 AENGDU",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "앵두 AENGDU의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-09",
-    description: "가을 붙잡기 브이로그.. 하객룩 모음zip • 연희동 나들이 • 플리마켓",
     highlights: []
   },
   // [뚜벅뚜벅 서부남] 일본 가고시마 - 가고시마 주요 명소 (2026-11-09)
@@ -34817,7 +34259,7 @@ const RECENT_VIDEOS = [
     id: "auto-XqAcal37RmY",
     creator: "우리스라",
     youtubeId: "XqAcal37RmY",
-    title: "🇯🇵나 홀로 후쿠오카 여행 \\\\\\\\\\\\\\\\",
+    title: "🇯🇵나 홀로 후쿠오카 여행 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "우리스라",
     country: "일본",
     city: "후쿠오카",
@@ -34827,7 +34269,7 @@ const RECENT_VIDEOS = [
     tags: ["후쿠오카", "일본", "유튜브추천", "여행"],
     tip: "우리스라의 후쿠오카 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-09",
-    description: "🇯🇵나 홀로 후쿠오카 여행 \\\\\\\\\\\\\\\\",
+    description: "🇯🇵나 홀로 후쿠오카 여행 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [haleyard] 일본 도쿄 - 도쿄 주요 명소 (2026-11-09)
@@ -35494,24 +34936,6 @@ const RECENT_VIDEOS = [
     tip: "좋은희Joeunhee의 뉴욕 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-02",
     description: "두 번째 미국여행 떠나기 전 3일 브이로그...무계획 인간이 여행을 준비하는 법🔥",
-    highlights: []
-  },
-  // [예소리SSOL] 중국 쑤저우 - 쑤저우 소주 (2026-11-02)
-  {
-    id: "auto-ai4xPujq-nQ",
-    creator: "예소리SSOL",
-    youtubeId: "ai4xPujq-nQ",
-    title: "[먹방vlog] 귀국음식 메뉴조합 어때유 소주 땡길것이야~_ 삼순이 정식+물닭갈비+솥뚜껑 닭볶음탕+참치회+삼겹살+간장새우+족발+중단발",
-    channel: "예소리SSOL",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "예소리SSOL의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-02",
-    description: "[먹방vlog] 귀국음식 메뉴조합 어때유 소주 땡길것이야~_ 삼순이 정식+물닭갈비+솥뚜껑 닭볶음탕+참치회+삼겹살+간장새우+족발+중단발",
     highlights: []
   },
   // [맛쫑tour] 대만 타이베이 - 타이베이 주요 명소 (2026-11-02)
@@ -36396,30 +35820,12 @@ const RECENT_VIDEOS = [
     description: "한국을 떠나서도, 여전히 한국을 잊지 못하는 우즈베키스탄 사람들 - 우즈베키스탄🇺🇿[03]",
     highlights: []
   },
-  // [Alpago شناسي 지식램프] 브라질 리우데자네이루 - 리우데자네이루 주요 명소 (2026-11-02)
-  {
-    id: "auto-xhpNFYOgePE",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "xhpNFYOgePE",
-    title: "룰라의 기적적인 재집권! 🇧🇷 10분 만에 끝내는 브라질 정치 잔혹사",
-    channel: "Alpago شناسي 지식램프",
-    country: "브라질",
-    city: "리우데자네이루",
-    locationName: "리우데자네이루 주요 명소",
-    lat: -22.9068,
-    lng: -43.1729,
-    tags: ["리우데자네이루", "브라질", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 리우데자네이루 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-11-02",
-    description: "룰라의 기적적인 재집권! 🇧🇷 10분 만에 끝내는 브라질 정치 잔혹사",
-    highlights: []
-  },
   // [현빤세여 Hppan] 튀르키예 이스탄불 - 이스탄불 주요 명소 (2026-11-02)
   {
     id: "auto-BGGdc5uo7Hg",
     creator: "현빤세여 Hppan",
     youtubeId: "BGGdc5uo7Hg",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "현빤세여 Hppan",
     country: "튀르키예",
     city: "이스탄불",
@@ -36429,7 +35835,7 @@ const RECENT_VIDEOS = [
     tags: ["이스탄불", "튀르키예", "유튜브추천", "여행"],
     tip: "현빤세여 Hppan의 이스탄불 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-11-02",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [현빤세여 Hppan] 튀르키예 이스탄불 - 이스탄불 주요 명소 (2026-11-02)
@@ -36815,7 +36221,7 @@ const RECENT_VIDEOS = [
     id: "auto-qvEOt1k4OMI",
     creator: "여행가 제이",
     youtubeId: "qvEOt1k4OMI",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "여행가 제이",
     country: "베트남",
     city: "다낭",
@@ -36825,7 +36231,7 @@ const RECENT_VIDEOS = [
     tags: ["다낭", "베트남", "유튜브추천", "여행"],
     tip: "여행가 제이의 실전 노하우가 담긴 다낭 여행지입니다.",
     publishedAt: "2026-11-02",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Joe튜브] 인도네시아 발리 - 발리 주요 명소 (2026-11-02)
@@ -37548,24 +36954,6 @@ const RECENT_VIDEOS = [
     description: "[지윤in태국🇹🇭] 먹짱이 돌아왔다 파타야 브이로그🍜 | 태국만 8번 간 가족의 로컬먹방여행, 쌀국수러버, 로컬맛집, 호텔추천, 태국쇼핑리스트, 코란섬, 마사지집, pattaya🩷",
     highlights: []
   },
-  // [우나 woo na] 모로코 페스 - 페스 주요 명소 (2026-10-26)
-  {
-    id: "auto-3R0fr2ZNnY8",
-    creator: "우나 woo na",
-    youtubeId: "3R0fr2ZNnY8",
-    title: "vlog | 일상 | 집밥 | 결혼식 | 페스티벌",
-    channel: "우나 woo na",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "우나 woo na의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-26",
-    description: "vlog | 일상 | 집밥 | 결혼식 | 페스티벌",
-    highlights: []
-  },
   // [하이슬기 Hi Seulgi] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-10-26)
   {
     id: "auto-ipnHh7s8ybc",
@@ -37888,24 +37276,6 @@ const RECENT_VIDEOS = [
     tip: "서귀포댁 제이의 제주 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-26",
     description: "🍊제주도민이 직접 가본 제주 맛집 추천 | 실패 없는 제주맛집 투어🍜",
-    highlights: []
-  },
-  // [전채연 CHAEYEON JEON] 일본 사가 - 사가 주요 명소 (2026-10-26)
-  {
-    id: "auto-0cRNQWtLi5Y",
-    creator: "전채연 CHAEYEON JEON",
-    youtubeId: "0cRNQWtLi5Y",
-    title: "(vlog)도합 7만 크리에이터의 일상💽 홈케어하고 행사가고 데이트하고 효소찜질받고 가을맞이 염색하고 ... 사니까 살아진다!",
-    channel: "전채연 CHAEYEON JEON",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "전채연 CHAEYEON JEON의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-26",
-    description: "(vlog)도합 7만 크리에이터의 일상💽 홈케어하고 행사가고 데이트하고 효소찜질받고 가을맞이 염색하고 ... 사니까 살아진다!",
     highlights: []
   },
   // [두딱] 중국 하얼빈 - 하얼빈 주요 명소 (2026-10-26)
@@ -39209,7 +38579,7 @@ const RECENT_VIDEOS = [
     id: "auto-vCIoW9k6b-I",
     creator: "소풍족",
     youtubeId: "vCIoW9k6b-I",
-    title: "중국인들 사이에서 안세영 선수 응원하기^0^// \\\\\\\\\\\\\\\\",
+    title: "중국인들 사이에서 안세영 선수 응원하기^0^// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "소풍족",
     country: "중국",
     city: "선전",
@@ -39219,7 +38589,7 @@ const RECENT_VIDEOS = [
     tags: ["선전", "중국", "유튜브추천", "여행"],
     tip: "소풍족의 선전 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
-    description: "중국인들 사이에서 안세영 선수 응원하기^0^// \\\\\\\\\\\\\\\\",
+    description: "중국인들 사이에서 안세영 선수 응원하기^0^// \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [이지호이죠_JiHo] 몽골 울란바토르 - 울란바토르 주요 명소 (2026-10-24)
@@ -39238,24 +38608,6 @@ const RECENT_VIDEOS = [
     tip: "이지호이죠_JiHo의 울란바토르 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "차 안에서만 8시간 실화냐...멀쩡한 날이 없는 7박 8일 겨울 몽골 2화🇲🇳",
-    highlights: []
-  },
-  // [혜비 hye bbii] 일본 사가 - 사가 주요 명소 (2026-10-24)
-  {
-    id: "auto-FzQebDaovlE",
-    creator: "혜비 hye bbii",
-    youtubeId: "FzQebDaovlE",
-    title: "이사가 코앞..🏠 소품 사고 주방 대청소하고~🧼 하객룩 쇼핑(ft. 마시모두띠). 출근 도시락 싸기. 요즘 빠진 감요거트🍊",
-    channel: "혜비 hye bbii",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "혜비 hye bbii의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "이사가 코앞..🏠 소품 사고 주방 대청소하고~🧼 하객룩 쇼핑(ft. 마시모두띠). 출근 도시락 싸기. 요즘 빠진 감요거트🍊",
     highlights: []
   },
   // [혜비 hye bbii] 대한민국 부산 - 부산 주요 명소 (2026-10-24)
@@ -39832,24 +39184,6 @@ const RECENT_VIDEOS = [
     tip: "유유타이거의 부산 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "부산 여행에 후기가 안 좋은 워터파크에 갔는데 벌어진 일 [부산 여행 브이로그 1편]",
-    highlights: []
-  },
-  // [상희sanghui] 페루 리마 - 리마 주요 명소 (2026-10-24)
-  {
-    id: "auto-hnoASPcoeTI",
-    creator: "상희sanghui",
-    youtubeId: "hnoASPcoeTI",
-    title: "Vlog | 환도통증 이겨내기.. | 집콕 일상 | 집밥 레시피 | 임산부 운동 | 이태원 빈티지 플리마켓",
-    channel: "상희sanghui",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "상희sanghui의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "Vlog | 환도통증 이겨내기.. | 집콕 일상 | 집밥 레시피 | 임산부 운동 | 이태원 빈티지 플리마켓",
     highlights: []
   },
   // [령령 Ryeongryeong] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-10-24)
@@ -40631,7 +39965,7 @@ const RECENT_VIDEOS = [
     id: "auto-vmugOkwmGf8",
     creator: "트래블 메이커 Travel Maker",
     youtubeId: "vmugOkwmGf8",
-    title: "🇻🇳 \\\\\\\\\\\\\\\\",
+    title: "🇻🇳 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "트래블 메이커 Travel Maker",
     country: "베트남",
     city: "다낭",
@@ -40641,7 +39975,7 @@ const RECENT_VIDEOS = [
     tags: ["다낭", "베트남", "유튜브추천", "여행"],
     tip: "트래블 메이커 Travel Maker의 다낭 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
-    description: "🇻🇳 \\\\\\\\\\\\\\\\",
+    description: "🇻🇳 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [트래블 메이커 Travel Maker] 베트남 다낭 - 다낭 주요 명소 (2026-10-24)
@@ -40948,24 +40282,6 @@ const RECENT_VIDEOS = [
     tip: "끼리 KKIRI의 오사카 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "반응뜨거웠던 오사카고베 여행 메컵 박제˚ ༘♡기깔나는 피부표현•프라다 저렴이",
-    highlights: []
-  },
-  // [끼리 KKIRI] 페루 리마 - 리마 주요 명소 (2026-10-24)
-  {
-    id: "auto-drv40PStMkY",
-    creator: "끼리 KKIRI",
-    youtubeId: "drv40PStMkY",
-    title: "플리마켓 후기˚ ༘♡추석 연휴 일상••뽀식이랑 김치만두 만들고 뇩여행 준비,시장투어",
-    channel: "끼리 KKIRI",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "끼리 KKIRI의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "플리마켓 후기˚ ༘♡추석 연휴 일상••뽀식이랑 김치만두 만들고 뇩여행 준비,시장투어",
     highlights: []
   },
   // [엄지렐라 Umjirella] 대한민국 인천 - 인천 주요 명소 (2026-10-24)
@@ -41688,24 +41004,6 @@ const RECENT_VIDEOS = [
     description: "[vlog] 일상브이로그 | 가을 데일리룩 | 즉떡 맛집을 찾아서 | 용산에서 소소한 데이트 | 일본 감성 카페 추천 | New 목걸이✨| 비비안웨스트우드 쇼핑🛍️ ・ soonim",
     highlights: []
   },
-  // [양지민] 프랑스 니스 - 니스 주요 명소 (2026-10-24)
-  {
-    id: "auto-tNfuc_xCsWE",
-    creator: "양지민",
-    youtubeId: "tNfuc_xCsWE",
-    title: "AI가 짜준 웰니스 루틴 그대로 살아보기 | 167/47 클린girl의 웰니스 데이🍎",
-    channel: "양지민",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행"],
-    tip: "양지민의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "AI가 짜준 웰니스 루틴 그대로 살아보기 | 167/47 클린girl의 웰니스 데이🍎",
-    highlights: []
-  },
   // [율모조모] 대한민국 강릉 - 강릉 주요 명소 (2026-10-24)
   {
     id: "auto-7NFAxFGsaNc",
@@ -41904,20 +41202,20 @@ const RECENT_VIDEOS = [
     description: "강릉 먹보 일상 보실분❓강릉 국수축제부터 송이연어축제 투어, 무인양품 홍게살솥밥 밀키트, 신혼밥상 명란고추장찌개 레시피, 찐친 결혼식보러 인천행🚅",
     highlights: []
   },
-  // [요디 Yody] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-10-24)
+  // [요디 Yody] 대한민국 강릉 - 강릉 주요 명소 (2026-10-24)
   {
     id: "auto-q6PfSIWz8bs",
     creator: "요디 Yody",
     youtubeId: "q6PfSIWz8bs",
     title: "강릉 신혼집에 언니와 조카들이 놀러왔다‼️ 멸치떼 잡으러 뜰채들고 강문해변..🧺 강릉 중앙시장 먹보투어, 주룩주룩양조장, 최일순순두부 4시간 웨이팅🤦🏻‍♀️ 토스트 레시피 드루와",
     channel: "요디 Yody",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "요디 Yody의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "요디 Yody의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "강릉 신혼집에 언니와 조카들이 놀러왔다‼️ 멸치떼 잡으러 뜰채들고 강문해변..🧺 강릉 중앙시장 먹보투어, 주룩주룩양조장, 최일순순두부 4시간 웨이팅🤦🏻‍♀️ 토스트 레시피 드루와",
     highlights: []
@@ -42732,42 +42030,6 @@ const RECENT_VIDEOS = [
     description: "마시러 간 후쿠오카 🍶 한국인 입맛 저격하는 일본 쇼츄의 세계",
     highlights: []
   },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-10-24)
-  {
-    id: "auto-t9AjqsmJ8Qw",
-    creator: "엄비umbi",
-    youtubeId: "t9AjqsmJ8Qw",
-    title: "혼자 놀기 만렙! 솔직히 이 정도로 알차게 놀 줄은 나도 몰랐습니다😅 고향 동네 백반집에 소주 마시고 3차까지!",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "혼자 놀기 만렙! 솔직히 이 정도로 알차게 놀 줄은 나도 몰랐습니다😅 고향 동네 백반집에 소주 마시고 3차까지!",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-10-24)
-  {
-    id: "auto-Tp8IJsCZjWE",
-    creator: "엄비umbi",
-    youtubeId: "Tp8IJsCZjWE",
-    title: "인생은 내껀데 왜 내맘대로 풀리질 않어😓 그래도 5일장날 곱창볶음에 소주 한잔이면 행복하다",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "인생은 내껀데 왜 내맘대로 풀리질 않어😓 그래도 5일장날 곱창볶음에 소주 한잔이면 행복하다",
-    highlights: []
-  },
   // [주황JUHUANG] 대한민국 서울 - 서울 주요 명소 (2026-10-24)
   {
     id: "auto-OjwUDrURjVE",
@@ -43290,42 +42552,6 @@ const RECENT_VIDEOS = [
     description: "스페인에서 제일 기대 안 했는데, 제일 좋아져버렸다 (세비야 2박3일🇪🇸)",
     highlights: []
   },
-  // [최종시안] 일본 도쿄 - 도쿄 시부야 (2026-10-24)
-  {
-    id: "auto-4l4D28fzAW0",
-    creator: "최종시안",
-    youtubeId: "4l4D28fzAW0",
-    title: "도쿄 가면 꼭 들르는 최애 코스로 모십니다🛍️시부야 편집샵 쇼핑부터 현지인 맛집, 파데프리 메이크업까지.mov",
-    channel: "최종시안",
-    country: "일본",
-    city: "도쿄",
-    locationName: "도쿄 시부야",
-    lat: 35.658,
-    lng: 139.7016,
-    tags: ["도쿄", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "최종시안의 도쿄 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "도쿄 가면 꼭 들르는 최애 코스로 모십니다🛍️시부야 편집샵 쇼핑부터 현지인 맛집, 파데프리 메이크업까지.mov",
-    highlights: []
-  },
-  // [최종시안] 중국 시안 - 시안 주요 명소 (2026-10-24)
-  {
-    id: "auto-pDhI04ZloZA",
-    creator: "최종시안",
-    youtubeId: "pDhI04ZloZA",
-    title: "2026년.ver 새로워진 이시안 파우치 공개✨싹 갈아엎은 인생 메이크업 템(광고❌찐템).mov",
-    channel: "최종시안",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행"],
-    tip: "최종시안의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "2026년.ver 새로워진 이시안 파우치 공개✨싹 갈아엎은 인생 메이크업 템(광고❌찐템).mov",
-    highlights: []
-  },
   // [윤은혜의 EUNHYELOGIN] 대한민국 서울 - 서울 주요 명소 (2026-10-24)
   {
     id: "auto-FD9FXxgDl2w",
@@ -43745,7 +42971,7 @@ const RECENT_VIDEOS = [
     id: "auto--3rIyQHUKV8",
     creator: "인싸돌 [ Wandering Soo ]",
     youtubeId: "-3rIyQHUKV8",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "인싸돌 [ Wandering Soo ]",
     country: "우즈베키스탄",
     city: "타슈켄트",
@@ -43755,7 +42981,7 @@ const RECENT_VIDEOS = [
     tags: ["타슈켄트", "우즈베키스탄", "유튜브추천", "여행", "맛집", "푸드투어"],
     tip: "인싸돌 [ Wandering Soo ]의 타슈켄트 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [인싸돌 [ Wandering Soo ]] 우즈베키스탄 타슈켄트 - 타슈켄트 주요 명소 (2026-10-24)
@@ -43792,96 +43018,6 @@ const RECENT_VIDEOS = [
     tip: "인싸돌 [ Wandering Soo ]의 이식쿨 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "키르기스스탄 현지인들의 진짜 휴양지! 거대한 이식쿨 호수 옆 한적한 시골 마을에서 보낸 하루 - 키르기스스탄 🇰🇬[04]",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 프랑스 파리 - 파리 주요 명소 (2026-10-24)
-  {
-    id: "auto-eOpGef-0gN8",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "eOpGef-0gN8",
-    title: "1968년 이후 최대 위기? 프랑스 전역을 흔든 충격적인 학생 시위의 진실",
-    channel: "Alpago شناسي 지식램프",
-    country: "프랑스",
-    city: "파리",
-    locationName: "파리 주요 명소",
-    lat: 48.8566,
-    lng: 2.3522,
-    tags: ["파리", "프랑스", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 파리 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "1968년 이후 최대 위기? 프랑스 전역을 흔든 충격적인 학생 시위의 진실",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 미국 뉴욕 - 뉴욕 주요 명소 (2026-10-24)
-  {
-    id: "auto-LBtRMc8u_xQ",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "LBtRMc8u_xQ",
-    title: "후티의 목표와 성과! 사우디는 미국이나 여유가 있는 것인가?",
-    channel: "Alpago شناسي 지식램프",
-    country: "미국",
-    city: "뉴욕",
-    locationName: "뉴욕 주요 명소",
-    lat: 40.7128,
-    lng: -74.006,
-    tags: ["뉴욕", "미국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 뉴욕 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "후티의 목표와 성과! 사우디는 미국이나 여유가 있는 것인가?",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 독일 뮌헨 - 뮌헨 주요 명소 (2026-10-24)
-  {
-    id: "auto-eKf5PkRvUPM",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "eKf5PkRvUPM",
-    title: "난민 사태부터 징병제 부활까지, 독일인이 말하는 유럽의 사회 갈등 ft 플로리안",
-    channel: "Alpago شناسي 지식램프",
-    country: "독일",
-    city: "뮌헨",
-    locationName: "뮌헨 주요 명소",
-    lat: 48.1351,
-    lng: 11.582,
-    tags: ["뮌헨", "독일", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 뮌헨 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "난민 사태부터 징병제 부활까지, 독일인이 말하는 유럽의 사회 갈등 ft 플로리안",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 네팔 카트만두 - 카트만두 주요 명소 (2026-10-24)
-  {
-    id: "auto-fCUcvDOhGog",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "fCUcvDOhGog",
-    title: "네팔 수도 카트만두 완벽 탐방! 무슬림 눈에 보이는 힌두교와 불교의 공존",
-    channel: "Alpago شناسي 지식램프",
-    country: "네팔",
-    city: "카트만두",
-    locationName: "카트만두 주요 명소",
-    lat: 27.7172,
-    lng: 85.324,
-    tags: ["카트만두", "네팔", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 카트만두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "네팔 수도 카트만두 완벽 탐방! 무슬림 눈에 보이는 힌두교와 불교의 공존",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 아랍에미리트 두바이 - 두바이 주요 명소 (2026-10-24)
-  {
-    id: "auto-nUmWvMZ9MUU",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "nUmWvMZ9MUU",
-    title: "아침 진짜 위험했어요! 플라이두바이 하이재킹 미수 사건; 단독 범행인가? 이란의 공작인가?",
-    channel: "Alpago شناسي 지식램프",
-    country: "아랍에미리트",
-    city: "두바이",
-    locationName: "두바이 주요 명소",
-    lat: 25.2048,
-    lng: 55.2708,
-    tags: ["두바이", "아랍에미리트", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 두바이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "아침 진짜 위험했어요! 플라이두바이 하이재킹 미수 사건; 단독 범행인가? 이란의 공작인가?",
     highlights: []
   },
   // [도링고 doringo] 브라질 리우데자네이루 - 리우데자네이루 주요 명소 (2026-10-24)
@@ -44352,24 +43488,6 @@ const RECENT_VIDEOS = [
     description: "국내여행 | 안동, 포항, 경주, 대구 힐링 코스 🤫 몸과 마음이 채워지는 웰니스 여행 | 2026 동서화합 영호남 문화로투어 ✨💛",
     highlights: []
   },
-  // [뚜벅뚜벅 서부남] 중국 청두 - 청두 사천 (2026-10-24)
-  {
-    id: "auto-UcpVxfzvo8k",
-    creator: "뚜벅뚜벅 서부남",
-    youtubeId: "UcpVxfzvo8k",
-    title: "조선시대 군수가 먹던 밥상? 남해 바다를 한 상에 담은 ‘곤양군수밥상’｜사천 덕원각",
-    channel: "뚜벅뚜벅 서부남",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "뚜벅뚜벅 서부남의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "조선시대 군수가 먹던 밥상? 남해 바다를 한 상에 담은 ‘곤양군수밥상’｜사천 덕원각",
-    highlights: []
-  },
   // [뚜벅뚜벅 서부남] 일본 가고시마 - 가고시마 주요 명소 (2026-10-24)
   {
     id: "auto-r7YzKpEv1H8",
@@ -44386,24 +43504,6 @@ const RECENT_VIDEOS = [
     tip: "뚜벅뚜벅 서부남의 가고시마 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "엔화 800원대, 지금이 기회? 일본에서 2주 직접 살아봤습니다 솔직후기｜가고시마 한달살기",
-    highlights: []
-  },
-  // [뚜아뚜지TV] 일본 사가 - 사가 주요 명소 (2026-10-24)
-  {
-    id: "auto-V6ERZhLo5uo",
-    creator: "뚜아뚜지TV",
-    youtubeId: "V6ERZhLo5uo",
-    title: "이사가면 아빠방이 없어져서 아빠방 물건 유튜버들한테 당근해서 몽땅 팔기!! ㅋㅋ 피규어,말랑이 등등  전부 다 산다는 큰손 등장?? ㅋㅋ 가족일상 브이로그 | 뚜아뚜지TV",
-    channel: "뚜아뚜지TV",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "뚜아뚜지TV의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "이사가면 아빠방이 없어져서 아빠방 물건 유튜버들한테 당근해서 몽땅 팔기!! ㅋㅋ 피규어,말랑이 등등  전부 다 산다는 큰손 등장?? ㅋㅋ 가족일상 브이로그 | 뚜아뚜지TV",
     highlights: []
   },
   // [쑤록이 SSOLOG] 대한민국 제주 - 제주 주요 명소 (2026-10-24)
@@ -44568,20 +43668,20 @@ const RECENT_VIDEOS = [
     description: "늦가을 교토 3박 4일 몰아보기 🍁 단풍 명소부터 찐 로컬 이자카야까지 털고 온 직장인 힐링 여행",
     highlights: []
   },
-  // [예스타, 연차여행] 모로코 페스 - 페스 주요 명소 (2026-10-24)
+  // [예스타, 연차여행] 대한민국 부산 - 부산 주요 명소 (2026-10-24)
   {
     id: "auto-2NO0teg4zgg",
     creator: "예스타, 연차여행",
     youtubeId: "2NO0teg4zgg",
     title: "3박 4일 부산 여행, 아이돌 덕후의 부산락페스티벌 3일권을 곁들인",
     channel: "예스타, 연차여행",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "예스타, 연차여행의 페스 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "부산",
+    locationName: "부산 주요 명소",
+    lat: 35.1796,
+    lng: 129.0756,
+    tags: ["부산", "대한민국", "유튜브추천", "여행"],
+    tip: "예스타, 연차여행의 부산 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "3박 4일 부산 여행, 아이돌 덕후의 부산락페스티벌 3일권을 곁들인",
     highlights: []
@@ -44712,30 +43812,12 @@ const RECENT_VIDEOS = [
     description: "❗️죽기전에 걸어봐야할 길❗️이탈리아, 스위스 보다 1/3 저렴한 물가로 즐기는 유럽의 숨겨진 대자연 보유국 [4K, 조지아 트레킹 몰아보기]",
     highlights: []
   },
-  // [웅진 고웨이 GO WAY] 중국 쑤저우 - 쑤저우 소주 (2026-10-24)
-  {
-    id: "auto-D6Z8UwOF50I",
-    creator: "웅진 고웨이 GO WAY",
-    youtubeId: "D6Z8UwOF50I",
-    title: "\\\\\\\\\\\\\\\\",
-    channel: "웅진 고웨이 GO WAY",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "웅진 고웨이 GO WAY의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-10-24",
-    description: "\\\\\\\\\\\\\\\\",
-    highlights: []
-  },
   // [웅진 고웨이 GO WAY] 인도 바라나시 - 바라나시 주요 명소 (2026-10-24)
   {
     id: "auto-__8yfhroVLc",
     creator: "웅진 고웨이 GO WAY",
     youtubeId: "__8yfhroVLc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "웅진 고웨이 GO WAY",
     country: "인도",
     city: "바라나시",
@@ -44745,7 +43827,7 @@ const RECENT_VIDEOS = [
     tags: ["바라나시", "인도", "유튜브추천", "여행"],
     tip: "웅진 고웨이 GO WAY의 바라나시 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [할명수] 일본 도쿄 - 도쿄 주요 명소 (2026-10-24)
@@ -44784,20 +43866,20 @@ const RECENT_VIDEOS = [
     description: "[오스트리아] 잘츠부르크 여행 필수 명소 완전 정리 1편 (미라벨 정원·모차르트 생가·호엔잘츠부르크성)",
     highlights: []
   },
-  // [여행가보고서] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-10-24)
+  // [여행가보고서] 대한민국 속초 - 속초 주요 명소 (2026-10-24)
   {
     id: "auto-ZgK50ou_Uyg",
     creator: "여행가보고서",
     youtubeId: "ZgK50ou_Uyg",
     title: "직접 먹어보고 엄선한 속초 맛집 여행 | 중앙시장 먹거리 & 현지인 맛집까지 #여행브이로그",
     channel: "여행가보고서",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "여행가보고서의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "여행가보고서의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-24",
     description: "직접 먹어보고 엄선한 속초 맛집 여행 | 중앙시장 먹거리 & 현지인 맛집까지 #여행브이로그",
     highlights: []
@@ -46502,7 +45584,7 @@ const RECENT_VIDEOS = [
     id: "auto-DQlnF0Z-RyM",
     creator: "황세유기",
     youtubeId: "DQlnF0Z-RyM",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "황세유기",
     country: "베트남",
     city: "다낭",
@@ -46512,7 +45594,7 @@ const RECENT_VIDEOS = [
     tags: ["다낭", "베트남", "유튜브추천", "여행"],
     tip: "황세유기의 다낭 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-17",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Joe튜브] 태국 방콕 - 방콕 주요 명소 (2026-10-16)
@@ -46898,7 +45980,7 @@ const RECENT_VIDEOS = [
     id: "auto-OaPNprwJjAc",
     creator: "Joe튜브",
     youtubeId: "OaPNprwJjAc",
-    title: "아내들 없이 유부남들끼리 베트남 황제 이발소를 \\\\\\\\\\\\\\\\",
+    title: "아내들 없이 유부남들끼리 베트남 황제 이발소를 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "Joe튜브",
     country: "베트남",
     city: "다낭",
@@ -46908,7 +45990,7 @@ const RECENT_VIDEOS = [
     tags: ["다낭", "베트남", "유튜브추천", "여행"],
     tip: "Joe튜브의 다낭 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-10-08",
-    description: "아내들 없이 유부남들끼리 베트남 황제 이발소를 \\\\\\\\\\\\\\\\",
+    description: "아내들 없이 유부남들끼리 베트남 황제 이발소를 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Joe튜브] 베트남 다낭 - 다낭 주요 명소 (2026-10-08)
@@ -47294,7 +46376,7 @@ const RECENT_VIDEOS = [
     id: "auto-E84SvIAwWHY",
     creator: "희철리즘",
     youtubeId: "E84SvIAwWHY",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "일본",
     city: "나고야",
@@ -47304,7 +46386,7 @@ const RECENT_VIDEOS = [
     tags: ["나고야", "일본", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 나고야 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-09-30",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [잡식맨 JOBXICMAN] 대한민국 서울 - 서울 서대문구 홍은동 피자 아일랜드 (2026-09-29)
@@ -47312,7 +46394,7 @@ const RECENT_VIDEOS = [
     id: "auto-itjNt4as89A",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "itjNt4as89A",
-    title: "전국에서 치즈가 가장 많은 피자. 피자 덕후들의 성지 \\\\\\\\\\\\\\\\",
+    title: "전국에서 치즈가 가장 많은 피자. 피자 덕후들의 성지 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "대한민국",
     city: "서울",
@@ -47322,7 +46404,7 @@ const RECENT_VIDEOS = [
     tags: ["서울", "홍은동", "피자아일랜드", "노포맛집"],
     tip: "폭포수 같은 치즈 양으로 유명한 서울 서대문구 홍은동의 전설적인 노포 피자 맛집입니다.",
     publishedAt: "2026-09-29",
-    description: "전국에서 치즈가 가장 많은 피자. 피자 덕후들의 성지 \\\\\\\\\\\\\\\\",
+    description: "전국에서 치즈가 가장 많은 피자. 피자 덕후들의 성지 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [트립콤파니] 미국 그랜드캐니언 - 그랜드캐니언 국립공원 (2026-09-28)
@@ -47956,20 +47038,20 @@ const RECENT_VIDEOS = [
     description: "나혼자 대만 10끼🫢이 집이 더 맛있다! 대만에서 꼭 먹어야 하는 10가지 • 우중 맛집 투어 - 대만2",
     highlights: []
   },
-  // [보리코 Boriko] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-09-24)
+  // [보리코 Boriko] 대한민국 강릉 - 강릉 주요 명소 (2026-09-24)
   {
     id: "auto-o3lOkVVgf6s",
     creator: "보리코 Boriko",
     youtubeId: "o3lOkVVgf6s",
     title: "나혼자 강릉 여행🧜🏻‍♀️강릉 20번넘게 간 여자의 찐코스💗인생맛집.카페.숙소추천.뚜벅이여행.길감자.중앙시장.횟집.소품샵",
     channel: "보리코 Boriko",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "보리코 Boriko의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "보리코 Boriko의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "나혼자 강릉 여행🧜🏻‍♀️강릉 20번넘게 간 여자의 찐코스💗인생맛집.카페.숙소추천.뚜벅이여행.길감자.중앙시장.횟집.소품샵",
     highlights: []
@@ -47990,24 +47072,6 @@ const RECENT_VIDEOS = [
     tip: "보리코 Boriko의 여수 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "여수 여행 브이로그🦀제대로 즐기는 법‼️현지인찐맛집.간장게장.카페.해변스팟.백반.노랑고래.쑥아이스크림.소품샵.바다김밥.이순신광장 숙소",
-    highlights: []
-  },
-  // [보리코 Boriko] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-09-24)
-  {
-    id: "auto-xExsbPyIh88",
-    creator: "보리코 Boriko",
-    youtubeId: "xExsbPyIh88",
-    title: "춘천 알짜배기 여행🐑🌿닭갈비현지인맛집.블루리본막국수.빵집.멋진카페.춘천중앙시장.가오리찜.해피초원목장.소울로스터리.대원당.춘천 여행 브이로그",
-    channel: "보리코 Boriko",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "보리코 Boriko의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "춘천 알짜배기 여행🐑🌿닭갈비현지인맛집.블루리본막국수.빵집.멋진카페.춘천중앙시장.가오리찜.해피초원목장.소울로스터리.대원당.춘천 여행 브이로그",
     highlights: []
   },
   // [민와와] 이탈리아 로마 - 로마 주요 명소 (2026-09-24)
@@ -48051,7 +47115,7 @@ const RECENT_VIDEOS = [
     id: "auto-0dTkftJEtVc",
     creator: "시도 sido",
     youtubeId: "0dTkftJEtVc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "시도 sido",
     country: "말레이시아",
     city: "쿠알라룸푸르",
@@ -48061,7 +47125,7 @@ const RECENT_VIDEOS = [
     tags: ["쿠알라룸푸르", "말레이시아", "유튜브추천", "여행"],
     tip: "시도 sido의 쿠알라룸푸르 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [시도 sido] 중국 상하이 - 상하이 주요 명소 (2026-09-24)
@@ -48296,24 +47360,6 @@ const RECENT_VIDEOS = [
     tip: "소풍족의 상하이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "상하이 다음은 여기다! 중국여행만 7번째인 고인물이 반한 도시❤️.❤️  【선전 1】",
-    highlights: []
-  },
-  // [소풍족] 대만 이란 - 이란 주요 명소 (2026-09-24)
-  {
-    id: "auto-DR6jHFjSXzY",
-    creator: "소풍족",
-    youtubeId: "DR6jHFjSXzY",
-    title: "여름방학이란,, 계속 먹고,, 혈당스파이크로 낮잠 자는 것,,🍀 【영월 2】",
-    channel: "소풍족",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "소풍족의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "여름방학이란,, 계속 먹고,, 혈당스파이크로 낮잠 자는 것,,🍀 【영월 2】",
     highlights: []
   },
   // [이지호이죠_JiHo] 대한민국 부산 - 부산 주요 명소 (2026-09-24)
@@ -48856,24 +47902,6 @@ const RECENT_VIDEOS = [
     description: "혼자서 담양 패키지 여행 갔다가 푹 빠지고 온 1박2일 담양여행🌲",
     highlights: []
   },
-  // [좋은희Joeunhee] 중국 시안 - 시안 주요 명소 (2026-09-24)
-  {
-    id: "auto-A4TpxNpte1Q",
-    creator: "좋은희Joeunhee",
-    youtubeId: "A4TpxNpte1Q",
-    title: "안성가서 먹고 찜질방가서 먹고 영종도가서 먹는 먹었음청년의 먹방로그(영종도 나들이/성남맛집/이태원맛집/사우나/마시안해변/안성맛집)",
-    channel: "좋은희Joeunhee",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "좋은희Joeunhee의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "안성가서 먹고 찜질방가서 먹고 영종도가서 먹는 먹었음청년의 먹방로그(영종도 나들이/성남맛집/이태원맛집/사우나/마시안해변/안성맛집)",
-    highlights: []
-  },
   // [예소리SSOL] 대한민국 제주 - 제주 주요 명소 (2026-09-24)
   {
     id: "auto--UTKG3eVtmg",
@@ -49221,7 +48249,7 @@ const RECENT_VIDEOS = [
     id: "auto-XosvgmdMiQw",
     creator: "꾸준 kkujun",
     youtubeId: "XosvgmdMiQw",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "꾸준 kkujun",
     country: "몽골",
     city: "울란바토르",
@@ -49231,7 +48259,7 @@ const RECENT_VIDEOS = [
     tags: ["울란바토르", "몽골", "유튜브추천", "여행"],
     tip: "꾸준 kkujun의 울란바토르 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [꼬마월드] 라오스 방비엥 - 방비엥 주요 명소 (2026-09-24)
@@ -49430,24 +48458,6 @@ const RECENT_VIDEOS = [
     tip: "콩빈Cong Been의 서울 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "1년 동안 모은 덕질 굿즈 받고 공연보는 30대 브이로그꒰ঌ ໒꒱⋆｡˚ 엔시티 위시 늦덕 • 뮤지컬 드라큘라 • 혜화 맛집 • 졸귀 밥그릇 추천🍚 • 갓덴스시🍣 • 서울 운전🚙💨",
-    highlights: []
-  },
-  // [콩빈Cong Been] 모로코 페스 - 페스 주요 명소 (2026-09-24)
-  {
-    id: "auto--Tpjp_0eUXc",
-    creator: "콩빈Cong Been",
-    youtubeId: "-Tpjp_0eUXc",
-    title: "처음으로 중도하차한🥵💦 2026 펜타포트 락페 3일🤘🎸 페스티벌 필수템 • 락페 맛집 • 이승윤 • 엑디즈 • 드래곤포니 • 윤마치 • 더발룬티어스 • 수민 • 권진아 • 백현진",
-    channel: "콩빈Cong Been",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "콩빈Cong Been의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "처음으로 중도하차한🥵💦 2026 펜타포트 락페 3일🤘🎸 페스티벌 필수템 • 락페 맛집 • 이승윤 • 엑디즈 • 드래곤포니 • 윤마치 • 더발룬티어스 • 수민 • 권진아 • 백현진",
     highlights: []
   },
   // [콩빈Cong Been] 대한민국 서울 - 서울 주요 명소 (2026-09-24)
@@ -49918,24 +48928,6 @@ const RECENT_VIDEOS = [
     description: "나혼자 오사카(+고베 당일치기〰️🚞)비와서 발뮤다 쇼핑했어,,와규 스테이크 먹고 도미 라멘",
     highlights: []
   },
-  // [끼리 KKIRI] 페루 리마 - 리마 주요 명소 (2026-09-24)
-  {
-    id: "auto-tjiA25SKFLs",
-    creator: "끼리 KKIRI",
-    youtubeId: "tjiA25SKFLs",
-    title: "VLOG 떡라미수 밤🌰 우주떡집 레시피 만들기,욕실계 에르메스?🛁,플리마켓 옷 300벌 싸요••",
-    channel: "끼리 KKIRI",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "끼리 KKIRI의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "VLOG 떡라미수 밤🌰 우주떡집 레시피 만들기,욕실계 에르메스?🛁,플리마켓 옷 300벌 싸요••",
-    highlights: []
-  },
   // [끼리 KKIRI] 대한민국 서울 - 서울 주요 명소 (2026-09-24)
   {
     id: "auto-nzdnsb1uiSA",
@@ -49970,24 +48962,6 @@ const RECENT_VIDEOS = [
     tip: "끼리 KKIRI의 제주 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "제주 핫플부터 도민맛집까지 2박 3일 코스⋆｡𖦹°픽업카페,야키토리 여긴 가야만,돌담뷰 숙소•키에키코티지,섬산책",
-    highlights: []
-  },
-  // [끼리 KKIRI] 페루 리마 - 리마 주요 명소 (2026-09-24)
-  {
-    id: "auto-h_esSSTGKG4",
-    creator: "끼리 KKIRI",
-    youtubeId: "h_esSSTGKG4",
-    title: "17분 동안 쉬지 않고 수다떠는 겟레디🫧올영템으로••9월 플리마켓 공지📣",
-    channel: "끼리 KKIRI",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "끼리 KKIRI의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "17분 동안 쉬지 않고 수다떠는 겟레디🫧올영템으로••9월 플리마켓 공지📣",
     highlights: []
   },
   // [끼리 KKIRI] 일본 나고야 - 나고야 주요 명소 (2026-09-24)
@@ -50042,24 +49016,6 @@ const RECENT_VIDEOS = [
     tip: "샒의 삶Serim",
     publishedAt: "2026-09-24",
     description: "효율에 미친 INTJ의 3박4일 짐싸는 법(자세ver.)🧳 초경량 도쿄여행 / 찐 꿀템부터 현실 귀국짐까지..✈️",
-    highlights: []
-  },
-  // [안소희] 프랑스 니스 - 니스 주요 명소 (2026-09-24)
-  {
-    id: "auto-5jXNPK38LLg",
-    creator: "안소희",
-    youtubeId: "5jXNPK38LLg",
-    title: "알차게 즐기고 온 1박2일 정선 힐링 솧투어🌿파크로쉬 리조트, 민둥산, 원주 뮤지엄산, 웰니스 프로그램",
-    channel: "안소희",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행"],
-    tip: "안소희의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "알차게 즐기고 온 1박2일 정선 힐링 솧투어🌿파크로쉬 리조트, 민둥산, 원주 뮤지엄산, 웰니스 프로그램",
     highlights: []
   },
   // [안소희] 일본 삿포로 - 삿포로 주요 명소 (2026-09-24)
@@ -50157,7 +49113,7 @@ const RECENT_VIDEOS = [
     id: "auto-sNDCwzl8_OY",
     creator: "LeoJ Makeup",
     youtubeId: "sNDCwzl8_OY",
-    title: "9월 올영세일! 요즘 난리난 \\\\\\\\\\\\\\\\",
+    title: "9월 올영세일! 요즘 난리난 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "LeoJ Makeup",
     country: "중국",
     city: "상하이",
@@ -50167,7 +49123,7 @@ const RECENT_VIDEOS = [
     tags: ["상하이", "중국", "유튜브추천", "여행"],
     tip: "LeoJ Makeup의 상하이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "9월 올영세일! 요즘 난리난 \\\\\\\\\\\\\\\\",
+    description: "9월 올영세일! 요즘 난리난 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [LeoJ Makeup] 영국 런던 - 런던 주요 명소 (2026-09-24)
@@ -50440,24 +49396,6 @@ const RECENT_VIDEOS = [
     description: "대만 가오슝 여행 vlog🇹🇼| 먹고 구경하러 다닌 4박 5일🥪| 현지식 아침 추천!!🌟| 삼우우육면•망빙 찐맛집🥭•숙소",
     highlights: []
   },
-  // [레오티비 LEOTV] 모로코 페스 - 페스 주요 명소 (2026-09-24)
-  {
-    id: "auto-xw668Tiy29E",
-    creator: "레오티비 LEOTV",
-    youtubeId: "xw668Tiy29E",
-    title: "외국인 관광객 면상으로 상주 둘러보기 [크리에이터 페스타 상주로드]",
-    channel: "레오티비 LEOTV",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "레오티비 LEOTV의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "외국인 관광객 면상으로 상주 둘러보기 [크리에이터 페스타 상주로드]",
-    highlights: []
-  },
   // [레오티비 LEOTV] 인도 뭄바이 - 뭄바이 주요 명소 (2026-09-24)
   {
     id: "auto-98sXhS19vbk",
@@ -50474,24 +49412,6 @@ const RECENT_VIDEOS = [
     tip: "레오티비 LEOTV의 뭄바이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "백인으로 뭄바이에서 하루 보내기",
-    highlights: []
-  },
-  // [민제 meenje] 모로코 페스 - 페스 주요 명소 (2026-09-24)
-  {
-    id: "auto-Au4wDHztL9c",
-    creator: "민제 meenje",
-    youtubeId: "Au4wDHztL9c",
-    title: "갓성비𓈒𓂃🍂  지그재그 가을 패션하울 🧦 23가지 데일리룩 코디 .. | 지그재그 브랜드페스타 | 가을 아우터, 블라우스, 원피스, 스커트",
-    channel: "민제 meenje",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "민제 meenje의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "갓성비𓈒𓂃🍂  지그재그 가을 패션하울 🧦 23가지 데일리룩 코디 .. | 지그재그 브랜드페스타 | 가을 아우터, 블라우스, 원피스, 스커트",
     highlights: []
   },
   // [유네린LIN] 호주 시드니 - 시드니 주요 명소 (2026-09-24)
@@ -51484,24 +50404,6 @@ const RECENT_VIDEOS = [
     description: "도쿄 여행 브이로그 | 디즈씨부터 쇼핑, 맛집까지 4박 5일 일정 제발 이렇게 가주세요 | 단톤 신상 | 도쿄타워 야경 | 이케부쿠로 킷사텐 | 치이카와파크 | 아사히 스카이룸",
     highlights: []
   },
-  // [재유JEYU] 페루 리마 - 리마 주요 명소 (2026-09-24)
-  {
-    id: "auto-WNJ11f1dqXU",
-    creator: "재유JEYU",
-    youtubeId: "WNJ11f1dqXU",
-    title: "[ENG/JPN] 인생 샴푸 브랜드에 역제안해서💚노워시 트리트먼트💚만들었어요! 샴푸+스케일러까지 싹 가져옴🍃 | 민트리마켓 | 샴푸 추천 | 머릿결 관리 | 헤어템 | 재유JEYU",
-    channel: "재유JEYU",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "재유JEYU의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "[ENG/JPN] 인생 샴푸 브랜드에 역제안해서💚노워시 트리트먼트💚만들었어요! 샴푸+스케일러까지 싹 가져옴🍃 | 민트리마켓 | 샴푸 추천 | 머릿결 관리 | 헤어템 | 재유JEYU",
-    highlights: []
-  },
   // [기묘인 myoin] 대한민국 서울 - 서울 주요 명소 (2026-09-24)
   {
     id: "auto-6EU7jLy7q1w",
@@ -51662,24 +50564,6 @@ const RECENT_VIDEOS = [
     tip: "IMOS 전소미의 부산 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "아이오아이 여자의 악마들이랑 당일치기 부산 여행 가서 뭐 했게.",
-    highlights: []
-  },
-  // [김술현] 페루 리마 - 리마 주요 명소 (2026-09-24)
-  {
-    id: "auto-oT46VC-01s4",
-    creator: "김술현",
-    youtubeId: "oT46VC-01s4",
-    title: "먹방 vlog I 가을이 왔다구요🍁 I 꽃게찜, 꽃게탕수제비, 대하구이, 생새우회, 새우너구리, 춘리마라탕, 소불고기, 기장 어촌밥상, 생선구이정식, 집밥",
-    channel: "김술현",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "김술현의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "먹방 vlog I 가을이 왔다구요🍁 I 꽃게찜, 꽃게탕수제비, 대하구이, 생새우회, 새우너구리, 춘리마라탕, 소불고기, 기장 어촌밥상, 생선구이정식, 집밥",
     highlights: []
   },
   // [기록했소연 soyeon] 일본 나고야 - 나고야 주요 명소 (2026-09-24)
@@ -52024,24 +50908,6 @@ const RECENT_VIDEOS = [
     description: "세부 여행 vlog🌴 • 감동 그 자체인 인생 첫 고래상어🐳 (feat. 세친구투어) • 여기가 바로 지상낙원..🤍 • 구글맵 공유🌎",
     highlights: []
   },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-09-24)
-  {
-    id: "auto-emtyXBvj3Qk",
-    creator: "엄비umbi",
-    youtubeId: "emtyXBvj3Qk",
-    title: "찬바람 솔솔 들어오는 용산 포장마차에서 혼자여야 비로소 완성되는 고독한 힐링(소주잔을 들며)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "찬바람 솔솔 들어오는 용산 포장마차에서 혼자여야 비로소 완성되는 고독한 힐링(소주잔을 들며)",
-    highlights: []
-  },
   // [엄비umbi] 일본 오키나와 - 오키나와 주요 명소 (2026-09-24)
   {
     id: "auto-b_DF1-vFrqc",
@@ -52058,60 +50924,6 @@ const RECENT_VIDEOS = [
     tip: "엄비umbi의 오키나와 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "일본 오키나와 여행 절망편☠️ 물놀이하러 갔다가 술만 먹고 왔습니다",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-09-24)
-  {
-    id: "auto-V04Gu6lUycE",
-    creator: "엄비umbi",
-    youtubeId: "V04Gu6lUycE",
-    title: "짧은 인생 즐기기도 부족하다는데 신경쓸게 왜이리 많은가요? (일단 소주로 달래며 제철음식이라도 즐기자)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "짧은 인생 즐기기도 부족하다는데 신경쓸게 왜이리 많은가요? (일단 소주로 달래며 제철음식이라도 즐기자)",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-09-24)
-  {
-    id: "auto-BxW_AtEFklY",
-    creator: "엄비umbi",
-    youtubeId: "BxW_AtEFklY",
-    title: "오늘도 무심한 독고다이 내인생! 포장마차 칼칼한 국물에 소주한잔이면 그래도 행복합니다",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "오늘도 무심한 독고다이 내인생! 포장마차 칼칼한 국물에 소주한잔이면 그래도 행복합니다",
-    highlights: []
-  },
-  // [엄비umbi] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-09-24)
-  {
-    id: "auto-HkcviJcupP4",
-    creator: "엄비umbi",
-    youtubeId: "HkcviJcupP4",
-    title: "힘들때 웃는자가 일류다! 불투명한 내 미래는 모르겠고, 포장마차에서 소주나 들이키는 중 (안양중앙시장 전기구이통닭, 포장마차 라면)",
-    channel: "엄비umbi",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "엄비umbi의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "힘들때 웃는자가 일류다! 불투명한 내 미래는 모르겠고, 포장마차에서 소주나 들이키는 중 (안양중앙시장 전기구이통닭, 포장마차 라면)",
     highlights: []
   },
   // [주황JUHUANG] 일본 나고야 - 나고야 주요 명소 (2026-09-24)
@@ -52654,24 +51466,6 @@ const RECENT_VIDEOS = [
     description: "하고 싶은 거 다 하러 파리에 왔어요🇫🇷 (3박4일 제대로 즐기기·미슐랭 3스타·파리 1등 짱맛 바게트)",
     highlights: []
   },
-  // [최종시안] 미국 로스앤젤레스 - 로스앤젤레스 LA (2026-09-24)
-  {
-    id: "auto-HahLToPh_JQ",
-    creator: "최종시안",
-    youtubeId: "HahLToPh_JQ",
-    title: "[SUB] 🇺🇸LA 핫플부터 쇼핑까지 싹 말아 옴🛍️⎟매드해피, 세포라 핫걸 메이크업,유니버셜 스튜디오, 말리부.mov",
-    channel: "최종시안",
-    country: "미국",
-    city: "로스앤젤레스",
-    locationName: "로스앤젤레스 LA",
-    lat: 34.0522,
-    lng: -118.2437,
-    tags: ["로스앤젤레스", "미국", "유튜브추천", "여행"],
-    tip: "최종시안의 로스앤젤레스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "[SUB] 🇺🇸LA 핫플부터 쇼핑까지 싹 말아 옴🛍️⎟매드해피, 세포라 핫걸 메이크업,유니버셜 스튜디오, 말리부.mov",
-    highlights: []
-  },
   // [윤은혜의 EUNHYELOGIN] 일본 도쿄 - 도쿄 주요 명소 (2026-09-24)
   {
     id: "auto-J5VmVhpORWE",
@@ -52960,24 +51754,6 @@ const RECENT_VIDEOS = [
     description: "[강릉] 휴가 성수기에 떠난 강릉 🌊 | 강릉 2박3일 | 이모네 생선찜  | 30대 P성향 여자들 | 황토 물회 | 안목해변 장칼국수 | 즈므로스터리 | 강릉 맛집 공유 ",
     highlights: []
   },
-  // [아침엔봄] 대한민국 인천 - 인천 주요 명소 (2026-09-24)
-  {
-    id: "auto-2J3EZjNUbEs",
-    creator: "아침엔봄",
-    youtubeId: "2J3EZjNUbEs",
-    title: "몽글몽글 초가을 일상 브이로그🌰 중학생 아침메뉴🌮 인천사람의 계란초🥚 퇴근길 분당천🍂",
-    channel: "아침엔봄",
-    country: "대한민국",
-    city: "인천",
-    locationName: "인천 주요 명소",
-    lat: 37.4563,
-    lng: 126.7052,
-    tags: ["인천", "대한민국", "유튜브추천", "여행"],
-    tip: "아침엔봄의 인천 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "몽글몽글 초가을 일상 브이로그🌰 중학생 아침메뉴🌮 인천사람의 계란초🥚 퇴근길 분당천🍂",
-    highlights: []
-  },
   // [유은 yueun] 대한민국 부산 - 부산 주요 명소 (2026-09-24)
   {
     id: "auto-t6v4jnQnxo0",
@@ -53012,24 +51788,6 @@ const RECENT_VIDEOS = [
     tip: "유은 yueun의 제주 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "수강신청 실패하고 제주도로 튄 브이로그",
-    highlights: []
-  },
-  // [어디든 나가볼까?  Let] 일본 고치 - 고치 주요 명소 (2026-09-24)
-  {
-    id: "auto-lXqxeVd-ijw",
-    creator: "어디든 나가볼까?  Let",
-    youtubeId: "lXqxeVd-ijw",
-    title: "인제 구상나무 숲길과 박달고치 전망대",
-    channel: "어디든 나가볼까?  Let",
-    country: "일본",
-    city: "고치",
-    locationName: "고치 주요 명소",
-    lat: 33.5588,
-    lng: 133.5312,
-    tags: ["고치", "일본", "유튜브추천", "여행"],
-    tip: "어디든 나가볼까?  Let",
-    publishedAt: "2026-09-24",
-    description: "인제 구상나무 숲길과 박달고치 전망대",
     highlights: []
   },
   // [햅삐찌링] 중국 칭다오 - 칭다오 주요 명소 (2026-09-24)
@@ -53266,60 +52024,6 @@ const RECENT_VIDEOS = [
     description: "40도 최악의 숙소 탈출해서 국경 넘었더니... 1박 만 원대 천국을 만났습니다 - 키르기스스탄🇰🇬[01]",
     highlights: []
   },
-  // [Alpago شناسي 지식램프] 중국 상하이 - 상하이 주요 명소 (2026-09-24)
-  {
-    id: "auto-LxHyPDgOPZ4",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "LxHyPDgOPZ4",
-    title: "미국 내 무슬림들은 정말 다 민주당일까? 현지에서 직접 듣고 온 속마음 (ft 트럼프와 중국 변수)",
-    channel: "Alpago شناسي 지식램프",
-    country: "중국",
-    city: "상하이",
-    locationName: "상하이 주요 명소",
-    lat: 31.2304,
-    lng: 121.4737,
-    tags: ["상하이", "중국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 상하이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "미국 내 무슬림들은 정말 다 민주당일까? 현지에서 직접 듣고 온 속마음 (ft 트럼프와 중국 변수)",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 키르기스스탄 비슈케크 - 비슈케크 주요 명소 (2026-09-24)
-  {
-    id: "auto-pqTLrpEoLvo",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "pqTLrpEoLvo",
-    title: "90%가 무슬림인데 히잡 금지? 키르기스스탄 현지인이 말하는 중앙아시아의 진짜 모습",
-    channel: "Alpago شناسي 지식램프",
-    country: "키르기스스탄",
-    city: "비슈케크",
-    locationName: "비슈케크 주요 명소",
-    lat: 42.8746,
-    lng: 74.5698,
-    tags: ["비슈케크", "키르기스스탄", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 비슈케크 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "90%가 무슬림인데 히잡 금지? 키르기스스탄 현지인이 말하는 중앙아시아의 진짜 모습",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 영국 런던 - 런던 주요 명소 (2026-09-24)
-  {
-    id: "auto-T-qCSUmPmDM",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "T-qCSUmPmDM",
-    title: "푸틴에게 전달된 CIA의 극비 경고! 영국을 향한 러시아의 보복 시작되나?",
-    channel: "Alpago شناسي 지식램프",
-    country: "영국",
-    city: "런던",
-    locationName: "런던 주요 명소",
-    lat: 51.5074,
-    lng: -0.1278,
-    tags: ["런던", "영국", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 런던 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "푸틴에게 전달된 CIA의 극비 경고! 영국을 향한 러시아의 보복 시작되나?",
-    highlights: []
-  },
   // [한란 HANRAN] 태국 방콕 - 방콕 주요 명소 (2026-09-24)
   {
     id: "auto-AyiWdHWknSI",
@@ -53397,7 +52101,7 @@ const RECENT_VIDEOS = [
     id: "auto-uXGjAam6leg",
     creator: "현빤세여 Hppan",
     youtubeId: "uXGjAam6leg",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "현빤세여 Hppan",
     country: "아제르바이잔",
     city: "바쿠",
@@ -53407,7 +52111,7 @@ const RECENT_VIDEOS = [
     tags: ["바쿠", "아제르바이잔", "유튜브추천", "여행"],
     tip: "현빤세여 Hppan의 바쿠 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [현빤세여 Hppan] 아제르바이잔 바쿠 - 바쿠 주요 명소 (2026-09-24)
@@ -53433,7 +52137,7 @@ const RECENT_VIDEOS = [
     id: "auto-14cY-fNtFFc",
     creator: "현빤세여 Hppan",
     youtubeId: "14cY-fNtFFc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "현빤세여 Hppan",
     country: "아제르바이잔",
     city: "바쿠",
@@ -53443,7 +52147,7 @@ const RECENT_VIDEOS = [
     tags: ["바쿠", "아제르바이잔", "유튜브추천", "여행"],
     tip: "현빤세여 Hppan의 바쿠 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [현빤세여 Hppan] 아제르바이잔 바쿠 - 바쿠 주요 명소 (2026-09-24)
@@ -53451,7 +52155,7 @@ const RECENT_VIDEOS = [
     id: "auto-Ay18rIkpZbE",
     creator: "현빤세여 Hppan",
     youtubeId: "Ay18rIkpZbE",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "현빤세여 Hppan",
     country: "아제르바이잔",
     city: "바쿠",
@@ -53461,7 +52165,7 @@ const RECENT_VIDEOS = [
     tags: ["바쿠", "아제르바이잔", "유튜브추천", "여행"],
     tip: "현빤세여 Hppan의 바쿠 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [행복한 월요일] 미국 뉴욕 - 뉴욕 주요 명소 (2026-09-24)
@@ -53768,24 +52472,6 @@ const RECENT_VIDEOS = [
     tip: "채리어 Chaerrier의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
     description: "🚨🇯🇵도쿄 가기 전에 안 보면 후회함 도쿄에서 10끼 부수고 온 썰 푼다..실패 없는 도쿄 맛집&쇼핑 🔥♥️ ",
-    highlights: []
-  },
-  // [뚜벅뚜벅 서부남] 중국 청두 - 청두 사천 (2026-09-24)
-  {
-    id: "auto-aX2NsCFxj-s",
-    creator: "뚜벅뚜벅 서부남",
-    youtubeId: "aX2NsCFxj-s",
-    title: "추가비용 0원 1박3식 숙박은 무료?! 사천 마들렌호텔 팩트체크",
-    channel: "뚜벅뚜벅 서부남",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "뚜벅뚜벅 서부남의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-24",
-    description: "추가비용 0원 1박3식 숙박은 무료?! 사천 마들렌호텔 팩트체크",
     highlights: []
   },
   // [뚜벅뚜벅 서부남] 대한민국 서울 - 서울 주요 명소 (2026-09-24)
@@ -54171,7 +52857,7 @@ const RECENT_VIDEOS = [
     id: "auto-s5solskzhxc",
     creator: "예스타, 연차여행",
     youtubeId: "s5solskzhxc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "예스타, 연차여행",
     country: "일본",
     city: "오키나와",
@@ -54181,7 +52867,7 @@ const RECENT_VIDEOS = [
     tags: ["오키나와", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
     tip: "예스타, 연차여행의 오키나와 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-24",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [취미부자] 중국 상하이 - 상하이 주요 명소 (2026-09-24)
@@ -54866,24 +53552,6 @@ const RECENT_VIDEOS = [
     tip: "행자 haengza의 로스앤젤레스 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-23",
     description: "내가 상상했던 LA와는 너무 달랐다… | 1시간 여행 브이로그",
-    highlights: []
-  },
-  // [최종시안] 미국 로스앤젤레스 - 로스앤젤레스 LA (2026-09-23)
-  {
-    id: "auto-aGHk7B73Hs4",
-    creator: "최종시안",
-    youtubeId: "aGHk7B73Hs4",
-    title: "[SUB] LA 핫걸들은 도대체 어디서 쇼핑함?🛍️ 멜로즈 거리, 스킴스, 빈티지 명품, 미국 여행 핫플 총정리🗽.mov",
-    channel: "최종시안",
-    country: "미국",
-    city: "로스앤젤레스",
-    locationName: "로스앤젤레스 LA",
-    lat: 34.0522,
-    lng: -118.2437,
-    tags: ["로스앤젤레스", "미국", "유튜브추천", "여행"],
-    tip: "최종시안의 로스앤젤레스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-09-23",
-    description: "[SUB] LA 핫걸들은 도대체 어디서 쇼핑함?🛍️ 멜로즈 거리, 스킴스, 빈티지 명품, 미국 여행 핫플 총정리🗽.mov",
     highlights: []
   },
   // [호애리 Hoaeri] 영국 런던 - 런던 주요 명소 (2026-09-23)
@@ -56420,7 +55088,7 @@ const RECENT_VIDEOS = [
     id: "auto-ItJjLjrGKjk",
     creator: "희철리즘",
     youtubeId: "ItJjLjrGKjk",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "튀르키예",
     city: "이스탄불",
@@ -56430,7 +55098,7 @@ const RECENT_VIDEOS = [
     tags: ["이스탄불", "튀르키예", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 이스탄불 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-09-10",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [육식맨 YOOXICMAN] 인도네시아 마나도 - 북술라웨시 마나도 & 토모혼 전통시장 (2026-09-08)
@@ -56510,7 +55178,7 @@ const RECENT_VIDEOS = [
     id: "auto-JW1zyPhG59U",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "JW1zyPhG59U",
-    title: "일본 롯데리아에서 만난 궁극의 롯스러움 \\\\\\\\\\\\\\\\",
+    title: "일본 롯데리아에서 만난 궁극의 롯스러움 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "일본",
     city: "도쿄",
@@ -56520,7 +55188,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "잡식맨 JOBXICMAN의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-09-03",
-    description: "일본 롯데리아에서 만난 궁극의 롯스러움 \\\\\\\\\\\\\\\\",
+    description: "일본 롯데리아에서 만난 궁극의 롯스러움 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [원지의 하루] 일본 도쿄 - 도쿄 주요 명소 (2026-09-03)
@@ -57230,7 +55898,7 @@ const RECENT_VIDEOS = [
     id: "auto-SeLOndN5EFM",
     creator: "시도 sido",
     youtubeId: "SeLOndN5EFM",
-    title: "더 이상 \\\\\\\\\\\\\\\\",
+    title: "더 이상 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "시도 sido",
     country: "일본",
     city: "오사카",
@@ -57240,7 +55908,7 @@ const RECENT_VIDEOS = [
     tags: ["오사카", "일본", "유튜브추천", "여행"],
     tip: "시도 sido의 오사카 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
-    description: "더 이상 \\\\\\\\\\\\\\\\",
+    description: "더 이상 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [시도 sido] 일본 교토 - 교토 주요 명소 (2026-08-25)
@@ -57896,7 +56564,7 @@ const RECENT_VIDEOS = [
     id: "auto-GYNP5832ovY",
     creator: "박엥겍 ParkEngKeck",
     youtubeId: "GYNP5832ovY",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "박엥겍 ParkEngKeck",
     country: "일본",
     city: "도쿄",
@@ -57906,7 +56574,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "박엥겍 ParkEngKeck의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [헤르미 hermiona] 일본 오키나와 - 오키나와 주요 명소 (2026-08-25)
@@ -58123,24 +56791,6 @@ const RECENT_VIDEOS = [
     tip: "령령 Ryeongryeong의 발리 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
     description: "야르렁한 우리의 발리 여행..!𖤐ˊ˗🏝️ 8주년 기념 👉👈먹는데 누구보다 진심인 커플의 발리 vlog",
-    highlights: []
-  },
-  // [하나둘세민 SEMIN] 페루 리마 - 리마 주요 명소 (2026-08-25)
-  {
-    id: "auto-eN1K5gdhrCw",
-    creator: "하나둘세민 SEMIN",
-    youtubeId: "eN1K5gdhrCw",
-    title: "[VLOG] 대학 축제..이거 맞아?(feat.플리마켓/그대들과 만남까지💖)               `",
-    channel: "하나둘세민 SEMIN",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "하나둘세민 SEMIN의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "[VLOG] 대학 축제..이거 맞아?(feat.플리마켓/그대들과 만남까지💖)               `",
     highlights: []
   },
   // [혜인 HEYNEE] 일본 도쿄 - 도쿄 오모테산도 (2026-08-25)
@@ -59313,24 +57963,6 @@ const RECENT_VIDEOS = [
     description: "나혼자 방콕여행🔥 먹고싶은모든걸다먹음..ㅎ 랭쌥, 무카타, 현지인국수집, 과일배달, 느좋카페, 통로 탐방, 태국 쇼핑리스트 | ep2",
     highlights: []
   },
-  // [강쥐G] 프랑스 니스 - 니스 주요 명소 (2026-08-25)
-  {
-    id: "auto-Kb6wlnVwfRY",
-    creator: "강쥐G",
-    youtubeId: "Kb6wlnVwfRY",
-    title: "입추 : 이제 사우나 가실게 ♨️ 웰니스에 미친 30대의 나혼자 남대문 vlog | 사우나템 구매,그릇상가,잠옷-베개,수영 상가까지..!",
-    channel: "강쥐G",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행"],
-    tip: "강쥐G의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "입추 : 이제 사우나 가실게 ♨️ 웰니스에 미친 30대의 나혼자 남대문 vlog | 사우나템 구매,그릇상가,잠옷-베개,수영 상가까지..!",
-    highlights: []
-  },
   // [사히] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-08-25)
   {
     id: "auto-LJZhLEIOvAY",
@@ -59509,42 +58141,6 @@ const RECENT_VIDEOS = [
     tip: "메리의 삿포로 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
     description: "나 혼자 한여름 홋카이도 여행🍈🌿🍦ㅣ도쿄 사는 사람의 오타루부터 삿포로까지 2박 3일 여행 브이로그",
-    highlights: []
-  },
-  // [토라프 Tomin] 일본 사가 - 사가 주요 명소 (2026-08-25)
-  {
-    id: "auto-qu5eeasGmRU",
-    creator: "토라프 Tomin",
-    youtubeId: "qu5eeasGmRU",
-    title: "졸지에 3마리 집사가 되다.. 🐈🐈🐈 I 서로를 알아본 고등어 남매 I 거실 소파 설치 I 리터로봇4",
-    channel: "토라프 Tomin",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "토라프 Tomin",
-    publishedAt: "2026-08-25",
-    description: "졸지에 3마리 집사가 되다.. 🐈🐈🐈 I 서로를 알아본 고등어 남매 I 거실 소파 설치 I 리터로봇4",
-    highlights: []
-  },
-  // [셈버 Cember] 모로코 페스 - 페스 주요 명소 (2026-08-25)
-  {
-    id: "auto-_5rbJhFz7kI",
-    creator: "셈버 Cember",
-    youtubeId: "_5rbJhFz7kI",
-    title: "Vlog 잔인한 여름이야..🌀 여름 OOTD 🤍! 잠실 워터페스티벌, 에버랜드, 해방촌 | 고려대생 브이로그",
-    channel: "셈버 Cember",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "셈버 Cember의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "Vlog 잔인한 여름이야..🌀 여름 OOTD 🤍! 잠실 워터페스티벌, 에버랜드, 해방촌 | 고려대생 브이로그",
     highlights: []
   },
   // [권먼지 Kwon Meon-ji] 태국 치앙마이 - 치앙마이 님만해민 (2026-08-25)
@@ -60231,24 +58827,6 @@ const RECENT_VIDEOS = [
     description: "결경 언니까지 함께한 홍콩. 그럼 지금까지 아이오아이였습니다!",
     highlights: []
   },
-  // [김술현] 중국 청두 - 청두 사천 (2026-08-25)
-  {
-    id: "auto-l3XQpu1tZNY",
-    creator: "김술현",
-    youtubeId: "l3XQpu1tZNY",
-    title: "먹방 vlog I 말복까지 꽉 채워 뜯었다🍗 I 엽기닭볶음탕,불족발,양장피,사천짬뽕,김치비빔국수+대패삼겹살,청국장+비빔밥",
-    channel: "김술현",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "김술현의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "먹방 vlog I 말복까지 꽉 채워 뜯었다🍗 I 엽기닭볶음탕,불족발,양장피,사천짬뽕,김치비빔국수+대패삼겹살,청국장+비빔밥",
-    highlights: []
-  },
   // [리온온 Rion On] 대만 가오슝 - 가오슝 주요 명소 (2026-08-25)
   {
     id: "auto-BQVsMI94hsM",
@@ -60537,24 +59115,6 @@ const RECENT_VIDEOS = [
     description: "오키나와 시골 에어비앤비에서 보내는 여름방학 ⋆⁺₊. 🍧 | 프라이빗 비치에서 스노클링 🌀 | 숙소 추천, 북부 스팟, 코우리섬,  오키나와 빈티지샵 가득 담은 4박 5일 코스",
     highlights: []
   },
-  // [일단이나연 NAYEON] 페루 리마 - 리마 주요 명소 (2026-08-25)
-  {
-    id: "auto-ZvhOiKnaM8E",
-    creator: "일단이나연 NAYEON",
-    youtubeId: "ZvhOiKnaM8E",
-    title: "희나 리마인드 데이트 in 북악스카이 | 마미랑 데이트 ( 샤넬 선물, 성수 미감 맛집 )",
-    channel: "일단이나연 NAYEON",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "일단이나연 NAYEON의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "희나 리마인드 데이트 in 북악스카이 | 마미랑 데이트 ( 샤넬 선물, 성수 미감 맛집 )",
-    highlights: []
-  },
   // [일단이나연 NAYEON] 일본 삿포로 - 삿포로 주요 명소 (2026-08-25)
   {
     id: "auto-qqJqWdk0qIA",
@@ -60645,42 +59205,6 @@ const RECENT_VIDEOS = [
     description: "제주 여행 vlog 🏝️ | 오션뷰 오마카세 추천(강추🥹) | 섭지코지 바로 앞 휘닉스 아일랜드 리조트 후기🏨 | 스노쿨링 명소 김녕 세기알 해변 🌊",
     highlights: []
   },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-08-25)
-  {
-    id: "auto-nG_YBjXa730",
-    creator: "엄비umbi",
-    youtubeId: "nG_YBjXa730",
-    title: "친구들은 애 둘씩 낳고 사는데 혼자 이러고 있네.. (낭만찾아 포장마차에서 혼자 소주)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "친구들은 애 둘씩 낳고 사는데 혼자 이러고 있네.. (낭만찾아 포장마차에서 혼자 소주)",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-08-25)
-  {
-    id: "auto-Fya6xlhVLWU",
-    creator: "엄비umbi",
-    youtubeId: "Fya6xlhVLWU",
-    title: "고독을 안주삼아 남들 짠소리 날때 나홀로 공기 중에 외롭게 부딪혀보는 소주잔🥂",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "고독을 안주삼아 남들 짠소리 날때 나홀로 공기 중에 외롭게 부딪혀보는 소주잔🥂",
-    highlights: []
-  },
   // [엄비umbi] 대한민국 부산 - 부산 주요 명소 (2026-08-25)
   {
     id: "auto-pIXTLHKwaeI",
@@ -60697,24 +59221,6 @@ const RECENT_VIDEOS = [
     tip: "엄비umbi의 부산 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
     description: "부산 조지러 갔다가 대선에 조져지고 왔습니다.. 2박 3일 낭만 부산여행vlog",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-08-25)
-  {
-    id: "auto-fMRgLoDfYBs",
-    creator: "엄비umbi",
-    youtubeId: "fMRgLoDfYBs",
-    title: "그대 참 곱소. 네? 곱창에 소주요? (곱창에 눈 멀어서 통장 잔고는 잊어버린 자의 최후)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "그대 참 곱소. 네? 곱창에 소주요? (곱창에 눈 멀어서 통장 잔고는 잊어버린 자의 최후)",
     highlights: []
   },
   // [주황JUHUANG] 태국 치앙마이 - 치앙마이 주요 명소 (2026-08-25)
@@ -61293,24 +59799,6 @@ const RECENT_VIDEOS = [
     description: "🇹🇼 한국인 딱 한 팀 마주친 대만 타이중 여행 브이로그 EP.1 맛있고 멋있잖아..!",
     highlights: []
   },
-  // [최종시안] 중국 청두 - 청두 사천 (2026-08-25)
-  {
-    id: "auto-iv7BnT3VQ94",
-    creator: "최종시안",
-    youtubeId: "iv7BnT3VQ94",
-    title: "[SUB] 저 드디어 샤넬 가요🤍 | 상해 출장 브이로그, 보이스피싱 썰, 사천요리, 상해 쇼핑까지.mov",
-    channel: "최종시안",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "최종시안의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "[SUB] 저 드디어 샤넬 가요🤍 | 상해 출장 브이로그, 보이스피싱 썰, 사천요리, 상해 쇼핑까지.mov",
-    highlights: []
-  },
   // [찡스타 JJING STAR] 필리핀 세부 - 세부 주요 명소 (2026-08-25)
   {
     id: "auto-Vj5KWwCKzSE",
@@ -61856,7 +60344,7 @@ const RECENT_VIDEOS = [
     id: "auto-DxxGMXG8vbQ",
     creator: "인싸돌 [ Wandering Soo ]",
     youtubeId: "DxxGMXG8vbQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "인싸돌 [ Wandering Soo ]",
     country: "카자흐스탄",
     city: "알마티",
@@ -61866,7 +60354,7 @@ const RECENT_VIDEOS = [
     tags: ["알마티", "카자흐스탄", "유튜브추천", "여행"],
     tip: "인싸돌 [ Wandering Soo ]의 알마티 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [인싸돌 [ Wandering Soo ]] 카자흐스탄 알마티 - 알마티 주요 명소 (2026-08-25)
@@ -61903,60 +60391,6 @@ const RECENT_VIDEOS = [
     tip: "인싸돌 [ Wandering Soo ]의 알마티 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-25",
     description: "50년 만의 역대급 폭염... 입국하자마자 녹아내릴 뻔한 카자흐스탄 알마티 첫인상 - 카자흐스탄🇰🇿[01]",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 일본 오키나와 - 오키나와 주요 명소 (2026-08-25)
-  {
-    id: "auto-BLn1Ldpha8Y",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "BLn1Ldpha8Y",
-    title: "오키나와에서 발견한 뜻밖의 역사와 미군 기념관 ft 현지인 집밥 [파트 2]",
-    channel: "Alpago شناسي 지식램프",
-    country: "일본",
-    city: "오키나와",
-    locationName: "오키나와 주요 명소",
-    lat: 26.2124,
-    lng: 127.6809,
-    tags: ["오키나와", "일본", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 오키나와 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "오키나와에서 발견한 뜻밖의 역사와 미군 기념관 ft 현지인 집밥 [파트 2]",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 튀르키예 이스탄불 - 이스탄불 주요 명소 (2026-08-25)
-  {
-    id: "auto-xxEZbWU6OC8",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "xxEZbWU6OC8",
-    title: "핵무기+오일머니+드론 강국 결합! 사우디·튀르키예·파키스탄 3국 군사협정의 실체 완벽 분석",
-    channel: "Alpago شناسي 지식램프",
-    country: "튀르키예",
-    city: "이스탄불",
-    locationName: "이스탄불 주요 명소",
-    lat: 41.0082,
-    lng: 28.9784,
-    tags: ["이스탄불", "튀르키예", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 이스탄불 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "핵무기+오일머니+드론 강국 결합! 사우디·튀르키예·파키스탄 3국 군사협정의 실체 완벽 분석",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 일본 오키나와 - 오키나와 주요 명소 (2026-08-25)
-  {
-    id: "auto-jnWPYm6ud-o",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "jnWPYm6ud-o",
-    title: "휴양지 가자더니 시위 현장에 끌려갔다🌴색다른 오키나와 여행! [파트 1]",
-    channel: "Alpago شناسي 지식램프",
-    country: "일본",
-    city: "오키나와",
-    locationName: "오키나와 주요 명소",
-    lat: 26.2124,
-    lng: 127.6809,
-    tags: ["오키나와", "일본", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 오키나와 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-08-25",
-    description: "휴양지 가자더니 시위 현장에 끌려갔다🌴색다른 오키나와 여행! [파트 1]",
     highlights: []
   },
   // [한란 HANRAN] 일본 도쿄 - 도쿄 주요 명소 (2026-08-25)
@@ -63206,7 +61640,7 @@ const RECENT_VIDEOS = [
     id: "auto-al5OP1ur6RQ",
     creator: "육식맨 YOOXICMAN",
     youtubeId: "al5OP1ur6RQ",
-    title: "우설 원조도시 탐방기 : 엔저 환율에 딱 좋은 고급 특수부위 \\\\\\\\\\\\\\\\",
+    title: "우설 원조도시 탐방기 : 엔저 환율에 딱 좋은 고급 특수부위 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "육식맨 YOOXICMAN",
     country: "일본",
     city: "센다이",
@@ -63216,7 +61650,7 @@ const RECENT_VIDEOS = [
     tags: ["센다이", "우설", "규탄", "일본미식여행"],
     tip: "두툼한 소 혀 구이(규탄)의 발상지인 일본 센다이의 원조 우설 전문점 투어입니다.",
     publishedAt: "2026-08-25",
-    description: "우설 원조도시 탐방기 : 엔저 환율에 딱 좋은 고급 특수부위 \\\\\\\\\\\\\\\\",
+    description: "우설 원조도시 탐방기 : 엔저 환율에 딱 좋은 고급 특수부위 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [일하다 말고 세계일주 Pero Bueno] 튀르키예 이스탄불 - 이스탄불에서의 첫끼 (2026-08-24)
@@ -64092,7 +62526,7 @@ const RECENT_VIDEOS = [
     id: "auto-ZSooQ_QpcDs",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "ZSooQ_QpcDs",
-    title: "국내 도입이 시급한 일본 문화 \\\\\\\\\\\\\\\\",
+    title: "국내 도입이 시급한 일본 문화 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "일본",
     city: "센다이",
@@ -64102,7 +62536,7 @@ const RECENT_VIDEOS = [
     tags: ["센다이", "헤드마사지", "일본여행", "힐링"],
     tip: "센다이 시내에 위치한 남성 전용 두피·헤드 마사지 전문 바버샵입니다.",
     publishedAt: "2026-08-24",
-    description: "국내 도입이 시급한 일본 문화 \\\\\\\\\\\\\\\\",
+    description: "국내 도입이 시급한 일본 문화 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [뜨랑낄로] 중국 상하이 - 상하이 주요 명소 (2026-08-23)
@@ -64362,7 +62796,7 @@ const RECENT_VIDEOS = [
     id: "auto-A8JCiuX02dA",
     creator: "육식맨 YOOXICMAN",
     youtubeId: "A8JCiuX02dA",
-    title: "나폴리 맛피아 권성준 셰프의 새로운 레스토랑 \\\\\\\\\\\\\\\\",
+    title: "나폴리 맛피아 권성준 셰프의 새로운 레스토랑 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "육식맨 YOOXICMAN",
     country: "이탈리아",
     city: "나폴리",
@@ -64372,7 +62806,7 @@ const RECENT_VIDEOS = [
     tags: ["나폴리", "이탈리아", "유튜브추천", "여행"],
     tip: "육식맨 YOOXICMAN의 나폴리 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-20",
-    description: "나폴리 맛피아 권성준 셰프의 새로운 레스토랑 \\\\\\\\\\\\\\\\",
+    description: "나폴리 맛피아 권성준 셰프의 새로운 레스토랑 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [육식맨 YOOXICMAN] 멕시코 멕시코시티 - 멕시코시티 주요 명소 (2026-08-20)
@@ -64524,7 +62958,7 @@ const RECENT_VIDEOS = [
     id: "auto-KmHuyW0lMy8",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "KmHuyW0lMy8",
-    title: "전국 최고의 탄수화물 요리. 혈당 스파이크 로켓 발사대. 제주 명물 \\\\\\\\\\\\\\\\",
+    title: "전국 최고의 탄수화물 요리. 혈당 스파이크 로켓 발사대. 제주 명물 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "대한민국",
     city: "제주",
@@ -64534,7 +62968,7 @@ const RECENT_VIDEOS = [
     tags: ["제주", "대한민국", "유튜브추천", "여행"],
     tip: "잡식맨 JOBXICMAN의 제주 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-08-10",
-    description: "전국 최고의 탄수화물 요리. 혈당 스파이크 로켓 발사대. 제주 명물 \\\\\\\\\\\\\\\\",
+    description: "전국 최고의 탄수화물 요리. 혈당 스파이크 로켓 발사대. 제주 명물 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [또떠남] 일본 비에이·삿포로 - 홋카이도 비에이·후라노 & 토마무 리조트 3박 4일 코스 (2026-08-07)
@@ -64632,7 +63066,7 @@ const RECENT_VIDEOS = [
     id: "auto-Xc7lflv1WtE",
     creator: "희철리즘",
     youtubeId: "Xc7lflv1WtE",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "키르기스스탄",
     city: "비슈케크",
@@ -64642,7 +63076,7 @@ const RECENT_VIDEOS = [
     tags: ["비슈케크", "키르기스스탄", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 비슈케크 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-07-30",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [잡식맨 JOBXICMAN] 대한민국 서귀포시 - 서귀포시 연돈 (2026-07-27)
@@ -64686,7 +63120,7 @@ const RECENT_VIDEOS = [
     id: "auto-OC948Uq6A90",
     creator: "희철리즘",
     youtubeId: "OC948Uq6A90",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "캄보디아",
     city: "시엠립",
@@ -64696,7 +63130,7 @@ const RECENT_VIDEOS = [
     tags: ["시엠립", "캄보디아", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 시엠립 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-07-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [희철리즘] 캄보디아 시엠립 - 시엠립 주요 명소 (2026-07-26)
@@ -65478,7 +63912,7 @@ const RECENT_VIDEOS = [
     id: "auto-keIB7fUxiSc",
     creator: "소풍족",
     youtubeId: "keIB7fUxiSc",
-    title: "또 시작된 \\\\\\\\\\\\\\\\",
+    title: "또 시작된 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "소풍족",
     country: "인도",
     city: "뭄바이",
@@ -65488,7 +63922,7 @@ const RECENT_VIDEOS = [
     tags: ["뭄바이", "인도", "유튜브추천", "여행"],
     tip: "소풍족의 뭄바이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
-    description: "또 시작된 \\\\\\\\\\\\\\\\",
+    description: "또 시작된 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [이지호이죠_JiHo] 일본 도쿄 - 도쿄 주요 명소 (2026-07-26)
@@ -65905,40 +64339,22 @@ const RECENT_VIDEOS = [
     description: "가오슝 현지인 호소인의 3박 4일 먹여행 가이드",
     highlights: []
   },
-  // [JIYUN지윤] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-07-26)
+  // [JIYUN지윤] 대한민국 강릉 - 강릉 주요 명소 (2026-07-26)
   {
     id: "auto-yRPfZty-xKs",
     creator: "JIYUN지윤",
     youtubeId: "yRPfZty-xKs",
     title: "[지윤in강릉] 강릉 우정여행? 먹방여행🐷! | 힐링숙소 호지, 강릉중앙시장, 누룽지순대, 오징어회, 강릉맛집, 12년지기들과 함께하는 찐친즈 투어",
     channel: "JIYUN지윤",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "JIYUN지윤의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "JIYUN지윤의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
     description: "[지윤in강릉] 강릉 우정여행? 먹방여행🐷! | 힐링숙소 호지, 강릉중앙시장, 누룽지순대, 오징어회, 강릉맛집, 12년지기들과 함께하는 찐친즈 투어",
-    highlights: []
-  },
-  // [JIYUN지윤] 대만 이란 - 이란 주요 명소 (2026-07-26)
-  {
-    id: "auto-Ko-C-pfI6UQ",
-    creator: "JIYUN지윤",
-    youtubeId: "Ko-C-pfI6UQ",
-    title: "2026년 상반기 목표점검해보기⭐ | 반년이란 무언가 시작하고 해내기 충분한 시간 | 모든 것은 마음 먹기에 달렸다고 | 갓생, 직장인, 동기부여, 마인드셋, 러닝, 독서, 취미",
-    channel: "JIYUN지윤",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "JIYUN지윤의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "2026년 상반기 목표점검해보기⭐ | 반년이란 무언가 시작하고 해내기 충분한 시간 | 모든 것은 마음 먹기에 달렸다고 | 갓생, 직장인, 동기부여, 마인드셋, 러닝, 독서, 취미",
     highlights: []
   },
   // [령령 Ryeongryeong] 미국 라스베이거스 - 라스베이거스 라스베가스 (2026-07-26)
@@ -67399,24 +65815,6 @@ const RECENT_VIDEOS = [
     description: "10시간동안 비행기에서 머하지... 밴쿠버ep.①  ",
     highlights: []
   },
-  // [양지민] 페루 리마 - 리마 주요 명소 (2026-07-26)
-  {
-    id: "auto-AEsWCRdkkeE",
-    creator: "양지민",
-    youtubeId: "AEsWCRdkkeE",
-    title: "인왕산⛰️ 만만하게 볼 코스가 아니었다.. 등산하고 성수 플리마켓, 톤다운, 포폴촬영, 콩국수 먹방",
-    channel: "양지민",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "양지민의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "인왕산⛰️ 만만하게 볼 코스가 아니었다.. 등산하고 성수 플리마켓, 톤다운, 포폴촬영, 콩국수 먹방",
-    highlights: []
-  },
   // [윤요기 YUNYOGI] 프랑스 파리 - 파리 주요 명소 (2026-07-26)
   {
     id: "auto-89y8YYhwf1g",
@@ -67577,24 +65975,6 @@ const RECENT_VIDEOS = [
     tip: "요디 Yody의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
     description: "vlog | 강릉 신혼집 첫 집들이👩🏻‍🍳 요리 초보의 집들이 음식 • 신혼집 꾸미기 • 집들이 선물 추천 • 현지인 물회 맛집 • 강릉 닭강정 • 삼성 가전 너무 좋잖아..💗",
-    highlights: []
-  },
-  // [김옥두 OkDo] 베트남 다낭 - 다낭 주요 명소 (2026-07-26)
-  {
-    id: "auto-eyePyy_9hSc",
-    creator: "김옥두 OkDo",
-    youtubeId: "eyePyy_9hSc",
-    title: "다낭성난소증후군 위고비 솔직 후기",
-    channel: "김옥두 OkDo",
-    country: "베트남",
-    city: "다낭",
-    locationName: "다낭 주요 명소",
-    lat: 16.0544,
-    lng: 108.2022,
-    tags: ["다낭", "베트남", "유튜브추천", "여행"],
-    tip: "김옥두 OkDo의 다낭 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "다낭성난소증후군 위고비 솔직 후기",
     highlights: []
   },
   // [김옥두 OkDo] 일본 오사카 - 오사카 주요 명소 (2026-07-26)
@@ -67975,24 +66355,6 @@ const RECENT_VIDEOS = [
     description: "[CC] 인플루언서가 해외여행 가면 뭐하냐구?📸 | 발리 브이로그🇮🇩🏝️ ",
     highlights: []
   },
-  // [김술현] 중국 쑤저우 - 쑤저우 소주 (2026-07-26)
-  {
-    id: "auto-ajLlj0HbaNg",
-    creator: "김술현",
-    youtubeId: "ajLlj0HbaNg",
-    title: "먹방 vlog I 더우니까 소주에 다이빙🏄🏻‍♀️🏄🏻‍♂️I 수영 시작! I 엽기닭볶음탕,가마치통닭,불닭볶음면,버섯만두전골,소고기카레,해주냉면,채끝스테이크,청국장,콩나물불고기",
-    channel: "김술현",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "김술현의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "먹방 vlog I 더우니까 소주에 다이빙🏄🏻‍♀️🏄🏻‍♂️I 수영 시작! I 엽기닭볶음탕,가마치통닭,불닭볶음면,버섯만두전골,소고기카레,해주냉면,채끝스테이크,청국장,콩나물불고기",
-    highlights: []
-  },
   // [김술현] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-07-26)
   {
     id: "auto-Egw4Wy7NjIM",
@@ -68351,60 +66713,6 @@ const RECENT_VIDEOS = [
     tip: "조조로그JoJoLog의 오키나와 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
     description: "다시 가도 후회없을 명소만 콕콕 찝어 다녀온 오키나와 여행 브이로그 ep.1 | 맛집 정보 한가득 있음 | 돈키호테, 스포츠데포, 이온몰 장보기 | 단체 숙소 추천",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-07-26)
-  {
-    id: "auto-Leu5BP_hY1I",
-    creator: "엄비umbi",
-    youtubeId: "Leu5BP_hY1I",
-    title: "남들 몸보신 할때 혼자 산꼼장어 구워 소주까는 내 모습 제법 제정신이 아닌 것 같기도 하고 (폭우 쏟아지던 날 광란의 산꼼장어 파티☔️)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "남들 몸보신 할때 혼자 산꼼장어 구워 소주까는 내 모습 제법 제정신이 아닌 것 같기도 하고 (폭우 쏟아지던 날 광란의 산꼼장어 파티☔️)",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-07-26)
-  {
-    id: "auto-xHSaUJXOMlA",
-    creator: "엄비umbi",
-    youtubeId: "xHSaUJXOMlA",
-    title: "동네 어르신들이 매일 만취해계시는 이유를 알아버렸다.. 할아버지들 틈에서 나홀로 소주 한잔",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "동네 어르신들이 매일 만취해계시는 이유를 알아버렸다.. 할아버지들 틈에서 나홀로 소주 한잔",
-    highlights: []
-  },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-07-26)
-  {
-    id: "auto-KpaqC4-8Bdw",
-    creator: "엄비umbi",
-    youtubeId: "KpaqC4-8Bdw",
-    title: "생각해보니 또 빡쳐 세상에 빡치는 일이 너무 많아🔥 내가 예민한가요? 화 많은 여자의 매운닭발에 소주 먹방",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "생각해보니 또 빡쳐 세상에 빡치는 일이 너무 많아🔥 내가 예민한가요? 화 많은 여자의 매운닭발에 소주 먹방",
     highlights: []
   },
   // [조몌 zome] 일본 교토 - 교토 주요 명소 (2026-07-26)
@@ -68855,24 +67163,6 @@ const RECENT_VIDEOS = [
     tip: "들숨날숨신숨의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
     description: "돈키호테, 마트 털고 지갑도 털린채 자연으로 들어가는 일본 기타큐슈 여행 브이로그 EP.2",
-    highlights: []
-  },
-  // [최종시안] 페루 리마 - 리마 주요 명소 (2026-07-26)
-  {
-    id: "auto-b4SYbUOzeQ4",
-    creator: "최종시안",
-    youtubeId: "b4SYbUOzeQ4",
-    title: "[SUB] N백만원 셀린느를 80% 가격에요…? 유튜브 시작하고 가장 큰 사고 침😎첫 단독 플리마켓 열어서 전액 기부까지.mov",
-    channel: "최종시안",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "최종시안의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "[SUB] N백만원 셀린느를 80% 가격에요…? 유튜브 시작하고 가장 큰 사고 침😎첫 단독 플리마켓 열어서 전액 기부까지.mov",
     highlights: []
   },
   // [윤은혜의 EUNHYELOGIN] 이탈리아 피렌체 - 피렌체 베키오다리 (2026-07-26)
@@ -70176,7 +68466,7 @@ const RECENT_VIDEOS = [
     id: "auto-2n6D7MbpP6Y",
     creator: "웅진 고웨이 GO WAY",
     youtubeId: "2n6D7MbpP6Y",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "웅진 고웨이 GO WAY",
     country: "이탈리아",
     city: "로마",
@@ -70186,7 +68476,7 @@ const RECENT_VIDEOS = [
     tags: ["로마", "이탈리아", "유튜브추천", "여행"],
     tip: "웅진 고웨이 GO WAY의 로마 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [웅진 고웨이 GO WAY] 이탈리아 아말피 - 아말피 주요 명소 (2026-07-26)
@@ -70259,24 +68549,6 @@ const RECENT_VIDEOS = [
     tip: "할명수의 서울 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-26",
     description: "월드 투어 못 돌아서 라면 투어 돌고왔다 | 서울 라면 투어🍜 | 할명수 ep.295",
-    highlights: []
-  },
-  // [할명수] 대만 이란 - 이란 주요 명소 (2026-07-26)
-  {
-    id: "auto-KeLMe08pyVY",
-    creator: "할명수",
-    youtubeId: "KeLMe08pyVY",
-    title: "아부지, 군대 가는데 사격하는 법 가르쳐 주세요! 얘들아 사실 나도 미필이란다.. | 세븐틴(SEVENTEEN) 디에잇&버논과 을왕리 데이트 | 할명수 ep.294",
-    channel: "할명수",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "할명수의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-26",
-    description: "아부지, 군대 가는데 사격하는 법 가르쳐 주세요! 얘들아 사실 나도 미필이란다.. | 세븐틴(SEVENTEEN) 디에잇&버논과 을왕리 데이트 | 할명수 ep.294",
     highlights: []
   },
   // [할명수] 태국 방콕 - 방콕 주요 명소 (2026-07-26)
@@ -70691,24 +68963,6 @@ const RECENT_VIDEOS = [
     tip: "도링고 doringo의 산티아고 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-07-25",
     description: "지구 반대편, 칠레 땅끝마을에 왔습니다 - 세계여행(92)",
-    highlights: []
-  },
-  // [Alpago شناسي 지식램프] 아르헨티나 부에노스아이레스 - 부에노스아이레스 주요 명소 (2026-07-25)
-  {
-    id: "auto-wEzCKe1D01Q",
-    creator: "Alpago شناسي 지식램프",
-    youtubeId: "wEzCKe1D01Q",
-    title: "축구는 세계 1위, 경제는? 🇦🇷 아르헨티나 부에노스아이레스 24시간 탐방기",
-    channel: "Alpago شناسي 지식램프",
-    country: "아르헨티나",
-    city: "부에노스아이레스",
-    locationName: "부에노스아이레스 주요 명소",
-    lat: -34.6037,
-    lng: -58.3816,
-    tags: ["부에노스아이레스", "아르헨티나", "유튜브추천", "여행"],
-    tip: "Alpago شناسي 지식램프의 부에노스아이레스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-25",
-    description: "축구는 세계 1위, 경제는? 🇦🇷 아르헨티나 부에노스아이레스 24시간 탐방기",
     highlights: []
   },
   // [한란 HANRAN] 아르헨티나 부에노스아이레스 - 부에노스아이레스 주요 명소 (2026-07-25)
@@ -71753,42 +70007,6 @@ const RECENT_VIDEOS = [
     description: "소매치기가 판치는 칠레 산티아고 여행 현실 후기 - 칠레 🇨🇱 (3)",
     highlights: []
   },
-  // [육식맨 YOOXICMAN] 중국 청두 - 청두 사천 (2026-07-21)
-  {
-    id: "auto-JwVgn_7xgEc",
-    creator: "육식맨 YOOXICMAN",
-    youtubeId: "JwVgn_7xgEc",
-    title: "사천 현지에 실존하는 ",
-    channel: "육식맨 YOOXICMAN",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "육식맨 YOOXICMAN의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-21",
-    description: "사천 현지에 실존하는 ",
-    highlights: []
-  },
-  // [육식맨 YOOXICMAN] 중국 청두 - 청두 사천 (2026-07-21)
-  {
-    id: "auto-DJwyKpI3BUs",
-    creator: "육식맨 YOOXICMAN",
-    youtubeId: "DJwyKpI3BUs",
-    title: "수주육편 : 사실 ‘마라 제육",
-    channel: "육식맨 YOOXICMAN",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "육식맨 YOOXICMAN의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-07-21",
-    description: "수주육편 : 사실 ‘마라 제육",
-    highlights: []
-  },
   // [트립콤파니] 미국 뉴욕 - 뉴욕 주요 명소 (2026-07-21)
   {
     id: "auto-kQvzvbDlM3Y",
@@ -72334,7 +70552,7 @@ const RECENT_VIDEOS = [
     id: "auto-QChKixvjH68",
     creator: "살란다",
     youtubeId: "QChKixvjH68",
-    title: "유럽 여행 만족도 1위! 다들 \\\\\\\\\\\\\\\\",
+    title: "유럽 여행 만족도 1위! 다들 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "살란다",
     country: "스페인",
     city: "바르셀로나",
@@ -72344,7 +70562,7 @@ const RECENT_VIDEOS = [
     tags: ["바르셀로나", "스페인", "유튜브추천", "여행"],
     tip: "살란다의 바르셀로나 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
-    description: "유럽 여행 만족도 1위! 다들 \\\\\\\\\\\\\\\\",
+    description: "유럽 여행 만족도 1위! 다들 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [깅듀로그] 중국 상하이 - 상하이 주요 명소 (2026-06-26)
@@ -72509,20 +70727,20 @@ const RECENT_VIDEOS = [
     description: "나혼자 상하이🥠상하이 풀코스! 이대로 가세요(진지)",
     highlights: []
   },
-  // [보리코 Boriko] 대만 타이베이 - 타이베이 주요 명소 (2026-06-26)
+  // [보리코 Boriko] 중국 칭다오 - 칭다오 주요 명소 (2026-06-26)
   {
     id: "auto-9MzLMbaUaIo",
     creator: "보리코 Boriko",
     youtubeId: "9MzLMbaUaIo",
     title: "나혼자 칭다오 여행🍺이대로 가면 대만족보장❤️‍🔥존맛식당,뜨는동네,가지튀김,인생양쯔깐루,숙소추천,루위,타이동야시장,꿔바로우,홍소육,레이저쇼,믹스몰,칭다오 브이로그",
     channel: "보리코 Boriko",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "보리코 Boriko의 타이베이 여행 영상 추천 스팟입니다.",
+    country: "중국",
+    city: "칭다오",
+    locationName: "칭다오 주요 명소",
+    lat: 36.0671,
+    lng: 120.3826,
+    tags: ["칭다오", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "보리코 Boriko의 칭다오 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "나혼자 칭다오 여행🍺이대로 가면 대만족보장❤️‍🔥존맛식당,뜨는동네,가지튀김,인생양쯔깐루,숙소추천,루위,타이동야시장,꿔바로우,홍소육,레이저쇼,믹스몰,칭다오 브이로그",
     highlights: []
@@ -72833,24 +71051,6 @@ const RECENT_VIDEOS = [
     description: "모태솔로가 사랑에 뛰어든 이유ㅣ홍콩 1부ㅣ72시간 소개팅",
     highlights: []
   },
-  // [규진] 페루 리마 - 리마 주요 명소 (2026-06-26)
-  {
-    id: "auto-CLeruRceXK8",
-    creator: "규진",
-    youtubeId: "CLeruRceXK8",
-    title: "챙겨야할 게 너무 많은 대학원생의 주간ㅣ첫 플리마켓, 플렉스한 엄마생일, 대학원종강주간",
-    channel: "규진",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "규진의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "챙겨야할 게 너무 많은 대학원생의 주간ㅣ첫 플리마켓, 플렉스한 엄마생일, 대학원종강주간",
-    highlights: []
-  },
   // [Daily Joy조이] 대한민국 강릉 - 강릉 주요 명소 (2026-06-26)
   {
     id: "auto-jOp6xY974Qw",
@@ -72869,20 +71069,20 @@ const RECENT_VIDEOS = [
     description: "[vlog] 나 혼자 강릉 한달살기🥔 서울 월세들고 강릉으로 떠나왔습니다 | 테라스 숙소🏖️ | 찐맛집 뿌시고 해안가 산책하기! | 인생 버거집, 옥수수푸딩, 감자빵, 앙버터 맛집",
     highlights: []
   },
-  // [Daily Joy조이] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-06-26)
+  // [Daily Joy조이] 대한민국 강릉 - 강릉 주요 명소 (2026-06-26)
   {
     id: "auto-lVPdXaiKTZg",
     creator: "Daily Joy조이",
     youtubeId: "lVPdXaiKTZg",
     title: "[vlog] 강릉토박이의 나 혼자 강릉여행🌊 현지인 찐맛집 풀겠읍니다,, | 1박2일 코스, 신라 모노그램, 강릉중앙시장, 육개장 찐맛집, 인생 닭강정, 옥수수빙수",
     channel: "Daily Joy조이",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "Daily Joy조이의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "Daily Joy조이의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "[vlog] 강릉토박이의 나 혼자 강릉여행🌊 현지인 찐맛집 풀겠읍니다,, | 1박2일 코스, 신라 모노그램, 강릉중앙시장, 육개장 찐맛집, 인생 닭강정, 옥수수빙수",
     highlights: []
@@ -72903,24 +71103,6 @@ const RECENT_VIDEOS = [
     tip: "세빈 SEBIN의 상하이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "VLOG 상해 인생 사진관 알아냈습니다..🇨🇳+ 상해 출장 메이크업 , 양쯔깐루 첫경험, 카피바라 카페",
-    highlights: []
-  },
-  // [세빈 SEBIN] 페루 리마 - 리마 주요 명소 (2026-06-26)
-  {
-    id: "auto--kjT75NEEH0",
-    creator: "세빈 SEBIN",
-    youtubeId: "-kjT75NEEH0",
-    title: "팬밋업 야호~ 드디어 한국 첫 팬밋업 + 2차 플리마켓🩵눈물의 편지 읽기 😭🥺",
-    channel: "세빈 SEBIN",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "세빈 SEBIN의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "팬밋업 야호~ 드디어 한국 첫 팬밋업 + 2차 플리마켓🩵눈물의 편지 읽기 😭🥺",
     highlights: []
   },
   // [세빈 SEBIN] 인도네시아 발리 - 발리 우붓 (2026-06-26)
@@ -73661,42 +71843,6 @@ const RECENT_VIDEOS = [
     description: "[지윤in경주] 1박 2일 경주여행 완벽코스, 생일맞이 자매여행🎂👯🏻‍♀️🍀 | 경주핫플, 맛집, 카페 추천 | 황리단길, 보문단지 힐링코스 | 초여름 국내여행",
     highlights: []
   },
-  // [상희sanghui] 중국 시안 - 시안 주요 명소 (2026-06-26)
-  {
-    id: "auto-YOQ62g4QK9c",
-    creator: "상희sanghui",
-    youtubeId: "YOQ62g4QK9c",
-    title: "브이로그 | IKEA로 작업존 꾸미기, 주방템 쇼핑하울 | 여름음식들(가지냉소바, 페타치즈 샐러드) | 더들리맛집 페르시안궁전",
-    channel: "상희sanghui",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "상희sanghui의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "브이로그 | IKEA로 작업존 꾸미기, 주방템 쇼핑하울 | 여름음식들(가지냉소바, 페타치즈 샐러드) | 더들리맛집 페르시안궁전",
-    highlights: []
-  },
-  // [령령 Ryeongryeong] 모로코 페스 - 페스 주요 명소 (2026-06-26)
-  {
-    id: "auto-HOr2R3sfJ54",
-    creator: "령령 Ryeongryeong",
-    youtubeId: "HOr2R3sfJ54",
-    title: "여름옷 너무 예쁘더라고ʕ·͡ˑ·ཻʔ ..✨여름 패션하울! (제니 손민수템/갓성비 선글라스/핏 예쁜 나시/몸매보정 홀터넥/페스티벌룩/여름신발/젤리백)",
-    channel: "령령 Ryeongryeong",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "령령 Ryeongryeong의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "여름옷 너무 예쁘더라고ʕ·͡ˑ·ཻʔ ..✨여름 패션하울! (제니 손민수템/갓성비 선글라스/핏 예쁜 나시/몸매보정 홀터넥/페스티벌룩/여름신발/젤리백)",
-    highlights: []
-  },
   // [령령 Ryeongryeong] 중국 상하이 - 상하이 주요 명소 (2026-06-26)
   {
     id: "auto-hFQT9gbzkPM",
@@ -74098,7 +72244,7 @@ const RECENT_VIDEOS = [
     id: "auto-ot7nFFiQaCw",
     creator: "트래블 메이커 Travel Maker",
     youtubeId: "ot7nFFiQaCw",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "트래블 메이커 Travel Maker",
     country: "중국",
     city: "장가계",
@@ -74108,7 +72254,7 @@ const RECENT_VIDEOS = [
     tags: ["장가계", "중국", "유튜브추천", "여행"],
     tip: "트래블 메이커 Travel Maker의 장가계 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [트래블 메이커 Travel Maker] 베트남 다낭 - 다낭 주요 명소 (2026-06-26)
@@ -74116,7 +72262,7 @@ const RECENT_VIDEOS = [
     id: "auto-TgvSnASeHhc",
     creator: "트래블 메이커 Travel Maker",
     youtubeId: "TgvSnASeHhc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "트래블 메이커 Travel Maker",
     country: "베트남",
     city: "다낭",
@@ -74126,7 +72272,7 @@ const RECENT_VIDEOS = [
     tags: ["다낭", "베트남", "유튜브추천", "여행"],
     tip: "트래블 메이커 Travel Maker의 다낭 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [트래블 메이커 Travel Maker] 필리핀 세부 - 세부 주요 명소 (2026-06-26)
@@ -74181,24 +72327,6 @@ const RECENT_VIDEOS = [
     tip: "바르셀로나 사는 콤마의 바르셀로나 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "말라가 직장인 하루를 따라가 보았습니다 [스페인 사는 사람들 EP.1]",
-    highlights: []
-  },
-  // [바르셀로나 사는 콤마] 일본 사가 - 사가 주요 명소 (2026-06-26)
-  {
-    id: "auto-PQHzWmt2HTE",
-    creator: "바르셀로나 사는 콤마",
-    youtubeId: "PQHzWmt2HTE",
-    title: "바르셀로나 7년차 요리사가 숨겨뒀던 찐 로컬 맛집",
-    channel: "바르셀로나 사는 콤마",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "바르셀로나 사는 콤마의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "바르셀로나 7년차 요리사가 숨겨뒀던 찐 로컬 맛집",
     highlights: []
   },
   // [어또니 Ottoni] 멕시코 멕시코시티 - 멕시코시티 주요 명소 (2026-06-26)
@@ -74381,20 +72509,20 @@ const RECENT_VIDEOS = [
     description: "제주도에 힐링하러 갔다가 눈물 콧물 쏙 뺀 사연….",
     highlights: []
   },
-  // [Lonzi론지] 모로코 페스 - 페스 주요 명소 (2026-06-26)
+  // [Lonzi론지] 영국 런던 - 런던 주요 명소 (2026-06-26)
   {
     id: "auto-Lp4jDo07yVE",
     creator: "Lonzi론지",
     youtubeId: "Lp4jDo07yVE",
     title: "말리본 Nina 레스토랑🍽️ 런던 스테이크맛집 Blacklock, 배터시 Mahali 베이커리🥐 몬머스 커피, 말리본 썸머 페스티벌",
     channel: "Lonzi론지",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "Lonzi론지의 페스 여행 영상 추천 스팟입니다.",
+    country: "영국",
+    city: "런던",
+    locationName: "런던 주요 명소",
+    lat: 51.5074,
+    lng: -0.1278,
+    tags: ["런던", "영국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "Lonzi론지의 런던 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "말리본 Nina 레스토랑🍽️ 런던 스테이크맛집 Blacklock, 배터시 Mahali 베이커리🥐 몬머스 커피, 말리본 썸머 페스티벌",
     highlights: []
@@ -74597,20 +72725,20 @@ const RECENT_VIDEOS = [
     description: "🐴제주도 고수의 2박3일 여행🍊서쪽 완.전.정.복🏝️(협재 오션뷰 카페, 애월 회센터, 강추 가성비 숙소, 수국스팟, 흑돼지맛집, 흑백요리사 식당🍱)",
     highlights: []
   },
-  // [소희맨션 soheemansion] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-06-26)
+  // [소희맨션 soheemansion] 대한민국 강릉 - 강릉 주요 명소 (2026-06-26)
   {
     id: "auto-PjVz5ltqxmw",
     creator: "소희맨션 soheemansion",
     youtubeId: "PjVz5ltqxmw",
     title: "강원도여행 이대로 가면 됨🥔 강릉+속초+고성까지🚐(2박3일 코스.바다 포장마차.속초중앙시장.신상카페.찐맛집.소품샵.오징어난전.오션뷰숙소.국내여행vlog🎞️)",
     channel: "소희맨션 soheemansion",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "소희맨션 soheemansion의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "소희맨션 soheemansion의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "강원도여행 이대로 가면 됨🥔 강릉+속초+고성까지🚐(2박3일 코스.바다 포장마차.속초중앙시장.신상카페.찐맛집.소품샵.오징어난전.오션뷰숙소.국내여행vlog🎞️)",
     highlights: []
@@ -75173,24 +73301,6 @@ const RECENT_VIDEOS = [
     description: "[vlog] 일상브이로그 | 데일리룩 | 5월의 방울방울..🫧| 서울 외곽에서 네잎클로버 찾기🍀| 유채꽃 축제🌼| 일과 데이트를 병행 ⋆ soonim",
     highlights: []
   },
-  // [윤요기 YUNYOGI] 모로코 페스 - 페스 주요 명소 (2026-06-26)
-  {
-    id: "auto-zwkE9UHx6_Y",
-    creator: "윤요기 YUNYOGI",
-    youtubeId: "zwkE9UHx6_Y",
-    title: "[🏡살림안목ep31] 리빙 페스타 최대 -90% 초저가 울트라 아울렛 | 살림템, 주방템, 가구 등 100여개 브랜드",
-    channel: "윤요기 YUNYOGI",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "윤요기 YUNYOGI의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "[🏡살림안목ep31] 리빙 페스타 최대 -90% 초저가 울트라 아울렛 | 살림템, 주방템, 가구 등 100여개 브랜드",
-    highlights: []
-  },
   // [오늘은sunny] 일본 오사카 - 오사카 주요 명소 (2026-06-26)
   {
     id: "auto-oTZCRVdiKzM",
@@ -75677,24 +73787,6 @@ const RECENT_VIDEOS = [
     description: "먹방여행 vlog I 🇯🇵3박4일 후쿠오카 먹쿠오카 ep1 I 스시사카바사시스, 신신라멘, 야끼니꾸테츠야, 몽고탄멘편의점꿀조합, 나마비루, 하카타텐진맛집",
     highlights: []
   },
-  // [김술현] 인도 뉴델리 - 뉴델리 델리 (2026-06-26)
-  {
-    id: "auto-5F0bFapwuNA",
-    creator: "김술현",
-    youtubeId: "5F0bFapwuNA",
-    title: "먹방 vlog I 게환장파티란 이런것...🦀🦑🔥I 홍게+해산물파티, 김치찌개 집밥, 교촌치킨, 신전떡볶이, 순살치킨, 추억의디델리라볶이, 마라샹궈, 쏸라펀",
-    channel: "김술현",
-    country: "인도",
-    city: "뉴델리",
-    locationName: "뉴델리 델리",
-    lat: 28.6139,
-    lng: 77.209,
-    tags: ["뉴델리", "인도", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "김술현의 뉴델리 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "먹방 vlog I 게환장파티란 이런것...🦀🦑🔥I 홍게+해산물파티, 김치찌개 집밥, 교촌치킨, 신전떡볶이, 순살치킨, 추억의디델리라볶이, 마라샹궈, 쏸라펀",
-    highlights: []
-  },
   // [기록했소연 soyeon] 이탈리아 밀라노 - 밀라노 주요 명소 (2026-06-26)
   {
     id: "auto-HcrZXbrWMn0",
@@ -76145,24 +74237,6 @@ const RECENT_VIDEOS = [
     description: "취준생 vlog. 난... 영원히 자소서를 써 🧎🏻 | 카공과 집공의 반복 💦 • 네버엔딩 스터디 일상 • 통대생의 일본어 단어 정리 팁 • 봄과 여름 사이 데일리룩 🍥",
     highlights: []
   },
-  // [펭이] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-06-26)
-  {
-    id: "auto-zaQb_psfBe0",
-    creator: "펭이",
-    youtubeId: "zaQb_psfBe0",
-    title: "대전 당일치기🥐🧁역대급 알찬 빵지순례 코스🍞꿀팁 가득•망고시루•성심당•몽심•농민뜨끈이뼈구이•콜드버터베이크샵•중앙시장•대전여행브이로그vlog",
-    channel: "펭이",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "펭이의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "대전 당일치기🥐🧁역대급 알찬 빵지순례 코스🍞꿀팁 가득•망고시루•성심당•몽심•농민뜨끈이뼈구이•콜드버터베이크샵•중앙시장•대전여행브이로그vlog",
-    highlights: []
-  },
   // [고요비koyobi] 프랑스 파리 - 파리 주요 명소 (2026-06-26)
   {
     id: "auto-Zl6sRzqJM9Y",
@@ -76595,24 +74669,6 @@ const RECENT_VIDEOS = [
     description: "가성비 일본 소도시 탑, 기타큐슈 3박 4일 여행 브이로그 EP.1",
     highlights: []
   },
-  // [들숨날숨신숨] 프랑스 니스 - 니스 주요 명소 (2026-06-26)
-  {
-    id: "auto-SXecaU_GAYQ",
-    creator: "들숨날숨신숨",
-    youtubeId: "SXecaU_GAYQ",
-    title: "정선 냐~홍~! 웰니스라 쓰고 극기훈련이라 읽는 정선 1박 2일 여행ㅣ파크로쉬 뚜벅이",
-    channel: "들숨날숨신숨",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행"],
-    tip: "들숨날숨신숨의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "정선 냐~홍~! 웰니스라 쓰고 극기훈련이라 읽는 정선 1박 2일 여행ㅣ파크로쉬 뚜벅이",
-    highlights: []
-  },
   // [오눅onuk] 일본 고베 - 고베 주요 명소 (2026-06-26)
   {
     id: "auto-uh9wSL1K9gk",
@@ -76629,42 +74685,6 @@ const RECENT_VIDEOS = [
     tip: "오눅onuk의 고베 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "고베 브이로그 낋여봄.",
-    highlights: []
-  },
-  // [최종시안] 페루 리마 - 리마 주요 명소 (2026-06-26)
-  {
-    id: "auto-2l_RuCGkur0",
-    creator: "최종시안",
-    youtubeId: "2l_RuCGkur0",
-    title: "[SUB] 시꾸들 나 드디어 플리마켓 열어..🛍️ 팔 옷 같이 골라줘+청첩장 모임 GRWM.mov",
-    channel: "최종시안",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "최종시안의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "[SUB] 시꾸들 나 드디어 플리마켓 열어..🛍️ 팔 옷 같이 골라줘+청첩장 모임 GRWM.mov",
-    highlights: []
-  },
-  // [리피] 중국 시안 - 시안 주요 명소 (2026-06-26)
-  {
-    id: "auto-ZnAiqc-SK2g",
-    creator: "리피",
-    youtubeId: "ZnAiqc-SK2g",
-    title: "프로 여쿨라가 구워온(?) 쿨지근 신상 올영깡 📦 (퓌, 페리페라, 아떼, 바닐라코, 프레시안)",
-    channel: "리피",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행"],
-    tip: "리피의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "프로 여쿨라가 구워온(?) 쿨지근 신상 올영깡 📦 (퓌, 페리페라, 아떼, 바닐라코, 프레시안)",
     highlights: []
   },
   // [레츄고 LET CHU GO] 대한민국 제주 - 제주 주요 명소 (2026-06-26)
@@ -76899,24 +74919,6 @@ const RECENT_VIDEOS = [
     tip: "한란 HANRAN의 부에노스아이레스 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "",
-    highlights: []
-  },
-  // [도링고 doringo] 대만 이란 - 이란 주요 명소 (2026-06-26)
-  {
-    id: "auto-I-v98YP7IQ8",
-    creator: "도링고 doringo",
-    youtubeId: "I-v98YP7IQ8",
-    title: "인생이란게 무언가 기대하지 않을때 행복을 만난다 - 세계여행(88)",
-    channel: "도링고 doringo",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "도링고 doringo의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-26",
-    description: "인생이란게 무언가 기대하지 않을때 행복을 만난다 - 세계여행(88)",
     highlights: []
   },
   // [도링고 doringo] 볼리비아 우유니 - 우유니 주요 명소 (2026-06-26)
@@ -77657,20 +75659,20 @@ const RECENT_VIDEOS = [
     description: "26년 6월 USS 최신 근황🔥 유니버셜 스튜디오 싱가포르 가기 전 꼭 봐야 할 영상(가는법/꿀팁/어트랙션 후기)",
     highlights: []
   },
-  // [현명로그] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-06-26)
+  // [현명로그] 대한민국 속초 - 속초 주요 명소 (2026-06-26)
   {
     id: "auto-WHyRIuN9yhI",
     creator: "현명로그",
     youtubeId: "WHyRIuN9yhI",
     title: "요즘 핫한 신상호텔 카시아 속초 돈값 할까? 솔직히 실망스러웠던 수영장 후기🥲 (중앙시장, 양떼목장 코스)",
     channel: "현명로그",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "현명로그의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "현명로그의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
     description: "요즘 핫한 신상호텔 카시아 속초 돈값 할까? 솔직히 실망스러웠던 수영장 후기🥲 (중앙시장, 양떼목장 코스)",
     highlights: []
@@ -77806,7 +75808,7 @@ const RECENT_VIDEOS = [
     id: "auto-9eLCv1ePoDI",
     creator: "내이름은유재석 mynameyjs",
     youtubeId: "9eLCv1ePoDI",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "내이름은유재석 mynameyjs",
     country: "멕시코",
     city: "멕시코시티",
@@ -77816,7 +75818,7 @@ const RECENT_VIDEOS = [
     tags: ["멕시코시티", "멕시코", "유튜브추천", "여행"],
     tip: "내이름은유재석 mynameyjs의 멕시코시티 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [내이름은유재석 mynameyjs] 멕시코 멕시코시티 - 멕시코시티 주요 명소 (2026-06-26)
@@ -78359,20 +76361,20 @@ const RECENT_VIDEOS = [
     description: "후쿠오카만 10번째❤️‍🔥찐맛집만 가는 2박3일 코스🍱(100% 현지인 맛집.나카스 포차거리.빵스톡 명란바게트.돈키호테 추천템.휴먼메이드.몽벨.유니클로 쇼핑.텐진 숙소🏯)",
     highlights: []
   },
-  // [도라 dorawhatday] 대만 타이베이 - 타이베이 주요 명소 (2026-06-25)
+  // [도라 dorawhatday] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-06-25)
   {
     id: "auto-9dvIRWWm5eQ",
     creator: "도라 dorawhatday",
     youtubeId: "9dvIRWWm5eQ",
     title: "왕복15만원 못참지. 또 다녀온 후쿠오카 여행 브이로그 (1) 위치 청결 대만족 호텔 👍🏻 핫한 맛집 • 디저트 추천 🍩",
     channel: "도라 dorawhatday",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행"],
-    tip: "도라 dorawhatday 의 타이베이 여행 영상 추천 스팟입니다.",
+    country: "일본",
+    city: "후쿠오카",
+    locationName: "후쿠오카 주요 명소",
+    lat: 33.5904,
+    lng: 130.4017,
+    tags: ["후쿠오카", "일본", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "도라 dorawhatday의 후쿠오카 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-06-25",
     description: "왕복15만원 못참지. 또 다녀온 후쿠오카 여행 브이로그 (1) 위치 청결 대만족 호텔 👍🏻 핫한 맛집 • 디저트 추천 🍩",
     highlights: []
@@ -78899,42 +76901,6 @@ const RECENT_VIDEOS = [
     description: "사장이 직접 비행기 모는(?) 5성급 항공사 수준 | 스타럭스 항공 부산 김해-대만 타이베이 비즈니스&이코노미 후기",
     highlights: []
   },
-  // [육식맨 YOOXICMAN] 중국 청두 - 청두 사천 (2026-06-21)
-  {
-    id: "auto-MpvXALv8HkQ",
-    creator: "육식맨 YOOXICMAN",
-    youtubeId: "MpvXALv8HkQ",
-    title: "동파족발 : 동파육의 상위호환? 동파육은 완전히 멘탈이 나가버렸습니다 (东坡肘子 사천 정통 레시피)",
-    channel: "육식맨 YOOXICMAN",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "육식맨 YOOXICMAN의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-21",
-    description: "동파족발 : 동파육의 상위호환? 동파육은 완전히 멘탈이 나가버렸습니다 (东坡肘子 사천 정통 레시피)",
-    highlights: []
-  },
-  // [육식맨 YOOXICMAN] 중국 청두 - 청두 사천 (2026-06-21)
-  {
-    id: "auto-Su5hBlpR7ek",
-    creator: "육식맨 YOOXICMAN",
-    youtubeId: "Su5hBlpR7ek",
-    title: "사천 육식 올스타전 : 단돈 10만원으로 미슐랭 1스타에서 메뉴 8개 박살냈습니다 (with 캡틴따거)",
-    channel: "육식맨 YOOXICMAN",
-    country: "중국",
-    city: "청두",
-    locationName: "청두 사천",
-    lat: 30.5728,
-    lng: 104.0668,
-    tags: ["청두", "중국", "유튜브추천", "여행"],
-    tip: "육식맨 YOOXICMAN의 청두 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-06-21",
-    description: "사천 육식 올스타전 : 단돈 10만원으로 미슐랭 1스타에서 메뉴 8개 박살냈습니다 (with 캡틴따거)",
-    highlights: []
-  },
   // [잡식맨 JOBXICMAN] 중국 상하이 - 상하이 주요 명소 (2026-06-21)
   {
     id: "auto-DT2aTFNuYG8",
@@ -79120,7 +77086,7 @@ const RECENT_VIDEOS = [
     id: "auto-H9glZ3po0qA",
     creator: "희철리즘",
     youtubeId: "H9glZ3po0qA",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "베트남",
     city: "호치민",
@@ -79130,7 +77096,7 @@ const RECENT_VIDEOS = [
     tags: ["호치민", "베트남", "랜드마크81", "빈홈센트럴파크"],
     tip: "초고층 빌딩과 고급 아파트 단지가 밀집해 급변하는 현대 베트남의 발전상을 보여주는 호치민 신도시입니다.",
     publishedAt: "2026-06-11",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [곽튜브] 라오스 방비엥 - 방비엥 주요 명소 (2026-06-10)
@@ -79264,7 +77230,7 @@ const RECENT_VIDEOS = [
     id: "auto-ldgumbIJeew",
     creator: "잡식맨 JOBXICMAN",
     youtubeId: "ldgumbIJeew",
-    title: "일본인 관광객은 이걸 왜 먹을까? \\\\\\\\\\\\\\\\",
+    title: "일본인 관광객은 이걸 왜 먹을까? \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잡식맨 JOBXICMAN",
     country: "대한민국",
     city: "서울",
@@ -79274,7 +77240,7 @@ const RECENT_VIDEOS = [
     tags: ["서울", "동대문", "닭한마리", "종로맛집"],
     tip: "한국인뿐 아니라 일본인 관광객들에게도 성지로 꼽히는 동대문 닭한마리 골목입니다.",
     publishedAt: "2026-06-02",
-    description: "일본인 관광객은 이걸 왜 먹을까? \\\\\\\\\\\\\\\\",
+    description: "일본인 관광객은 이걸 왜 먹을까? \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [곽튜브] 일본 오사카 - 오사카 도톤보리 & 우메다 데이트 코스 (2026-06-02)
@@ -79372,7 +77338,7 @@ const RECENT_VIDEOS = [
     id: "auto-LzZuQEYobYQ",
     creator: "희철리즘",
     youtubeId: "LzZuQEYobYQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "영국",
     city: "런던",
@@ -79382,7 +77348,7 @@ const RECENT_VIDEOS = [
     tags: ["런던", "영국", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 런던 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-05-28",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [쏘이 The World] 키르기스스탄 이식쿨·카라콜 - 키르기스스탄 알틴아라산 & 이식쿨 호수 대자연 (2026-05-28)
@@ -79390,7 +77356,7 @@ const RECENT_VIDEOS = [
     id: "auto-f_K3RZIf_Yo",
     creator: "쏘이 The World",
     youtubeId: "f_K3RZIf_Yo",
-    title: "🇰🇬 #2 \\\\\\\\\\\\\\\\",
+    title: "🇰🇬 #2 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "쏘이 The World",
     country: "키르기스스탄",
     city: "이식쿨·카라콜",
@@ -79400,25 +77366,7 @@ const RECENT_VIDEOS = [
     tags: ["이식쿨", "알틴아라산", "키르기스스탄", "중앙아시아"],
     tip: "중앙아시아의 알프스라 불리는 키르기스스탄 만년설 계곡과 초원 승마·유르트 캠핑 스팟입니다.",
     publishedAt: "2026-05-28",
-    description: "🇰🇬 #2 \\\\\\\\\\\\\\\\",
-    highlights: []
-  },
-  // [테디여행기] 대만 이란 - 이란 주요 명소 (2026-05-27)
-  {
-    id: "auto-W_jUT825grs",
-    creator: "테디여행기",
-    youtubeId: "W_jUT825grs",
-    title: "이란은 왜!! 전쟁중이고 그..런걸까 (여행자초대석)",
-    channel: "테디여행기",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행"],
-    tip: "테디여행기의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "이란은 왜!! 전쟁중이고 그..런걸까 (여행자초대석)",
+    description: "🇰🇬 #2 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [신아로미] 인도 바라나시 - 바라나시 주요 명소 (2026-05-27)
@@ -80182,7 +78130,7 @@ const RECENT_VIDEOS = [
     id: "auto-H3kCeVTGTTQ",
     creator: "박엥겍 ParkEngKeck",
     youtubeId: "H3kCeVTGTTQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "박엥겍 ParkEngKeck",
     country: "일본",
     city: "도쿄",
@@ -80192,7 +78140,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "박엥겍 ParkEngKeck의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [헤르미 hermiona] 일본 오사카 - 오사카 우메다 (2026-05-27)
@@ -80265,24 +78213,6 @@ const RECENT_VIDEOS = [
     tip: "령령 Ryeongryeong의 호이안 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
     description: "여자끼리 텐션 미쳐버린 3박4일 다낭 여행🇻🇳 외국인한테 인따(?)/포토부스 추천/호이안 아오자이 체험 with. 푸들커플 소연",
-    highlights: []
-  },
-  // [령령 Ryeongryeong] 프랑스 니스 - 니스 주요 명소 (2026-05-27)
-  {
-    id: "auto-vXSj5uE4_ZA",
-    creator: "령령 Ryeongryeong",
-    youtubeId: "vXSj5uE4_ZA",
-    title: "요즘 제 일상은요..!? 령둥이 300명과 플리마켓❤  웰니스 라이프! 요즘 핫한 사우나🧖‍♀️,, 근데 이제 먹방 찍으러 간 ✸ 다이어트 일상. 운동 많이 된다 ✸ 서촌 데이트",
-    channel: "령령 Ryeongryeong",
-    country: "프랑스",
-    city: "니스",
-    locationName: "니스 주요 명소",
-    lat: 43.7102,
-    lng: 7.262,
-    tags: ["니스", "프랑스", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "령령 Ryeongryeong의 니스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "요즘 제 일상은요..!? 령둥이 300명과 플리마켓❤  웰니스 라이프! 요즘 핫한 사우나🧖‍♀️,, 근데 이제 먹방 찍으러 간 ✸ 다이어트 일상. 운동 많이 된다 ✸ 서촌 데이트",
     highlights: []
   },
   // [타이거투어 - 나만 알기 아까운 여행정보] 태국 푸켓 - 푸켓 주요 명소 (2026-05-27)
@@ -80373,24 +78303,6 @@ const RECENT_VIDEOS = [
     tip: "하이슬기 Hi Seulgi의 카프리 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
     description: "여름 준비 같이 해요☀️ 지금 사야하는 슬기 잘쓴템! | 향수,운동복,카프리팬츠,저당밥솥,보부상백,디카",
-    highlights: []
-  },
-  // [꼴로레colore] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-05-27)
-  {
-    id: "auto-SDyVi5rc-5I",
-    creator: "꼴로레colore",
-    youtubeId: "SDyVi5rc-5I",
-    title: "야장 천국 안양중앙시장!♡ 찐안양사람만 아는 맛집.술집.포차거리 대방출⭐️(구독자 이벤트)",
-    channel: "꼴로레colore",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "꼴로레colore의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "야장 천국 안양중앙시장!♡ 찐안양사람만 아는 맛집.술집.포차거리 대방출⭐️(구독자 이벤트)",
     highlights: []
   },
   // [이디아나 존스] 라오스 방비엥 - 방비엥 주요 명소 (2026-05-27)
@@ -80740,7 +78652,7 @@ const RECENT_VIDEOS = [
     id: "auto-oGGZffUtqo0",
     creator: "아재여행 Ajae Travel",
     youtubeId: "oGGZffUtqo0",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "아재여행 Ajae Travel",
     country: "대만",
     city: "타이베이",
@@ -80750,7 +78662,7 @@ const RECENT_VIDEOS = [
     tags: ["타이베이", "대만", "유튜브추천", "여행"],
     tip: "아재여행 Ajae Travel의 타이베이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Mojave 모하비] 미국 뉴욕 - 뉴욕 주요 명소 (2026-05-27)
@@ -81077,24 +78989,6 @@ const RECENT_VIDEOS = [
     description: "트조템도 예쁘고 근사하게🧡 쉽고 맛있는 일주일 집밥 | 미국 시애틀 주부의 살림, 요리, 일상 브이로그, 트레이더조 추천템, Trader Joe",
     highlights: []
   },
-  // [프리따 PRETTA] 모로코 페스 - 페스 주요 명소 (2026-05-27)
-  {
-    id: "auto-FnU_HoPfXkQ",
-    creator: "프리따 PRETTA",
-    youtubeId: "FnU_HoPfXkQ",
-    title: "뮤트 퍼플 세미 스모키🌞 페스티벌 핫걸 메이크업🏝️SUNBURN 블러셔, 컬러 패치, 톤다운 베이스",
-    channel: "프리따 PRETTA",
-    country: "모로코",
-    city: "페스",
-    locationName: "페스 주요 명소",
-    lat: 34.0181,
-    lng: -5.0078,
-    tags: ["페스", "모로코", "유튜브추천", "여행"],
-    tip: "프리따 PRETTA의 페스 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "뮤트 퍼플 세미 스모키🌞 페스티벌 핫걸 메이크업🏝️SUNBURN 블러셔, 컬러 패치, 톤다운 베이스",
-    highlights: []
-  },
   // [모르는지] 대만 타이베이 - 타이베이 주요 명소 (2026-05-27)
   {
     id: "auto-dzYHjkQ3yTo",
@@ -81147,24 +79041,6 @@ const RECENT_VIDEOS = [
     tip: "이손 eson의 후쿠오카 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
     description: "친구랑 2박3일 후쿠오카 느좋코스 총정리 |🛍️히스테릭글래머, 크롬하츠, 돈키호테, 칼디 추천템",
-    highlights: []
-  },
-  // [유세이 yusei] 중국 쑤저우 - 쑤저우 소주 (2026-05-27)
-  {
-    id: "auto-Hl6BBydrNxY",
-    creator: "유세이 yusei",
-    youtubeId: "Hl6BBydrNxY",
-    title: "친구들은 애가 둘인데 나는 아직도 주말 대낮에 닭발에 소주 깜",
-    channel: "유세이 yusei",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "유세이 yusei의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "친구들은 애가 둘인데 나는 아직도 주말 대낮에 닭발에 소주 깜",
     highlights: []
   },
   // [소희맨션 soheemansion] 대한민국 제주 - 제주 주요 명소 (2026-05-27)
@@ -81401,24 +79277,6 @@ const RECENT_VIDEOS = [
     description: "나혼자 나트랑 🏝️ 맛집 싹 알려드림🔥 혼자 바다수영, 물고기 짱많음!!! 마사지, 로컬 갬성카페 | ep3",
     highlights: []
   },
-  // [세이영Sayyoung] 중국 이우 - 이우 주요 명소 (2026-05-27)
-  {
-    id: "auto--m1iX1rrWzI",
-    creator: "세이영Sayyoung",
-    youtubeId: "-m1iX1rrWzI",
-    title: "[페이우X세이영]더운 여름에도 스타일을 포기할 순 없어☀️🎀🌱🩷 신부보다 예쁜 하객룩, 자꾸 눈이 가는 데이트룩, 편하게 입는 데일리룩 찾고 있다면?!",
-    channel: "세이영Sayyoung",
-    country: "중국",
-    city: "이우",
-    locationName: "이우 주요 명소",
-    lat: 29.3069,
-    lng: 120.075,
-    tags: ["이우", "중국", "유튜브추천", "여행"],
-    tip: "세이영Sayyoung의 이우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "[페이우X세이영]더운 여름에도 스타일을 포기할 순 없어☀️🎀🌱🩷 신부보다 예쁜 하객룩, 자꾸 눈이 가는 데이트룩, 편하게 입는 데일리룩 찾고 있다면?!",
-    highlights: []
-  },
   // [haleyard] 일본 오사카 - 오사카 주요 명소 (2026-05-27)
   {
     id: "auto-zz2i4S5wtFE",
@@ -81473,20 +79331,20 @@ const RECENT_VIDEOS = [
     description: "발리 여행 브이로그 🇮🇩 웨스틴 우붓 | 정글속 리조트에서 3일동안 호캉스🌴🌴🌴",
     highlights: []
   },
-  // [가요마요 gayomayo] 태국 방콕 - 방콕 왕궁 (2026-05-27)
+  // [가요마요 gayomayo] 인도네시아 발리 - 발리 우붓 (2026-05-27)
   {
     id: "auto-_O6yO4yVa-0",
     creator: "가요마요 gayomayo",
     youtubeId: "_O6yO4yVa-0",
     title: "발리 여행 브이로그 🇮🇩 발리 밸리없이 우붓 여행하기🤗 우붓 왕궁, 마켓, 피손, 폭립 맛집, 투키스, 우붓빌리지호텔 ",
     channel: "가요마요 gayomayo",
-    country: "태국",
-    city: "방콕",
-    locationName: "방콕 왕궁",
-    lat: 13.75,
-    lng: 100.4914,
-    tags: ["방콕", "태국", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "가요마요 gayomayo의 방콕 여행 영상 추천 스팟입니다.",
+    country: "인도네시아",
+    city: "발리",
+    locationName: "발리 우붓",
+    lat: -8.5069,
+    lng: 115.2625,
+    tags: ["발리", "인도네시아", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "가요마요 gayomayo의 발리 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
     description: "발리 여행 브이로그 🇮🇩 발리 밸리없이 우붓 여행하기🤗 우붓 왕궁, 마켓, 피손, 폭립 맛집, 투키스, 우붓빌리지호텔 ",
     highlights: []
@@ -81635,20 +79493,20 @@ const RECENT_VIDEOS = [
     description: "🇯🇵3인 넓은 숙소 추천🏨 엄마, 엄마아들과 함께한 48시간 후쿠오카 | 노포 우동맛집 | 오호리공원🦆",
     highlights: []
   },
-  // [요디 Yody] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-05-27)
+  // [요디 Yody] 대한민국 강릉 - 강릉 주요 명소 (2026-05-27)
   {
     id: "auto-NHuYt5mTiTI",
     creator: "요디 Yody",
     youtubeId: "NHuYt5mTiTI",
     title: "vlog | 인천에서 강릉으로 이사가요! 강릉 신혼생활 준비 • 강릉 현지인 야장 맛집 • 신혼 가전 보러다니기 • 강릉 도배 벽지 상담 • 강릉중앙시장 감자천국 • 경포호 피크닉",
     channel: "요디 Yody",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "요디 Yody의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "요디 Yody의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
     description: "vlog | 인천에서 강릉으로 이사가요! 강릉 신혼생활 준비 • 강릉 현지인 야장 맛집 • 신혼 가전 보러다니기 • 강릉 도배 벽지 상담 • 강릉중앙시장 감자천국 • 경포호 피크닉",
     highlights: []
@@ -81905,24 +79763,6 @@ const RECENT_VIDEOS = [
     description: "29살 직장인 서울 내집마련 브이로그 #2 🏠 압류·경매 집까지 보게된 이유 (사당동·반포 임장)",
     highlights: []
   },
-  // [쩡율찐 JYJ Sisters] 대만 타이베이 - 타이베이 주요 명소 (2026-05-27)
-  {
-    id: "auto-yB4Zid_uFD8",
-    creator: "쩡율찐 JYJ Sisters",
-    youtubeId: "yB4Zid_uFD8",
-    title: "[시즈니vlog] 위즈니 자매 오드투러브 팝업 다녀오다💚 지갑 열리게 하는 엠디 언박싱.. 이건 무조건 사야해 (후회X 대만족⭐️) | 트레카깡 | 더현대 팝업 | 엔시티 위시",
-    channel: "쩡율찐 JYJ Sisters",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행"],
-    tip: "쩡율찐 JYJ Sisters의 타이베이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "[시즈니vlog] 위즈니 자매 오드투러브 팝업 다녀오다💚 지갑 열리게 하는 엠디 언박싱.. 이건 무조건 사야해 (후회X 대만족⭐️) | 트레카깡 | 더현대 팝업 | 엔시티 위시",
-    highlights: []
-  },
   // [이키ikki] 중국 청두 - 청두 주요 명소 (2026-05-27)
   {
     id: "auto-LYTaz1tpeDs",
@@ -81941,7 +79781,7 @@ const RECENT_VIDEOS = [
     description: "🇨🇳 판다, 훠궈, 왕홍의 도시 속으로...🐼 청두 공짜 여행 | 成都 VLOG",
     highlights: []
   },
-  // [몽키트래블] 태국 방콕 - 방콕 왕궁 (2026-05-27)
+  // [몽키트래블] 태국 방콕 - 방콕 주요 명소 (2026-05-27)
   {
     id: "auto-9ZvfEzBUpw8",
     creator: "몽키트래블",
@@ -81950,9 +79790,9 @@ const RECENT_VIDEOS = [
     channel: "몽키트래블",
     country: "태국",
     city: "방콕",
-    locationName: "방콕 왕궁",
-    lat: 13.75,
-    lng: 100.4914,
+    locationName: "방콕 주요 명소",
+    lat: 13.7563,
+    lng: 100.5018,
     tags: ["방콕", "태국", "유튜브추천", "여행"],
     tip: "몽키트래블의 방콕 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
@@ -82427,42 +80267,6 @@ const RECENT_VIDEOS = [
     description: "당고 감별사🕵🏻‍♀️|일본 여행 ep.3",
     highlights: []
   },
-  // [엄비umbi] 중국 쑤저우 - 쑤저우 소주 (2026-05-27)
-  {
-    id: "auto-lNedAYtCS64",
-    creator: "엄비umbi",
-    youtubeId: "lNedAYtCS64",
-    title: "날씨야 좋아봐라 내가 피크닉 가나 종로 야장에서 소주 마시지 (종로 갈매기살 골목 갈매기/항정살/껍데기)",
-    channel: "엄비umbi",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "엄비umbi의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "날씨야 좋아봐라 내가 피크닉 가나 종로 야장에서 소주 마시지 (종로 갈매기살 골목 갈매기/항정살/껍데기)",
-    highlights: []
-  },
-  // [엄비umbi] 대만 이란 - 이란 주요 명소 (2026-05-27)
-  {
-    id: "auto-R-gm0p8bSxk",
-    creator: "엄비umbi",
-    youtubeId: "R-gm0p8bSxk",
-    title: "가성비 시장에서 나홀로 순대에 소주 먹다가 인생이란 뭘까.. 2차까지 달려버렸습니다",
-    channel: "엄비umbi",
-    country: "대만",
-    city: "이란",
-    locationName: "이란 주요 명소",
-    lat: 24.757,
-    lng: 121.753,
-    tags: ["이란", "대만", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "엄비umbi의 이란 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "가성비 시장에서 나홀로 순대에 소주 먹다가 인생이란 뭘까.. 2차까지 달려버렸습니다",
-    highlights: []
-  },
   // [CKOONY] 중국 상하이 - 상하이 주요 명소 (2026-05-27)
   {
     id: "auto-gBezGCnXvy4",
@@ -82877,24 +80681,6 @@ const RECENT_VIDEOS = [
     description: "🇯🇵 한국인 없는 일본 소도시? 이바라키 3박4일 여행 브이로그 | 렌터카 대여 1,000엔 이벤트?!🚗 | 가성비 호텔, 맛집, 카페까지 총정리💭",
     highlights: []
   },
-  // [유은 yueun] 페루 리마 - 리마 주요 명소 (2026-05-27)
-  {
-    id: "auto-iGbwqthcnHw",
-    creator: "유은 yueun",
-    youtubeId: "iGbwqthcnHw",
-    title: "여기저기 다닌 대학생 일상 Vlog | Glowny 글로니 플리마켓 • 대구두류공원 • 대구도시숲 • 파이프그라운드 • 잠원한강공원 • 테무 언박싱",
-    channel: "유은 yueun",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "유은 yueun의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-05-27",
-    description: "여기저기 다닌 대학생 일상 Vlog | Glowny 글로니 플리마켓 • 대구두류공원 • 대구도시숲 • 파이프그라운드 • 잠원한강공원 • 테무 언박싱",
-    highlights: []
-  },
   // [햅삐찌링] 대만 가오슝 - 가오슝 주요 명소 (2026-05-27)
   {
     id: "auto-jJbFncTix8c",
@@ -83170,7 +80956,7 @@ const RECENT_VIDEOS = [
     id: "auto-PWaBdwiRyfs",
     creator: "한란 HANRAN",
     youtubeId: "PWaBdwiRyfs",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "한란 HANRAN",
     country: "콜롬비아",
     city: "보고타",
@@ -83180,7 +80966,7 @@ const RECENT_VIDEOS = [
     tags: ["보고타", "콜롬비아", "유튜브추천", "여행"],
     tip: "한란 HANRAN의 보고타 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [한란 HANRAN] 브라질 리우데자네이루 - 리우데자네이루 주요 명소 (2026-05-27)
@@ -84250,7 +82036,7 @@ const RECENT_VIDEOS = [
     id: "auto--IamRuqs5sc",
     creator: "웅진 고웨이 GO WAY",
     youtubeId: "-IamRuqs5sc",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "웅진 고웨이 GO WAY",
     country: "영국",
     city: "런던",
@@ -84260,7 +82046,7 @@ const RECENT_VIDEOS = [
     tags: ["런던", "영국", "유튜브추천", "여행"],
     tip: "웅진 고웨이 GO WAY의 런던 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-05-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [여행가보고서] 스페인 바르셀로나 - 바르셀로나 주요 명소 (2026-05-27)
@@ -85276,7 +83062,7 @@ const RECENT_VIDEOS = [
     id: "auto-9rKQx6eXix4",
     creator: "육식맨 YOOXICMAN",
     youtubeId: "9rKQx6eXix4",
-    title: "마라의 고향을 찾아서 : 이 국물은 관우장비도 못 먹습니다. 삼국지 촉나라 수도의 \\\\\\\\\\\\\\\\",
+    title: "마라의 고향을 찾아서 : 이 국물은 관우장비도 못 먹습니다. 삼국지 촉나라 수도의 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "육식맨 YOOXICMAN",
     country: "중국",
     city: "청두",
@@ -85286,7 +83072,7 @@ const RECENT_VIDEOS = [
     tags: ["청두", "중국", "유튜브추천", "Gemini추출"],
     tip: "삼국지 촉나라의 수도이자 마라 요리의 본고장인 청두에서 즐기는 정통 쓰촨식 마라 요리 탐방",
     publishedAt: "2026-05-11",
-    description: "마라의 고향을 찾아서 : 이 국물은 관우장비도 못 먹습니다. 삼국지 촉나라 수도의 \\\\\\\\\\\\\\\\",
+    description: "마라의 고향을 찾아서 : 이 국물은 관우장비도 못 먹습니다. 삼국지 촉나라 수도의 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [걷다가] 미얀마 양곤 - 양곤 흘레단 대학가 (2026-05-08)
@@ -85449,24 +83235,6 @@ const RECENT_VIDEOS = [
     tip: "빠니보틀이 방문한 하동 현지 로컬 추천 코스입니다.",
     publishedAt: "2026-04-29",
     description: "자유인이 되어 바쁜 친구에게 벚꽃 나들이 힐링 여행 선물하기【하동】",
-    highlights: []
-  },
-  // [캡틴따거] 일본 사가 - 사가 주요 명소 (2026-04-27)
-  {
-    id: "auto-vp_quDPMhQA",
-    creator: "캡틴따거",
-    youtubeId: "vp_quDPMhQA",
-    title: "이사가면 1억 5천만원 주는 유럽의 섬 - [46]",
-    channel: "캡틴따거",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "캡틴따거가 전하는 사가의 역사와 숨은 이야기 명소입니다.",
-    publishedAt: "2026-04-27",
-    description: "이사가면 1억 5천만원 주는 유럽의 섬 - [46]",
     highlights: []
   },
   // [신아로미] 인도 바라나시 - 바라나시 주요 명소 (2026-04-27)
@@ -85721,20 +83489,20 @@ const RECENT_VIDEOS = [
     description: "나혼자 나고야 여행🇯🇵디집어지는 성공가이드❤️‍🔥웨이팅없는 찐맛집들.강추호텔.장어덮밥.스끼야끼.라무치이.킷사텐.초밥.사카에.쇼핑.소품샵.Nagoya",
     highlights: []
   },
-  // [보리코 Boriko] 대만 타이베이 - 타이베이 주요 명소 (2026-04-27)
+  // [보리코 Boriko] 대한민국 경주 - 경주 주요 명소 (2026-04-27)
   {
     id: "auto-W3KJ4DJ-W2Y",
     creator: "보리코 Boriko",
     youtubeId: "W3KJ4DJ-W2Y",
     title: "나혼자 경주 여행🌱재밌고 맛있고 다하는 대만족코스(현지인맛집.숙소추천.한우물회.쭈꾸미.간장비빔우동.감성카페.인생십원빵.최영화빵.황리단길.첨성대.대릉원.소품샵)경주 브이로그",
     channel: "보리코 Boriko",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "보리코 Boriko의 타이베이 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "경주",
+    locationName: "경주 주요 명소",
+    lat: 35.8562,
+    lng: 129.2247,
+    tags: ["경주", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "보리코 Boriko의 경주 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-04-27",
     description: "나혼자 경주 여행🌱재밌고 맛있고 다하는 대만족코스(현지인맛집.숙소추천.한우물회.쭈꾸미.간장비빔우동.감성카페.인생십원빵.최영화빵.황리단길.첨성대.대릉원.소품샵)경주 브이로그",
     highlights: []
@@ -85865,24 +83633,6 @@ const RECENT_VIDEOS = [
     description: "나혼자 부산여행 2박3일 브이로그",
     highlights: []
   },
-  // [호온 A piece of life] 일본 사가 - 사가 주요 명소 (2026-04-27)
-  {
-    id: "auto-OBsKbIYHy_M",
-    creator: "호온 A piece of life",
-    youtubeId: "OBsKbIYHy_M",
-    title: "이사가는 날. 신혼집 안녕👋🏻 이사준비, 냉털집밥. 아기 봄옷 세아랑 등원룩 언박싱 • 23개월 아기 육아일상, 인테리어 준비🏠 보관 이사브이로그 • 아기와 첫 뮤지컬 알사탕",
-    channel: "호온 A piece of life",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "호온 A piece of life의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "이사가는 날. 신혼집 안녕👋🏻 이사준비, 냉털집밥. 아기 봄옷 세아랑 등원룩 언박싱 • 23개월 아기 육아일상, 인테리어 준비🏠 보관 이사브이로그 • 아기와 첫 뮤지컬 알사탕",
-    highlights: []
-  },
   // [때때때 TTT] 중국 상하이 - 상하이 주요 명소 (2026-04-27)
   {
     id: "auto-Yk3D_6-FMOY",
@@ -85953,24 +83703,6 @@ const RECENT_VIDEOS = [
     tip: "SongKerbell 송커벨의 마카오 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-04-27",
     description: "나혼자 마카오여행🇲🇴 | 이대로만 가면 성공보장!🔥 | 구글맵4.0이상 ",
-    highlights: []
-  },
-  // [한나네 hanna] 일본 사가 - 사가 주요 명소 (2026-04-27)
-  {
-    id: "auto-krBprUYD_AA",
-    creator: "한나네 hanna",
-    youtubeId: "krBprUYD_AA",
-    title: "[VLOG] 월세 자취방 탈출! 신혼집으로 이사가는 날🏡｜드디어 방3개 화장실2개인 집｜셀프 가구 리폼｜랜선 집들이｜정리 지옥｜디바이스 10개 써본 사람의 찐추천",
-    channel: "한나네 hanna",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "한나네 hanna의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "[VLOG] 월세 자취방 탈출! 신혼집으로 이사가는 날🏡｜드디어 방3개 화장실2개인 집｜셀프 가구 리폼｜랜선 집들이｜정리 지옥｜디바이스 10개 써본 사람의 찐추천",
     highlights: []
   },
   // [만빈] 일본 나고야 - 나고야 주요 명소 (2026-04-27)
@@ -86297,24 +84029,6 @@ const RECENT_VIDEOS = [
     description: "중국 쿤밍의 찐 로컬의 맛, 현지 음식 투어! [운남성🇨🇳1]",
     highlights: []
   },
-  // [JIYUN지윤] 일본 사가 - 사가 주요 명소 (2026-04-27)
-  {
-    id: "auto-riWCAK1ookg",
-    creator: "JIYUN지윤",
-    youtubeId: "riWCAK1ookg",
-    title: "회사가 재밌는 직장인의 일주일 일상브이로그☘️| 갓생, 회사생활, 퇴근후 일상, 신입사원의 자기계발",
-    channel: "JIYUN지윤",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "JIYUN지윤의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "회사가 재밌는 직장인의 일주일 일상브이로그☘️| 갓생, 회사생활, 퇴근후 일상, 신입사원의 자기계발",
-    highlights: []
-  },
   // [우나 woo na] 일본 도쿄 - 도쿄 주요 명소 (2026-04-27)
   {
     id: "auto-zRqAM8EPFbw",
@@ -86446,7 +84160,7 @@ const RECENT_VIDEOS = [
     id: "auto-NKIBOkxW6VQ",
     creator: "또떠나용 ddonayoung",
     youtubeId: "NKIBOkxW6VQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "또떠나용 ddonayoung",
     country: "중국",
     city: "상하이",
@@ -86456,7 +84170,7 @@ const RECENT_VIDEOS = [
     tags: ["상하이", "중국", "유튜브추천", "여행"],
     tip: "또떠나용 ddonayoung의 상하이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-04-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [또떠나용 ddonayoung] 미국 뉴욕 - 뉴욕 주요 명소 (2026-04-27)
@@ -86819,24 +84533,6 @@ const RECENT_VIDEOS = [
     description: "동유럽 발칸 6국 12일 패키지여행 / 슬로베니아 크로아티아 헝가리 체코 오스트리아 독일 참좋은여행",
     highlights: []
   },
-  // [주현주혀니 Joohyuny] 일본 사가 - 사가 주요 명소 (2026-04-27)
-  {
-    id: "auto-zMlItArobiw",
-    creator: "주현주혀니 Joohyuny",
-    youtubeId: "zMlItArobiw",
-    title: "📹방송하고 🏢회사가고(미누기획) 🥩야장가는 일상",
-    channel: "주현주혀니 Joohyuny",
-    country: "일본",
-    city: "사가",
-    locationName: "사가 주요 명소",
-    lat: 33.2635,
-    lng: 130.3009,
-    tags: ["사가", "일본", "유튜브추천", "여행"],
-    tip: "주현주혀니 Joohyuny의 사가 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "📹방송하고 🏢회사가고(미누기획) 🥩야장가는 일상",
-    highlights: []
-  },
   // [샒의 삶Serim] 일본 도쿄 - 도쿄 주요 명소 (2026-04-27)
   {
     id: "auto-hd9HTiGcPp4",
@@ -86925,24 +84621,6 @@ const RECENT_VIDEOS = [
     tip: "모르는지의 타이베이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-04-27",
     description: "[🇹🇼ep:1] 도파민 중독자의 지도 없이 대만 아날로그 여행",
-    highlights: []
-  },
-  // [모르는지] 베트남 사파 - 사파 주요 명소 (2026-04-27)
-  {
-    id: "auto-yF1TQrwnzTg",
-    creator: "모르는지",
-    youtubeId: "yF1TQrwnzTg",
-    title: "[🇹🇿ep:3] 내 인생 최고의 100만원 아프리카 사파리 투어",
-    channel: "모르는지",
-    country: "베트남",
-    city: "사파",
-    locationName: "사파 주요 명소",
-    lat: 22.3364,
-    lng: 103.8438,
-    tags: ["사파", "베트남", "유튜브추천", "여행"],
-    tip: "모르는지의 사파 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "[🇹🇿ep:3] 내 인생 최고의 100만원 아프리카 사파리 투어",
     highlights: []
   },
   // [아가리어터] 대한민국 제주 - 제주 주요 명소 (2026-04-27)
@@ -87539,24 +85217,6 @@ const RECENT_VIDEOS = [
     description: "유유자적 부산 여행🌊 | 스피치 늘리기는 계속된다.. | 돌아오자마자 일정 소화하려 어쩌다 잠이 없어진 VLOG",
     highlights: []
   },
-  // [율모조모] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-04-27)
-  {
-    id: "auto-BBoIhu7qCtI",
-    creator: "율모조모",
-    youtubeId: "BBoIhu7qCtI",
-    title: "☼1박 2일 속초여행 브이로그☼ 인생 장칼국수 찾았다.. 또간집+또갈집 모음⭐️ 금이야옥이야,호두잡화점,모녀가리비,테일포터리스튜디오,중앙시장",
-    channel: "율모조모",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "율모조모의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-04-27",
-    description: "☼1박 2일 속초여행 브이로그☼ 인생 장칼국수 찾았다.. 또간집+또갈집 모음⭐️ 금이야옥이야,호두잡화점,모녀가리비,테일포터리스튜디오,중앙시장",
-    highlights: []
-  },
   // [오늘은sunny] 대한민국 부산 - 부산 주요 명소 (2026-04-27)
   {
     id: "auto-Q94WLbRsWgQ",
@@ -87791,20 +85451,20 @@ const RECENT_VIDEOS = [
     description: "🇮🇹 피렌체 3박 4일 실패 없는 루트 및 토스카나 투어 총비용 오픈💸",
     highlights: []
   },
-  // [김베개] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-04-27)
+  // [김베개] 대한민국 속초 - 속초 주요 명소 (2026-04-27)
   {
     id: "auto-aOB4J0P5Tus",
     creator: "김베개",
     youtubeId: "aOB4J0P5Tus",
     title: "속초 여행 브이로그 | 여행 가고 싶더라니.. 보장된 맛집부터 너무 좋았던 카페, 가성비 위치 깡패 숙소까지🍴 인생 두루치기와 장치 조림, 속초중앙시장",
     channel: "김베개",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "김베개의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "김베개의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-04-27",
     description: "속초 여행 브이로그 | 여행 가고 싶더라니.. 보장된 맛집부터 너무 좋았던 카페, 가성비 위치 깡패 숙소까지🍴 인생 두루치기와 장치 조림, 속초중앙시장",
     highlights: []
@@ -90298,7 +87958,7 @@ const RECENT_VIDEOS = [
     id: "auto-6wAPLhMIRcM",
     creator: "쏘이 The World",
     youtubeId: "6wAPLhMIRcM",
-    title: "🇺🇸 #4 \\\\\\\\\\\\\\\\",
+    title: "🇺🇸 #4 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "쏘이 The World",
     country: "미국",
     city: "로스앤젤레스",
@@ -90308,7 +87968,7 @@ const RECENT_VIDEOS = [
     tags: ["로스앤젤레스", "LA", "캘리포니아", "미국여행"],
     tip: "자유롭고 활기찬 캘리포니아 현지 파티 문화를 생생하게 볼 수 있는 LA 여행기입니다.",
     publishedAt: "2026-04-23",
-    description: "🇺🇸 #4 \\\\\\\\\\\\\\\\",
+    description: "🇺🇸 #4 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [곽튜브] 일본 후쿠오카 - 후쿠오카 주요 명소 (2026-04-22)
@@ -90424,7 +88084,7 @@ const RECENT_VIDEOS = [
     id: "auto-Auf4BsHpZHU",
     creator: "희철리즘",
     youtubeId: "Auf4BsHpZHU",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "에티오피아",
     city: "아디스아바바",
@@ -90434,7 +88094,7 @@ const RECENT_VIDEOS = [
     tags: ["아디스아바바", "에티오피아", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 아디스아바바 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-04-22",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [희철리즘] 에티오피아 아디스아바바 - 아디스아바바 주요 명소 (2026-04-22)
@@ -90460,7 +88120,7 @@ const RECENT_VIDEOS = [
     id: "auto-kEz1dyOLyrs",
     creator: "희철리즘",
     youtubeId: "kEz1dyOLyrs",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "에티오피아",
     city: "아디스아바바",
@@ -90470,7 +88130,7 @@ const RECENT_VIDEOS = [
     tags: ["아디스아바바", "에티오피아", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 아디스아바바 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-04-22",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [황세유기] 베트남 다낭 - 다낭 주요 명소 (2026-04-22)
@@ -91702,7 +89362,7 @@ const RECENT_VIDEOS = [
     id: "auto-QY7ddBWbplQ",
     creator: "여행프로 만프로",
     youtubeId: "QY7ddBWbplQ",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "여행프로 만프로",
     country: "대한민국",
     city: "부산",
@@ -91712,7 +89372,7 @@ const RECENT_VIDEOS = [
     tags: ["부산", "대한민국", "유튜브추천", "여행"],
     tip: "여행프로 만프로의 부산 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-03-28",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [여행프로 만프로] 대한민국 부산 - 부산 주요 명소 (2026-03-28)
@@ -94998,7 +92658,7 @@ const RECENT_VIDEOS = [
     id: "auto-cxEKRq2Qtmk",
     creator: "쏘이 The World",
     youtubeId: "cxEKRq2Qtmk",
-    title: "🇮🇳 #4 \\\\\\\\\\\\\\\\",
+    title: "🇮🇳 #4 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "쏘이 The World",
     country: "인도",
     city: "뭄바이",
@@ -95008,7 +92668,7 @@ const RECENT_VIDEOS = [
     tags: ["뭄바이", "인도", "유튜브추천", "여행"],
     tip: "쏘이가 경험한 뭄바이 안전하고 매력적인 추천 여행지입니다.",
     publishedAt: "2026-03-05",
-    description: "🇮🇳 #4 \\\\\\\\\\\\\\\\",
+    description: "🇮🇳 #4 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [빠니보틀] 카보베르데 프라이아 - 카보베르데 산티아고섬 프라이아 (Praia) (2026-03-04)
@@ -96132,7 +93792,7 @@ const RECENT_VIDEOS = [
     id: "auto-3QqzNGDF_rM",
     creator: "여행프로 만프로",
     youtubeId: "3QqzNGDF_rM",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "여행프로 만프로",
     country: "일본",
     city: "도쿄",
@@ -96142,7 +93802,7 @@ const RECENT_VIDEOS = [
     tags: ["도쿄", "일본", "유튜브추천", "여행"],
     tip: "여행프로 만프로의 도쿄 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-02-26",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [얼룩alook] 일본 도쿄 - 도쿄 주요 명소 (2026-02-26)
@@ -96431,24 +94091,6 @@ const RECENT_VIDEOS = [
     tip: "이개은의 가고시마 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-02-26",
     description: "엄마랑 단둘이 가고시마 ✈️ 인생 료칸에서 눈물 펑펑 쏟으며 속마음 토크| 졸업·커리어·결혼 고민💭",
-    highlights: []
-  },
-  // [지윤일기Jiyundiary] 중국 시안 - 시안 주요 명소 (2026-02-26)
-  {
-    id: "auto-hqtUO0NhlDs",
-    creator: "지윤일기Jiyundiary",
-    youtubeId: "hqtUO0NhlDs",
-    title: "𝐕𝐋𝐎𝐆 웨딩 촬영하고 왔어요(깔끔 인물 중심) | 유온드 포토그라피, 더클래스모나크, 제이미브라이드 | 웨촬 준비물, 소품 추천!!, 촬영시안, 헤어변형",
-    channel: "지윤일기Jiyundiary",
-    country: "중국",
-    city: "시안",
-    locationName: "시안 주요 명소",
-    lat: 34.3416,
-    lng: 108.9398,
-    tags: ["시안", "중국", "유튜브추천", "여행"],
-    tip: "지윤일기Jiyundiary의 시안 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-02-26",
-    description: "𝐕𝐋𝐎𝐆 웨딩 촬영하고 왔어요(깔끔 인물 중심) | 유온드 포토그라피, 더클래스모나크, 제이미브라이드 | 웨촬 준비물, 소품 추천!!, 촬영시안, 헤어변형",
     highlights: []
   },
   // [횬잇] 대한민국 경주 - 경주 주요 명소 (2026-02-26)
@@ -97050,7 +94692,7 @@ const RECENT_VIDEOS = [
     id: "auto-iql_bmSwewQ",
     creator: "서귀포댁 제이",
     youtubeId: "iql_bmSwewQ",
-    title: "🍒\\\\\\\\\\\\\\\\",
+    title: "🍒\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "서귀포댁 제이",
     country: "베트남",
     city: "하노이",
@@ -97060,25 +94702,7 @@ const RECENT_VIDEOS = [
     tags: ["하노이", "베트남", "유튜브추천", "여행"],
     tip: "서귀포댁 제이의 하노이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-02-26",
-    description: "🍒\\\\\\\\\\\\\\\\",
-    highlights: []
-  },
-  // [아린쭈] 중국 쑤저우 - 쑤저우 소주 (2026-02-26)
-  {
-    id: "auto-6JsJzG9EPV0",
-    creator: "아린쭈",
-    youtubeId: "6JsJzG9EPV0",
-    title: "[CC] 소주에 엽떡 조합 말해모해. 솔로지옥5 11-12화 리뷰",
-    channel: "아린쭈",
-    country: "중국",
-    city: "쑤저우",
-    locationName: "쑤저우 소주",
-    lat: 31.2989,
-    lng: 120.5853,
-    tags: ["쑤저우", "중국", "유튜브추천", "여행"],
-    tip: "아린쭈의 쑤저우 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-02-26",
-    description: "[CC] 소주에 엽떡 조합 말해모해. 솔로지옥5 11-12화 리뷰",
+    description: "🍒\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [기록했소연 soyeon] 이탈리아 로마 - 로마 콜로세움 (2026-02-26)
@@ -97189,20 +94813,20 @@ const RECENT_VIDEOS = [
     description: "다낭 호이안 4박5일 총정리🇻🇳 | 호이안과 사랑에 빠짐💛 나만 알고싶은 숙소추천, 로컬맛집, 마사지샵, 일정공유",
     highlights: []
   },
-  // [수지원 soojiwon] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-02-26)
+  // [수지원 soojiwon] 대한민국 속초 - 속초 주요 명소 (2026-02-26)
   {
     id: "auto-OsINVO6J8hU",
     creator: "수지원 soojiwon",
     youtubeId: "OsINVO6J8hU",
     title: "속초 여행 브이로그🚙 속초 또또간집과 신상 카페 | 일출이 보이는 호텔 추천 | 속초중앙시장 술빵, 튀김집추천까지",
     channel: "수지원 soojiwon",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "수지원 soojiwon의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "속초",
+    locationName: "속초 주요 명소",
+    lat: 38.207,
+    lng: 128.5918,
+    tags: ["속초", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "수지원 soojiwon의 속초 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-02-26",
     description: "속초 여행 브이로그🚙 속초 또또간집과 신상 카페 | 일출이 보이는 호텔 추천 | 속초중앙시장 술빵, 튀김집추천까지",
     highlights: []
@@ -99826,7 +97450,7 @@ const RECENT_VIDEOS = [
     id: "auto-UnO4ZYxXY8Y",
     creator: "희철리즘",
     youtubeId: "UnO4ZYxXY8Y",
-    title: "강남보다 비싼 방글라데시 부촌 \\\\\\\\\\\\\\\\",
+    title: "강남보다 비싼 방글라데시 부촌 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "방글라데시",
     city: "다카",
@@ -99836,7 +97460,7 @@ const RECENT_VIDEOS = [
     tags: ["다카", "방글라데시", "굴샨", "서남아시아"],
     tip: "대사관과 고급 레스토랑이 밀집한 방글라데시 수도 다카의 부촌 굴샨(Gulshan) 지역입니다.",
     publishedAt: "2026-02-12",
-    description: "강남보다 비싼 방글라데시 부촌 \\\\\\\\\\\\\\\\",
+    description: "강남보다 비싼 방글라데시 부촌 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [쏘이 The World] 인도 첸나이 - 남인도 관문 도시 첸나이 마리나 비치 (Chennai) (2026-02-12)
@@ -99880,7 +97504,7 @@ const RECENT_VIDEOS = [
     id: "auto-0CXnqlzzuf0",
     creator: "쏘이 The World",
     youtubeId: "0CXnqlzzuf0",
-    title: "🔥핵꿀잼 보장🔥 재밌다고 난리난 나홀로 아프리카 \\\\\\\\\\\\\\\\",
+    title: "🔥핵꿀잼 보장🔥 재밌다고 난리난 나홀로 아프리카 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "쏘이 The World",
     country: "이집트",
     city: "카이로",
@@ -99890,7 +97514,7 @@ const RECENT_VIDEOS = [
     tags: ["카이로", "이집트", "유튜브추천", "여행"],
     tip: "쏘이가 경험한 카이로 안전하고 매력적인 추천 여행지입니다.",
     publishedAt: "2026-02-05",
-    description: "🔥핵꿀잼 보장🔥 재밌다고 난리난 나홀로 아프리카 \\\\\\\\\\\\\\\\",
+    description: "🔥핵꿀잼 보장🔥 재밌다고 난리난 나홀로 아프리카 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [초마드] 홍콩 홍콩 - 홍콩 침사추이 리젠트 홍콩 & 빅토리아 하버 뷰 (2026-02-04)
@@ -99952,7 +97576,7 @@ const RECENT_VIDEOS = [
     id: "auto-MZKl_bS-KDk",
     creator: "희철리즘",
     youtubeId: "MZKl_bS-KDk",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "방글라데시",
     city: "다카",
@@ -99962,7 +97586,7 @@ const RECENT_VIDEOS = [
     tags: ["다카", "방글라데시", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 다카 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-01-30",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [여행가 제이] 스리랑카 콜롬보 - 콜롬보 주요 명소 (2026-01-29)
@@ -101207,20 +98831,20 @@ const RECENT_VIDEOS = [
     description: "시드니 ep.2 🇦🇺❤️맛집가고 투어하고  놀고먹는 브이로그 (포토스팟 잔뜩 추천🔥)",
     highlights: []
   },
-  // [한블루 Hanblue] 헝가리 부다페스트 - 부다페스트 중앙시장 (2026-01-27)
+  // [한블루 Hanblue] 대한민국 강릉 - 강릉 주요 명소 (2026-01-27)
   {
     id: "auto--Ggs7NXdhaw",
     creator: "한블루 Hanblue",
     youtubeId: "-Ggs7NXdhaw",
     title: "나 혼자 떠난 강릉 1박 2일 겨울 여행 vlog 🌊 | 🫧일출 보고 먹부림하는 뚜벅이 힐링 코스🌤️ | 짬뽕순두부•강문해변•카페툇마루•중앙시장•소품샵🍚",
     channel: "한블루 Hanblue",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "한블루 Hanblue의 부다페스트 여행 영상 추천 스팟입니다.",
+    country: "대한민국",
+    city: "강릉",
+    locationName: "강릉 주요 명소",
+    lat: 37.7519,
+    lng: 128.8761,
+    tags: ["강릉", "대한민국", "유튜브추천", "여행", "맛집", "푸드투어"],
+    tip: "한블루 Hanblue의 강릉 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-01-27",
     description: "나 혼자 떠난 강릉 1박 2일 겨울 여행 vlog 🌊 | 🫧일출 보고 먹부림하는 뚜벅이 힐링 코스🌤️ | 짬뽕순두부•강문해변•카페툇마루•중앙시장•소품샵🍚",
     highlights: []
@@ -101385,24 +99009,6 @@ const RECENT_VIDEOS = [
     tip: "J의 두바이 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-01-27",
     description: "두바이쫀득쿠키 만들기 브이로그",
-    highlights: []
-  },
-  // [권예왕왕] 페루 리마 - 리마 주요 명소 (2026-01-27)
-  {
-    id: "auto-dmbQo3IZR4M",
-    creator: "권예왕왕",
-    youtubeId: "dmbQo3IZR4M",
-    title: "종강날 밤새고 준비한 첫 플리마켓 브이로그 ",
-    channel: "권예왕왕",
-    country: "페루",
-    city: "리마",
-    locationName: "리마 주요 명소",
-    lat: -12.0464,
-    lng: -77.0428,
-    tags: ["리마", "페루", "유튜브추천", "여행"],
-    tip: "권예왕왕의 리마 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-01-27",
-    description: "종강날 밤새고 준비한 첫 플리마켓 브이로그 ",
     highlights: []
   },
   // [율모조모] 대한민국 제주 - 제주 주요 명소 (2026-01-27)
@@ -102346,7 +99952,7 @@ const RECENT_VIDEOS = [
     id: "auto-tXUzaM9Qm0s",
     creator: "인싸돌 [ Wandering Soo ]",
     youtubeId: "tXUzaM9Qm0s",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "인싸돌 [ Wandering Soo ]",
     country: "아르헨티나",
     city: "부에노스아이레스",
@@ -102356,7 +99962,7 @@ const RECENT_VIDEOS = [
     tags: ["부에노스아이레스", "아르헨티나", "유튜브추천", "여행"],
     tip: "인싸돌 [ Wandering Soo ]의 부에노스아이레스 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-01-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [홍밋너 hongmeetu] 일본 나고야 - 나고야 주요 명소 (2026-01-27)
@@ -102454,7 +100060,7 @@ const RECENT_VIDEOS = [
     id: "auto-UQAh6aT92PY",
     creator: "괌 사는 코코 Guam Coco",
     youtubeId: "UQAh6aT92PY",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "괌 사는 코코 Guam Coco",
     country: "미국",
     city: "괌",
@@ -102464,7 +100070,7 @@ const RECENT_VIDEOS = [
     tags: ["괌", "미국", "유튜브추천", "여행", "맛집", "푸드투어"],
     tip: "괌 사는 코코 Guam Coco의 괌 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-01-27",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [여니버스 Yeoniverse] 일본 도쿄 - 도쿄 시부야 (2026-01-27)
@@ -102771,24 +100377,6 @@ const RECENT_VIDEOS = [
     tip: "지린은여행의 밀라노 여행 영상 추천 스팟입니다.",
     publishedAt: "2026-01-27",
     description: " 🇪🇺 03. 🇮🇹 Milano | 최후의 만찬 보러 가실 분들 이거 보고 가세요!!💛 | 시작과 끝을 소매치기와 함께 한,, 너무 매운 밀라노...🫠🥵 |  나빌리오•최후의만찬",
-    highlights: []
-  },
-  // [안녕찌니] 대만 타이베이 - 타이베이 주요 명소 (2026-01-27)
-  {
-    id: "auto-4G7tlGx2Ybo",
-    creator: "안녕찌니",
-    youtubeId: "4G7tlGx2Ybo",
-    title: "7만원 셀프부케💐&부토니아 | 대만족 후기 #셀프부케만들기 #bouquet #셀프부케 #하트부케",
-    channel: "안녕찌니",
-    country: "대만",
-    city: "타이베이",
-    locationName: "타이베이 주요 명소",
-    lat: 25.033,
-    lng: 121.5654,
-    tags: ["타이베이", "대만", "유튜브추천", "여행"],
-    tip: "안녕찌니의 타이베이 여행 영상 추천 스팟입니다.",
-    publishedAt: "2026-01-27",
-    description: "7만원 셀프부케💐&부토니아 | 대만족 후기 #셀프부케만들기 #bouquet #셀프부케 #하트부케",
     highlights: []
   },
   // [안녕찌니] 대한민국 서울 - 서울 주요 명소 (2026-01-27)
@@ -104074,7 +101662,7 @@ const RECENT_VIDEOS = [
     id: "auto-Ef64O0XuJR8",
     creator: "희철리즘",
     youtubeId: "Ef64O0XuJR8",
-    title: "사람들이 살아가기에 가장 힘들고 애절한 국가 \\\\\\\\\\\\\\\\",
+    title: "사람들이 살아가기에 가장 힘들고 애절한 국가 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "희철리즘",
     country: "방글라데시",
     city: "다카",
@@ -104084,7 +101672,7 @@ const RECENT_VIDEOS = [
     tags: ["다카", "방글라데시", "유튜브추천", "여행"],
     tip: "희철리즘이 인터뷰한 다카 현지인들의 진짜 삶의 현장입니다.",
     publishedAt: "2026-01-22",
-    description: "사람들이 살아가기에 가장 힘들고 애절한 국가 \\\\\\\\\\\\\\\\",
+    description: "사람들이 살아가기에 가장 힘들고 애절한 국가 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [쏘이 The World] 이집트 룩소르 - 이집트 룩소르 신전 & 왕가의 계곡 (Luxor) (2026-01-22)
@@ -105491,24 +103079,6 @@ const RECENT_VIDEOS = [
     description: "[vlog] 일상브이로그 | 데일리룩 | 산책하러 서울숲 망원동 가는 사람 둘과 강아지🐶💜 | 분명 가을이었던 것..| 망원시장 맛집 카페 가챠 쇼핑 | 데이트 · soonim",
     highlights: []
   },
-  // [율모조모] 헝가리 부다페스트 - 부다페스트 중앙시장 (2025-12-28)
-  {
-    id: "auto-6vYZ0J0CIl4",
-    creator: "율모조모",
-    youtubeId: "6vYZ0J0CIl4",
-    title: "부여여행 브이로그🌰 | 조식까지 완벽한 예쁜 숙소 추천★ 천안 뚜쥬르 찍고 백제문화단지•궁남지•부여중앙시장•대형카페에서 첫 두쫀쿠",
-    channel: "율모조모",
-    country: "헝가리",
-    city: "부다페스트",
-    locationName: "부다페스트 중앙시장",
-    lat: 47.487,
-    lng: 19.0584,
-    tags: ["부다페스트", "헝가리", "유튜브추천", "여행", "맛집", "푸드투어"],
-    tip: "율모조모의 부다페스트 여행 영상 추천 스팟입니다.",
-    publishedAt: "2025-12-28",
-    description: "부여여행 브이로그🌰 | 조식까지 완벽한 예쁜 숙소 추천★ 천안 뚜쥬르 찍고 백제문화단지•궁남지•부여중앙시장•대형카페에서 첫 두쫀쿠",
-    highlights: []
-  },
   // [우리스라] 홍콩 홍콩 - 홍콩 주요 명소 (2025-12-28)
   {
     id: "auto-wzvxQHw0PgA",
@@ -106360,7 +103930,7 @@ const RECENT_VIDEOS = [
     id: "auto-MQqpLWoR6g0",
     creator: "잠티 JamTi",
     youtubeId: "MQqpLWoR6g0",
-    title: "[대마도여행]🇯🇵 부산 → 대마도 → 후쿠오카 당일치기 \\\\\\\\\\\\\\\\",
+    title: "[대마도여행]🇯🇵 부산 → 대마도 → 후쿠오카 당일치기 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "잠티 JamTi",
     country: "일본",
     city: "후쿠오카",
@@ -106370,7 +103940,7 @@ const RECENT_VIDEOS = [
     tags: ["후쿠오카", "일본", "유튜브추천", "여행"],
     tip: "잠티 JamTi의 후쿠오카 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-28",
-    description: "[대마도여행]🇯🇵 부산 → 대마도 → 후쿠오카 당일치기 \\\\\\\\\\\\\\\\",
+    description: "[대마도여행]🇯🇵 부산 → 대마도 → 후쿠오카 당일치기 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [쑤록이 SSOLOG] 대한민국 제주 - 제주 주요 명소 (2025-12-28)
@@ -106540,7 +104110,7 @@ const RECENT_VIDEOS = [
     id: "auto-WGQNATahhL4",
     creator: "취미부자",
     youtubeId: "WGQNATahhL4",
-    title: "\\\\\\\\\\\\\\\\",
+    title: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     channel: "취미부자",
     country: "중국",
     city: "웨이하이",
@@ -106550,7 +104120,7 @@ const RECENT_VIDEOS = [
     tags: ["웨이하이", "중국", "유튜브추천", "여행"],
     tip: "취미부자의 웨이하이 여행 영상 추천 스팟입니다.",
     publishedAt: "2025-12-28",
-    description: "\\\\\\\\\\\\\\\\",
+    description: "\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\",
     highlights: []
   },
   // [Yoonglog 융로그] 영국 런던 - 런던 코벤트가든 (2025-12-28)
