@@ -1,0 +1,49 @@
+name: Site Integrity & E2E Smoke Test
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      target_url:
+        description: '선택사항: 라이브 사이트 URL 직접 테스트 (비워두면 로컬 빌드 테스트)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Data, Collector & JS Integrity Tests
+        run: |
+          python scripts/test_data_and_collector.py
+
+      - name: Install Playwright & Run Browser E2E Smoke Test
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install chromium
+          if [ -n "${{ github.event.inputs.target_url }}" ]; then
+            node scripts/e2e_browser_test.mjs --url "${{ github.event.inputs.target_url }}"
+          else
+            node scripts/e2e_browser_test.mjs
+          fi

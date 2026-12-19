@@ -23,9 +23,18 @@ jobs:
         with:
           python-version: '3.10'
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
       - name: Run Contributions Compiler
         run: |
           python scripts/build_data.py
+
+      - name: Pre-Push Gate - Data & JS Integrity Tests
+        run: |
+          python scripts/test_data_and_collector.py
 
       - name: Commit and Push Compiled Data
         run: |

@@ -21,20 +21,62 @@ jobs:
         with:
           python-version: '3.10'
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
       - name: Run Travel Spot Collector
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python collector.py --auto
 
-      - name: Commit and Push Changes
+      - name: Bump Cache Buster in index.html if Data Changed
+        run: |
+          if ! git diff --quiet js/data/videos_recent.js; then
+            TODAY=$(date -u +"%Y%m%d")
+            TODAY="$TODAY" python -c '
+          import os, re
+          today = os.environ["TODAY"]
+          p = "index.html"
+          txt = open(p, encoding="utf-8").read()
+          txt = re.sub(r"js/data/videos_recent\.js\?v=[A-Za-z0-9_]+", f"js/data/videos_recent.js?v={today}_auto", txt)
+          open(p, "w", encoding="utf-8").write(txt)
+          '
+            echo "Updated videos_recent.js cache buster to ${TODAY}_auto"
+          fi
+
+      - name: Pre-Push Gate 1 - Data, Collector & JS Integrity Tests
+        run: |
+          python scripts/test_data_and_collector.py
+
+      - name: Pre-Push Gate 2 - Install Playwright & Run Browser E2E Smoke Test
+        run: |
+          npm install --no-save --no-package-lock playwright
+          npx playwright install chromium
+          node scripts/e2e_browser_test.mjs
+
+      - name: Commit and Push Verified Changes
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add js/data/ channels.json
+          git add js/data/ channels.json index.html
           if git diff --staged --quiet; then
             echo "No changes to commit."
+            echo "## ✅ Weekly Crawler 완료 (변경 사항 없음)" >> "$GITHUB_STEP_SUMMARY"
           else
+            DIFF_STAT=$(git diff --staged --stat)
             git commit -m "chore: auto-update travel spots from Korean YouTube creators [skip ci]"
             git push
+            {
+              echo "## ✅ Weekly Crawler 검증 통과 및 배포 완료"
+              echo ""
+              echo "- Pre-Push Gate 1 (데이터·JS·수집기 무결성 테스트): **PASS**"
+              echo "- Pre-Push Gate 2 (Playwright 브라우저 E2E 테스트): **PASS**"
+              echo ""
+              echo '```'
+              echo "$DIFF_STAT"
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
           fi
