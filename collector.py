@@ -410,8 +410,8 @@ def fetch_channel_videos(channel_info):
         except Exception:
             pass
 
-    # 최근 1년(365일) 내 업로드 영상 수 검증 (연 5회 이하는 비활성/휴면 채널로 제외)
-    annual_videos = [v for v in videos if v.get("days_ago", 0) <= MAX_VIDEO_AGE_DAYS]
+    # 최근 1년(365일) 미만 업로드 영상 수 검증 (연 5회 이하는 비활성/휴면 채널로 제외)
+    annual_videos = [v for v in videos if v.get("days_ago", 0) < MAX_VIDEO_AGE_DAYS]
     if len(annual_videos) < MIN_ANNUAL_VIDEO_COUNT:
         print(f"      [!] ❌ 최근 1년 업로드 수 미달 ({len(annual_videos)}편 <= 5회 기준) -> 비활성 채널 제외")
         return []
@@ -613,10 +613,10 @@ def analyze_video_location(title, description, creator_name):
         cleaned = re.sub(r'영등포\s*타임스퀘어', ' ', cleaned)
         cleaned = re.sub(r'(?:태국|베트남|중국|일본)\s*음식점', ' ', cleaned)
         cleaned = re.sub(r'사천\s*(?:요리|짜장|짬뽕|탕수육|마라)', ' ', cleaned)
-        cleaned = re.sub(r'페이우|사고치|박달고치|용인외고', ' ', cleaned)
+        cleaned = re.sub(r'페이우|사고치|박달고치|용인외고|브라질리언|뮤지컬\s*시카고', ' ', cleaned)
         cleaned = re.sub(r'[가-힣A-Za-z]+\s*(?:아님|아닌|말고|다음으로|못지않은)', ' ', cleaned)
         cleaned = re.sub(r'(?:남아공|체코|일본|중국|브라질|멕시코)전', ' ', cleaned)
-        cleaned = re.sub(r'(?:일본|브라질|러시아|미국|한국|대만)\s*(?:여사친|남사친|여자|남자|친구|관광객)', ' ', cleaned)
+        cleaned = re.sub(r'(?:일본|브라질|러시아|미국|한국|대만|태국|베트남|중국|프랑스|스페인)\s*(?:여사친|남사친|여자|남자|친구|관광객)', ' ', cleaned)
         cleaned = re.sub(r'(?:일본|한국|대만|미국|유럽)\s*(?:인듯|같은|느낌|풍)', ' ', cleaned)
         cleaned = re.sub(r'(?:일본인|한국인|중국인|미국인|외국인)', ' ', cleaned)
         return cleaned
@@ -841,7 +841,7 @@ def filter_annual_travel_videos(videos, creator_name=""):
     """
     travel_vids = []
     for v in videos:
-        if v.get("days_ago", 0) <= MAX_VIDEO_AGE_DAYS:
+        if v.get("days_ago", 0) < MAX_VIDEO_AGE_DAYS:
             if is_travel_or_food_tour_video(v.get("title", ""), v.get("description", ""), creator_name):
                 travel_vids.append(v)
     return travel_vids
@@ -1084,6 +1084,7 @@ def prune_expired_videos(max_age_days=MAX_VIDEO_AGE_DAYS):
             valid_entries.append(v)
 
     if expired_count > 0:
+        valid_entries.sort(key=lambda x: x.get("publishedAt", ""), reverse=True)
         new_content = format_js_file(valid_entries)
         with open(target_path, "w", encoding="utf-8") as f:
             f.write(new_content)
@@ -1110,31 +1111,34 @@ def append_to_data_js(new_entries):
     
     formatted_entries = []
     for item in new_entries:
-        escaped_title = item['title'].replace('"', '\\"')
-        escaped_loc = item['locationName'].replace('"', '\\"')
-        escaped_tip = item['tip'].replace('"', '\\"')
+        escaped_creator = json.dumps(item['creator'], ensure_ascii=False)
+        escaped_title = json.dumps(item['title'], ensure_ascii=False)
+        escaped_country = json.dumps(item['country'], ensure_ascii=False)
+        escaped_city = json.dumps(item['city'], ensure_ascii=False)
+        escaped_loc = json.dumps(item['locationName'], ensure_ascii=False)
+        escaped_tip = json.dumps(item['tip'], ensure_ascii=False)
         tags_json = json.dumps(item['tags'], ensure_ascii=False)
         pub_date = item.get('publishedAt', datetime.now().strftime("%Y-%m-%d"))
         start_time_line = f"\n    startTime: {int(item['startTime'])}," if item.get('startTime') else ""
         spot_id = item.get('id') or f"auto-{item['youtubeId']}"
 
         entry_str = f"""
-  // [신규 자동 수집] {item['creator']} - {escaped_loc} ({pub_date})
+  // [신규 자동 수집] {item['creator']} - {item['locationName']} ({pub_date})
   {{
     id: "{spot_id}",
-    creator: "{item['creator']}",
+    creator: {escaped_creator},
     youtubeId: "{item['youtubeId']}",
-    title: "{escaped_title}",
-    channel: "{item['creator']}",
-    country: "{item['country']}",
-    city: "{item['city']}",
-    locationName: "{escaped_loc}",
+    title: {escaped_title},
+    channel: {escaped_creator},
+    country: {escaped_country},
+    city: {escaped_city},
+    locationName: {escaped_loc},
     lat: {item['lat']},
     lng: {item['lng']},{start_time_line}
     tags: {tags_json},
-    tip: "{escaped_tip}",
+    tip: {escaped_tip},
     publishedAt: "{pub_date}",
-    description: "{escaped_title}",
+    description: {escaped_title},
     highlights: []
   }},"""
         formatted_entries.append(entry_str)
@@ -1259,7 +1263,7 @@ def add_channel_workflow(query, is_auto=False):
 
     # 기존 등록 영상 중복 체크
     existing_ids = load_existing_video_ids()
-    unregistered = [v for v in videos if v["youtube_id"] not in existing_ids and v.get("days_ago", 0) <= MAX_VIDEO_AGE_DAYS]
+    unregistered = [v for v in videos if v["youtube_id"] not in existing_ids and v.get("days_ago", 0) < MAX_VIDEO_AGE_DAYS]
 
     if not unregistered:
         print(f"💡 최근 {MAX_VIDEO_AGE_DAYS}일(1년) 이내에 등록할 새로운 신규 영상이 없습니다.")
@@ -1336,7 +1340,7 @@ def search_youtube_videos(query, max_results=20):
                     
                     pub_text = vr.get("publishedTimeText", {}).get("simpleText", "")
                     days_ago, pub_date = parse_relative_time(pub_text)
-                    if days_ago > MAX_VIDEO_AGE_DAYS:
+                    if days_ago >= MAX_VIDEO_AGE_DAYS:
                         continue
 
                     snippet = ""
@@ -1562,8 +1566,8 @@ def main():
             days_ago = v.get("days_ago", 0)
             pub_date = v.get("published", "")
 
-            # 1년(365일) 이내 최신 영상인지 엄격히 검사
-            if days_ago > MAX_VIDEO_AGE_DAYS:
+            # 1년(365일) 미만 최신 영상인지 엄격히 검사 ("1년 전" 제외)
+            if days_ago >= MAX_VIDEO_AGE_DAYS:
                 continue
 
             extracted = extract_granular_locations(v["youtube_id"], v["title"], v.get("description", ""), name)

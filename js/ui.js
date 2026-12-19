@@ -51,13 +51,13 @@ function renderFilteredList() {
          id="card-${video.id}" 
          onclick="handleCardClick('${video.id}')">
       <div class="video-thumb-wrapper" onclick="event.stopPropagation(); openVideoModal('${video.id}', ${video.startTime || 0})">
-        <img class="video-thumb" src="https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg" alt="${video.title}" loading="lazy" />
+        <img class="video-thumb" src="https://img.youtube.com/vi/${video.youtubeId}/hqdefault.jpg" alt="${escapeAttr(video.title)}" loading="lazy" />
         <div class="play-badge"><span class="material-symbols-rounded filled" style="font-size: 18px;">play_arrow</span></div>
         ${video.startTime ? `<span class="thumb-time-badge">${formatTime(video.startTime)}</span>` : ''}
       </div>
       <div class="video-card-content">
         <div class="card-top-row">
-          <span class="video-creator-pill" title="${video.creator || '크리에이터'}"><span class="material-symbols-rounded icon-xs" style="vertical-align: -2px; flex-shrink: 0;">person</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${video.creator || '크리에이터'}</span></span>
+          <span class="video-creator-pill" title="${escapeAttr(video.creator || '크리에이터')}"><span class="material-symbols-rounded icon-xs" style="vertical-align: -2px; flex-shrink: 0;">person</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${escapeAttr(video.creator || '크리에이터')}</span></span>
           <div class="card-action-btns">
             <button class="card-icon-btn ${video.bookmarked ? 'bookmarked' : ''}" onclick="toggleBookmark('${video.id}', event)" title="나만의 맵에 찜하기">
               <span class="material-symbols-rounded icon-xs ${video.bookmarked ? 'filled' : ''}">star</span>
@@ -67,10 +67,10 @@ function renderFilteredList() {
             </button>
           </div>
         </div>
-        <div class="video-card-title" title="${video.title}">${video.title}</div>
-        ${video.tip ? `<div class="card-tip-snippet" title="${video.tip}"><span class="material-symbols-rounded icon-xs" style="vertical-align: -2px; flex-shrink: 0;">lightbulb</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${video.tip}</span></div>` : ''}
+        <div class="video-card-title" title="${escapeAttr(video.title)}">${escapeAttr(video.title)}</div>
+        ${video.tip ? `<div class="card-tip-snippet" title="${escapeAttr(video.tip)}"><span class="material-symbols-rounded icon-xs" style="vertical-align: -2px; flex-shrink: 0;">lightbulb</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${escapeAttr(video.tip)}</span></div>` : ''}
         <div class="video-card-meta">
-          <span class="channel-name" title="${video.country || ''} · ${video.locationName}"><span class="material-symbols-rounded icon-xs filled" style="vertical-align: -2px; color: var(--accent); flex-shrink: 0;">location_on</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${video.country || ''} · ${video.locationName}</span></span>
+          <span class="channel-name" title="${escapeAttr((video.country || '') + ' · ' + video.locationName)}"><span class="material-symbols-rounded icon-xs filled" style="vertical-align: -2px; color: var(--accent); flex-shrink: 0;">location_on</span> <span style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0;">${escapeAttr((video.country || '') + ' · ' + video.locationName)}</span></span>
         </div>
         ${video.tags && video.tags.length > 0 ? `
           <div class="video-tags">

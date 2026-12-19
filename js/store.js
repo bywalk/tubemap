@@ -32,7 +32,26 @@ const INITIAL_TRAVEL_VIDEOS = [
   ...(typeof ARCHIVE_VIDEOS !== 'undefined' ? ARCHIVE_VIDEOS : [])
 ];
 
-const STORAGE_KEY = 'tubemap_travel_videos_k_creators_v8';
+// Utility: Escape HTML attribute values safely (handles quotes in titles/tips)
+function escapeAttr(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+// Delta-only storage key (stores ONLY user custom/edited/bookmarked state, < 10KB instead of 4.5MB+)
+const USER_STATE_KEY = 'tubemap_user_state_v1';
+const LEGACY_STORAGE_KEYS = [
+  'tubemap_travel_videos_k_creators_v8',
+  'tubemap_travel_videos_k_creators_v7',
+  'tubemap_travel_videos_k_creators_v6',
+  'tubemap_travel_videos_k_creators_v5',
+  'tubemap_travel_videos_k_creators_v4',
+  'tubemap_travel_videos_k_creators_v3'
+];
 const DELETED_IDS_KEY = 'tubemap_deleted_video_ids_v1';
 const THEME_KEY = 'tubemap_theme';
 let travelVideos = [];
@@ -89,6 +108,69 @@ function updateMyMapCountBadge() {
   }
 }
 
+function clearLegacyStorageKeys() {
+  for (const key of LEGACY_STORAGE_KEYS) {
+    try {
+      localStorage.removeItem(key);
+    } catch (e) {
+      // ignore
+    }
+  }
+}
+
+function mergeVideosWithUserState(customVideos, editedList, bookmarkedSet) {
+  const editedById = new Map();
+  for (const v of editedList) {
+    if (v && v.id) editedById.set(v.id, v);
+    if (v && v.youtubeId) editedById.set(v.youtubeId, v);
+  }
+
+  const seenIds = new Set();
+  const merged = [];
+
+  // 1. 사용자 등록 커스텀 영상 우선 유지
+  for (const v of customVideos) {
+    if (!v || !v.id || deletedVideoIds.has(v.id)) continue;
+    if (!seenIds.has(v.id)) {
+      seenIds.add(v.id);
+      merged.push({
+        ...v,
+        bookmarked: Boolean(v.bookmarked || bookmarkedSet.has(v.id))
+      });
+    }
+  }
+
+  // 2. 기본 데이터 병합 (사용자가 찜했거나 위치/정보를 수정한 내역 보존, 삭제한 항목 제외)
+  for (const baseVideo of INITIAL_TRAVEL_VIDEOS) {
+    const idKey = baseVideo.id || baseVideo.youtubeId;
+    if (deletedVideoIds.has(baseVideo.id) || (baseVideo.youtubeId && deletedVideoIds.has(baseVideo.youtubeId))) {
+      continue;
+    }
+    if (!seenIds.has(idKey)) {
+      seenIds.add(idKey);
+      const editedItem = editedById.get(baseVideo.id) || (baseVideo.youtubeId && editedById.get(baseVideo.youtubeId));
+      const isBookmarked = bookmarkedSet.has(baseVideo.id) || (baseVideo.youtubeId && bookmarkedSet.has(baseVideo.youtubeId)) || Boolean(editedItem && editedItem.bookmarked);
+      if (editedItem) {
+        merged.push({
+          ...baseVideo,
+          ...editedItem,
+          bookmarked: Boolean(isBookmarked),
+          isEdited: true
+        });
+      } else if (isBookmarked) {
+        merged.push({
+          ...baseVideo,
+          bookmarked: true
+        });
+      } else {
+        merged.push({ ...baseVideo });
+      }
+    }
+  }
+
+  return merged;
+}
+
 function loadInitialData() {
   try {
     const savedDeleted = localStorage.getItem(DELETED_IDS_KEY);
@@ -97,68 +179,103 @@ function loadInitialData() {
     deletedVideoIds = new Set();
   }
 
-  const saved = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('tubemap_travel_videos_k_creators_v7') || localStorage.getItem('tubemap_travel_videos_k_creators_v6');
-  if (saved) {
-    try {
-      const localList = JSON.parse(saved);
-      const userCustomVideos = localList.filter(v => isCustomVideo(v) && !deletedVideoIds.has(v.id));
-      const localById = new Map();
-      for (const v of localList) {
-        if (v.id) localById.set(v.id, v);
-        if (v.youtubeId) localById.set(v.youtubeId, v);
-      }
+  let customVideos = [];
+  let editedVideos = [];
+  let bookmarkedSet = new Set();
+  let migratedFromLegacy = false;
 
-      const seenIds = new Set();
-      const merged = [];
-
-      // 1. 사용자 등록 커스텀 영상 우선 유지
-      for (const v of userCustomVideos) {
-        const idKey = v.id;
-        if (!seenIds.has(idKey)) {
-          seenIds.add(idKey);
-          merged.push(v);
-        }
-      }
-
-      // 2. 기본 데이터 병합 (사용자가 찜했거나 위치/정보를 수정한 내역 보존, 삭제한 항목 제외)
-      for (const baseVideo of INITIAL_TRAVEL_VIDEOS) {
-        const idKey = baseVideo.youtubeId || baseVideo.id;
-        if (deletedVideoIds.has(baseVideo.id) || deletedVideoIds.has(baseVideo.youtubeId)) {
-          continue;
-        }
-        if (!seenIds.has(idKey)) {
-          seenIds.add(idKey);
-          const savedItem = localById.get(baseVideo.id) || localById.get(baseVideo.youtubeId);
-          if (savedItem && (savedItem.isEdited || savedItem.bookmarked)) {
-            merged.push({
-              ...baseVideo,
-              ...(savedItem.isEdited ? savedItem : {}),
-              bookmarked: Boolean(savedItem.bookmarked),
-              isEdited: Boolean(savedItem.isEdited)
-            });
-          } else {
-            merged.push({ ...baseVideo });
+  try {
+    const rawDelta = localStorage.getItem(USER_STATE_KEY);
+    if (rawDelta) {
+      const parsed = JSON.parse(rawDelta);
+      customVideos = Array.isArray(parsed.customVideos) ? parsed.customVideos : [];
+      editedVideos = Array.isArray(parsed.editedVideos) ? parsed.editedVideos : [];
+      bookmarkedSet = new Set(Array.isArray(parsed.bookmarkedIds) ? parsed.bookmarkedIds : []);
+    } else {
+      // 기존 대용량 전체 배열 키(v3~v8)에서 사용자 커스텀/편집/찜 내역만 추출하여 경량화 마이그레이션
+      for (const legacyKey of LEGACY_STORAGE_KEYS) {
+        const legacyRaw = localStorage.getItem(legacyKey);
+        if (legacyRaw) {
+          try {
+            const localList = JSON.parse(legacyRaw);
+            if (Array.isArray(localList)) {
+              for (const v of localList) {
+                if (!v) continue;
+                if (isCustomVideo(v)) {
+                  customVideos.push(v);
+                } else if (v.isEdited) {
+                  editedVideos.push(v);
+                }
+                if (v.bookmarked) {
+                  if (v.id) bookmarkedSet.add(v.id);
+                  if (v.youtubeId) bookmarkedSet.add(v.youtubeId);
+                }
+              }
+              migratedFromLegacy = true;
+              break;
+            }
+          } catch (parseErr) {
+            console.warn('Legacy storage parse skipped:', legacyKey, parseErr);
           }
         }
       }
-
-      travelVideos = merged;
-      saveToStorage();
-    } catch (e) {
-      console.error('Failed to parse localStorage data:', e);
-      travelVideos = INITIAL_TRAVEL_VIDEOS.map(v => ({ ...v }));
-      saveToStorage();
     }
-  } else {
-    travelVideos = INITIAL_TRAVEL_VIDEOS.map(v => ({ ...v }));
+  } catch (e) {
+    console.error('Failed to read user state from localStorage:', e);
+  }
+
+  // 기존 대용량 키(각 4MB+) 즉시 정리하여 브라우저 5MB QuotaExceededError 영구 해소
+  clearLegacyStorageKeys();
+
+  travelVideos = mergeVideosWithUserState(customVideos, editedVideos, bookmarkedSet);
+
+  if (migratedFromLegacy) {
     saveToStorage();
   }
   updateMyMapCountBadge();
 }
 
+function importBackupVideos(importedVideos) {
+  const customVideos = [];
+  const editedVideos = [];
+  const bookmarkedSet = new Set();
+  for (const v of importedVideos) {
+    if (!v) continue;
+    if (isCustomVideo(v)) customVideos.push(v);
+    else if (v.isEdited) editedVideos.push(v);
+    if (v.bookmarked) {
+      if (v.id) bookmarkedSet.add(v.id);
+      if (v.youtubeId) bookmarkedSet.add(v.youtubeId);
+    }
+  }
+  travelVideos = mergeVideosWithUserState(customVideos, editedVideos, bookmarkedSet);
+  saveToStorage();
+}
+
 function saveToStorage() {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(travelVideos));
-  localStorage.setItem(DELETED_IDS_KEY, JSON.stringify(Array.from(deletedVideoIds)));
+  try {
+    const customVideos = [];
+    const editedVideos = [];
+    const bookmarkedIds = [];
+
+    for (const v of travelVideos) {
+      if (!v) continue;
+      if (isCustomVideo(v)) {
+        customVideos.push(v);
+      } else if (v.isEdited) {
+        editedVideos.push(v);
+      }
+      if (v.bookmarked && v.id) {
+        bookmarkedIds.push(v.id);
+      }
+    }
+
+    const payload = { customVideos, editedVideos, bookmarkedIds };
+    localStorage.setItem(USER_STATE_KEY, JSON.stringify(payload));
+    localStorage.setItem(DELETED_IDS_KEY, JSON.stringify(Array.from(deletedVideoIds)));
+  } catch (e) {
+    console.warn('Failed to persist state to localStorage (quota or privacy mode):', e);
+  }
   updateMyMapCountBadge();
 }
 

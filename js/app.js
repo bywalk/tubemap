@@ -505,10 +505,7 @@ function initEventListeners() {
             deletedVideoIds = new Set(parsed.deletedIds);
           }
 
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(importedVideos));
-          localStorage.setItem(DELETED_IDS_KEY, JSON.stringify(Array.from(deletedVideoIds)));
-
-          loadInitialData();
+          importBackupVideos(importedVideos);
           renderCreatorChips();
           renderFilteredList();
           renderMapMarkers();

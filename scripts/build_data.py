@@ -53,10 +53,19 @@ def extract_video_entries_from_js(js_content):
     for vid_id, body in matches:
         def get_field(name, is_num=False):
             if is_num:
-                m = re.search(rf'{name}:\s*([-\d\.]+)', body)
+                m = re.search(rf'\b{name}:\s*([-\d\.]+)', body)
                 return float(m.group(1)) if m else None
-            m = re.search(rf'{name}:\s*["\'](.*?)["\']', body)
-            return m.group(1) if m else ""
+            # 따옴표 이스케이프(\") 및 작은따옴표(')가 포함된 JSON 문자열 안전 파싱
+            m = re.search(rf'\b{name}:\s*("(?:[^"\\]|\\.)*")', body)
+            if m:
+                try:
+                    return json.loads(m.group(1))
+                except Exception:
+                    return m.group(1)[1:-1]
+            m = re.search(rf"\b{name}:\s*'((?:[^'\\]|\\.)*)'", body)
+            if m:
+                return m.group(1).replace("\\'", "'").replace("\\\\", "\\")
+            return ""
 
         tags_m = re.search(r'tags:\s*(\[[^\]]*\])', body)
         tags = []
